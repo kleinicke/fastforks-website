@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import { base } from '#lib/base.ts';
+	import { base, rebase } from '#lib/base.ts';
 	import { page } from '$app/state';
 	import type { Doc } from '#lib/docs.ts';
 	import { DEVICES, TASK_META, TASK_ORDER } from '#lib/site.ts';
@@ -45,7 +45,7 @@
 	];
 	const here = $derived(page.url.pathname.slice(base.length) || '/');
 	// Links in the rendered docs are site paths (/models/x); a version served under a prefix needs it in front.
-	const html = $derived(doc.html?.replaceAll('href="/', `href="${base}/`));
+	const html = $derived(doc.html ? rebase(doc.html) : undefined);
 </script>
 
 <svelte:head>

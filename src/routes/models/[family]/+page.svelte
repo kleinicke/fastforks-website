@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { base } from '#lib/base.ts';
+	import { base, rebase } from '#lib/base.ts';
 	import { onMount } from 'svelte';
 	import { replaceState } from '$app/navigation';
 	import DocPage from '#lib/components/DocPage.svelte';
@@ -409,7 +409,7 @@ pose.R, pose.t, pose.inliers  <span class="c"># rotation, unit translation, inli
 			<summary>Full reference, generated from the repository</summary>
 			<!-- Rendered at sync time from the fastforks repo's own Markdown, not user input. -->
 			<!-- eslint-disable-next-line svelte/no-at-html-tags -->
-			{@html data.doc.html.replaceAll('href="/', `href="${base}/`)}
+			{@html rebase(data.doc.html)}
 		</details>
 	{/if}
 
