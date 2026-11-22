@@ -1,18 +1,19 @@
-import data from './data/models.json';
+import { base } from '#lib/base.ts';
+import data from '#data/models.json';
 
 /** Canonical origin; VITE_SITE_URL overrides it (e.g. for a staging copy). */
 export const SITE_URL: string = import.meta.env.VITE_SITE_URL || 'https://fastforks.dev';
 
 export const LINKS = {
 	github: 'https://github.com/kleinicke/fastforks',
-	usage: '/usage',
-	benchmarks: '/benchmarks',
-	export: '/export',
-	otherGpus: '/other-gpus',
+	usage: `${base}/usage`,
+	benchmarks: `${base}/benchmarks`,
+	export: `${base}/export`,
+	otherGpus: `${base}/other-gpus`,
 	pypi: 'https://pypi.org/project/fastforks/',
 	author: 'https://f-kleinicke.de/',
-	impressum: '/impressum',
-	datenschutz: '/datenschutz'
+	impressum: `${base}/impressum`,
+	datenschutz: `${base}/datenschutz`
 };
 
 export type Model = (typeof data.tasks)[number]['models'][number];
@@ -364,5 +365,5 @@ export const KERNEL_LIBS: Record<string, string> = {
 /** Link to a model's page with the checkpoint preselected; the query goes before a `#section` anchor. */
 export const modelHref = (doc: string, id: string) => {
 	const [path, hash] = doc.split('#');
-	return `${path}?variant=${encodeURIComponent(id)}${hash ? `#${hash}` : ''}`;
+	return `${base}${path}?variant=${encodeURIComponent(id)}${hash ? `#${hash}` : ''}`;
 };

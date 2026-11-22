@@ -1,6 +1,7 @@
 <script lang="ts">
+	import { base } from '#lib/base.ts';
 	// Every model of one task on its benchmarks, with the kernels time and memory on the reference GPU.
-	import benchmarks from '#lib/data/benchmarks.json';
+	import benchmarks from '#data/benchmarks.json';
 	import { fmt, METRIC_LABEL, UPCOMING } from '#lib/cards.ts';
 	import EmptyRows from '#lib/components/EmptyRows.svelte';
 	import { data, fmtMs, modelHref, licenceOf, REFERENCE, shortName, timings } from '#lib/site.ts';
@@ -210,5 +211,5 @@
 	memory there can be higher or lower. Rows start sorted best first by the first benchmark, and a click on a metric sorts best first (hover it for whether lower or higher is better); the best of the shown rows is bold; – means not evaluated on that
 	benchmark. * this model was trained on that benchmark's dataset (its training split or the same images), so its
 	result there is not zero-shot; shown only where some models were not. † trained on the dataset's public images, ? training data not stated. Hover a benchmark for its full
-	description; the method is on the <a href="/benchmarks">benchmarks page</a>.
+	description; the method is on the <a href="{base}/benchmarks">benchmarks page</a>.
 </p>

@@ -1,5 +1,6 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
+	import { base } from '#lib/base.ts';
 	import { page } from '$app/state';
 	import type { Doc } from '#lib/docs.ts';
 	import { DEVICES, TASK_META, TASK_ORDER } from '#lib/site.ts';
@@ -42,7 +43,9 @@
 			]
 		}
 	];
-	const here = $derived(page.url.pathname);
+	const here = $derived(page.url.pathname.slice(base.length) || '/');
+	// Links in the rendered docs are site paths (/models/x); a version served under a prefix needs it in front.
+	const html = $derived(doc.html?.replaceAll('href="/', `href="${base}/`));
 </script>
 
 <svelte:head>
@@ -60,7 +63,7 @@
 				<p class="eyebrow">{group.title}</p>
 				<ul>
 					{#each group.links as [href, label] (href)}
-						<li><a {href} aria-current={here === href ? 'page' : undefined}>{label}</a></li>
+						<li><a href="{base}{href}" aria-current={here === href ? 'page' : undefined}>{label}</a></li>
 					{/each}
 				</ul>
 			{/each}
@@ -76,7 +79,7 @@
 				{:else}
 				<!-- Rendered at sync time from the fastforks repo's own Markdown (scripts/docs.ts), not user input. -->
 				<!-- eslint-disable-next-line svelte/no-at-html-tags -->
-				{@html doc.html}
+				{@html html}
 				{/if}
 			</div>
 		</article>

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '#lib/base.ts';
 	import { onMount } from 'svelte';
 	import DeviceCompare from '#lib/components/DeviceCompare.svelte';
 	import ModelCompare from '#lib/components/ModelCompare.svelte';
@@ -274,21 +275,21 @@
 				portable is the model in plain PyTorch, kernels the same weights with the custom kernels. This GPU also has
 				the authors' original code, torch.compile and TensorRT in the extra columns; accuracy on every benchmark is
 				under <button type="button" class="link" onclick={() => setView('models')}>Compare models</button>. Click a
-				model for its variants and limitations; the method is on the <a href="/benchmarks">benchmarks page</a>. Data
+				model for its variants and limitations; the method is on the <a href="{base}/benchmarks">benchmarks page</a>. Data
 				from fastforks <code>{data.source.commit}</code>.
 			{:else}
 				A survey on the {device.name} ({device.memory}, {device.details}; {device.software}), measured
 				{device.measured?.to}: {all.length} models. Each time is the fastest passing dtype of that mode{surveyOriginal
 					? ", and the authors' original code ran here too"
 					: ''}. Details on
-				the <a href={device.page}>device page</a>.
+				the <a href="{base}{device.page}">device page</a>.
 			{/if}
 		</p>
 
 		<p class="pipes">
-			Looking for more than one model? <a href="/pipelines">Pipelines</a> chain them:
-			<a href="/sfm">structure from motion</a>, <a href="/stereo-geometry">calibrated stereo and rectification</a>,
-			<a href="/pipelines#pose">two-view pose with GPU RANSAC</a>.
+			Looking for more than one model? <a href="{base}/pipelines">Pipelines</a> chain them:
+			<a href="{base}/sfm">structure from motion</a>, <a href="{base}/stereo-geometry">calibrated stereo and rectification</a>,
+			<a href="{base}/pipelines#pose">two-view pose with GPU RANSAC</a>.
 		</p>
 
 		<div class="controls">
@@ -369,7 +370,7 @@
 				{#if current.picks.length}
 					<br />
 					{#each current.picks as p, i (p.label)}
-						{i ? ' · ' : ''}{p.label}: <a href={p.doc}>{p.id}</a> <span class="muted">({p.note})</span>
+						{i ? ' · ' : ''}{p.label}: <a href="{base}{p.doc}">{p.id}</a> <span class="muted">({p.note})</span>
 					{/each}
 				{/if}
 			</p>

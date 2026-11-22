@@ -1,7 +1,7 @@
 {
 	"source": {
 		"repo": "https://github.com/kleinicke/fastforks",
-		"commit": "f4a55b2a",
+		"commit": "3d53bd3f",
 		"reference_gpu": "RTX 5060 Ti 16 GB"
 	},
 	"totals": {
@@ -10,7 +10,7 @@
 		"tasks": 20,
 		"commercial": 529,
 		"vs_original": {
-			"models": 476,
+			"models": 477,
 			"median": 3.2,
 			"max": 114.4
 		}
@@ -2228,17 +2228,12 @@
 					"speedup_vs": "original",
 					"year": 2026,
 					"peak_mib": 1664,
-					"compile": {
-						"ms": 571,
+					"compile": null,
+					"tensorrt": {
+						"ms": 1209,
 						"fails": null,
 						"part": null,
-						"prep_s": 104
-					},
-					"tensorrt": {
-						"ms": null,
-						"fails": "planned for 0.2.1",
-						"part": null,
-						"prep_s": null
+						"prep_s": 107
 					}
 				},
 				{
@@ -5098,10 +5093,10 @@
 					"year": 2026,
 					"peak_mib": 1498,
 					"compile": {
-						"ms": null,
-						"fails": "timeout after 900 s (audit 2026-11-16, RTX 5060 Ti: compile",
+						"ms": 4801,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 119
 					},
 					"tensorrt": {
 						"ms": null,
@@ -10191,10 +10186,10 @@
 					"year": 2021,
 					"peak_mib": 1164,
 					"compile": {
-						"ms": null,
-						"fails": "Inductor: Triton kernel does not compile (torch bug)",
+						"ms": 94.2,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 101
 					},
 					"tensorrt": {
 						"ms": 55.6,
@@ -10277,10 +10272,10 @@
 					"year": 2022,
 					"peak_mib": 2054,
 					"compile": {
-						"ms": null,
-						"fails": "Inductor: Triton kernel does not compile (torch bug)",
+						"ms": 182,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 85.8
 					},
 					"tensorrt": {
 						"ms": 83.3,
@@ -10382,9 +10377,9 @@
 			"picks": [
 				{
 					"label": "Fastest",
-					"id": "u2net",
+					"id": "u2netp",
 					"doc": "/tasks/matting#u²-net",
-					"note": "8.8 ms"
+					"note": "2.9 ms"
 				},
 				{
 					"label": "Most accurate",
@@ -10400,9 +10395,9 @@
 				},
 				{
 					"label": "Fastest commercially usable",
-					"id": "u2net",
+					"id": "u2netp",
 					"doc": "/tasks/matting#u²-net",
-					"note": "8.8 ms"
+					"note": "2.9 ms"
 				},
 				{
 					"label": "Most accurate commercially usable",
@@ -10413,46 +10408,46 @@
 			],
 			"models": [
 				{
-					"id": "u2net",
+					"id": "u2netp",
 					"doc": "/tasks/matting#u²-net",
 					"family": "/tasks/matting#u²-net",
 					"mem": {
 						"original": {
-							"alloc": 476,
-							"reserved": 502
+							"alloc": 280,
+							"reserved": 314
 						},
 						"portable": {
-							"alloc": 248,
-							"reserved": 278
+							"alloc": 151,
+							"reserved": 182
 						},
 						"kernels": {
-							"alloc": 237,
-							"reserved": 260
+							"alloc": 72,
+							"reserved": 124
 						}
 					},
 					"commercial": "yes",
-					"accuracy": "0.1485 / 0.5273",
+					"accuracy": "0.1531 / 0.5405",
 					"accuracy_metric": "DIS5K validation (DIS-VD), every 2nd image (235), MAE / max F-beta",
-					"original_ms": 15.9,
+					"original_ms": 14.8,
 					"original_size": "1080x1920",
 					"original_note": null,
-					"portable_ms": 14.9,
-					"kernels_ms": 8.8,
-					"speedup": 1.8,
+					"portable_ms": 21.4,
+					"kernels_ms": 2.9,
+					"speedup": 5.1,
 					"speedup_vs": "original",
 					"year": 2020,
-					"peak_mib": 237,
+					"peak_mib": 72,
 					"compile": {
-						"ms": 6.24,
+						"ms": 8.99,
 						"fails": null,
 						"part": null,
-						"prep_s": 35.7
+						"prep_s": null
 					},
 					"tensorrt": {
-						"ms": 3.07,
+						"ms": 1.87,
 						"fails": null,
 						"part": null,
-						"prep_s": 36
+						"prep_s": 26.1
 					}
 				},
 				{
@@ -10465,12 +10460,12 @@
 							"reserved": 502
 						},
 						"portable": {
-							"alloc": 248,
-							"reserved": 278
+							"alloc": 254,
+							"reserved": 288
 						},
 						"kernels": {
-							"alloc": 237,
-							"reserved": 260
+							"alloc": 161,
+							"reserved": 236
 						}
 					},
 					"commercial": "yes",
@@ -10479,17 +10474,17 @@
 					"original_ms": 16,
 					"original_size": "1080x1920",
 					"original_note": null,
-					"portable_ms": 14.6,
-					"kernels_ms": 9.1,
-					"speedup": 1.8,
+					"portable_ms": 21.5,
+					"kernels_ms": 5.1,
+					"speedup": 3.1,
 					"speedup_vs": "original",
 					"year": 2020,
-					"peak_mib": 237,
+					"peak_mib": 161,
 					"compile": {
-						"ms": 6.25,
+						"ms": 11,
 						"fails": null,
 						"part": null,
-						"prep_s": 36
+						"prep_s": null
 					},
 					"tensorrt": {
 						"ms": 3.08,
@@ -10499,46 +10494,46 @@
 					}
 				},
 				{
-					"id": "u2netp",
+					"id": "u2net",
 					"doc": "/tasks/matting#u²-net",
 					"family": "/tasks/matting#u²-net",
 					"mem": {
 						"original": {
-							"alloc": 280,
-							"reserved": 314
+							"alloc": 476,
+							"reserved": 502
 						},
 						"portable": {
-							"alloc": 150,
-							"reserved": 172
+							"alloc": 254,
+							"reserved": 288
 						},
 						"kernels": {
-							"alloc": 138,
-							"reserved": 172
+							"alloc": 161,
+							"reserved": 236
 						}
 					},
 					"commercial": "yes",
-					"accuracy": "0.1531 / 0.5405",
+					"accuracy": "0.1485 / 0.5273",
 					"accuracy_metric": "DIS5K validation (DIS-VD), every 2nd image (235), MAE / max F-beta",
-					"original_ms": 14.8,
+					"original_ms": 15.9,
 					"original_size": "1080x1920",
 					"original_note": null,
-					"portable_ms": 14.6,
-					"kernels_ms": 9.8,
-					"speedup": 1.5,
+					"portable_ms": 22.4,
+					"kernels_ms": 5.2,
+					"speedup": 3.1,
 					"speedup_vs": "original",
 					"year": 2020,
-					"peak_mib": 138,
+					"peak_mib": 161,
 					"compile": {
-						"ms": 5.44,
+						"ms": 7.55,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.9
+						"prep_s": null
 					},
 					"tensorrt": {
-						"ms": 1.87,
+						"ms": 3.07,
 						"fails": null,
 						"part": null,
-						"prep_s": 26.1
+						"prep_s": 36
 					}
 				},
 				{
@@ -10975,8 +10970,8 @@
 							"reserved": 3208
 						},
 						"portable": {
-							"alloc": 2719,
-							"reserved": 2908
+							"alloc": 2734,
+							"reserved": 3448
 						},
 						"kernels": null
 					},
@@ -10986,17 +10981,17 @@
 					"original_ms": 1219.9,
 					"original_size": "1080x1920",
 					"original_note": null,
-					"portable_ms": 1205.2,
+					"portable_ms": 1213.8,
 					"kernels_ms": null,
 					"speedup": null,
 					"speedup_vs": null,
 					"year": 2025,
 					"peak_mib": null,
 					"compile": {
-						"ms": null,
-						"fails": "load: BackendUnavailableError: matanyone@1 (portable) has no",
+						"ms": 635,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 35.9
 					},
 					"tensorrt": {
 						"ms": null,
@@ -11123,8 +11118,8 @@
 						"kernels": null
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "6.65 / 13.37 / 16.92",
+					"accuracy_metric": "YorkUrban test (102 images), line segment sAP@5 / @10 / @15 %",
 					"original_ms": 35.6,
 					"original_size": "1080x1920",
 					"original_note": null,
@@ -14299,15 +14294,10 @@
 					"speedup_vs": null,
 					"year": 2023,
 					"peak_mib": null,
-					"compile": {
-						"ms": 111,
-						"fails": null,
-						"part": null,
-						"prep_s": 72.5
-					},
+					"compile": null,
 					"tensorrt": {
-						"ms": null,
-						"fails": "planned for 0.2.1",
+						"ms": 13.6,
+						"fails": null,
 						"part": null,
 						"prep_s": null
 					}
@@ -14339,15 +14329,10 @@
 					"speedup_vs": null,
 					"year": 2024,
 					"peak_mib": null,
-					"compile": {
-						"ms": 111,
-						"fails": null,
-						"part": null,
-						"prep_s": 71.2
-					},
+					"compile": null,
 					"tensorrt": {
-						"ms": null,
-						"fails": "planned for 0.2.1",
+						"ms": 13.8,
+						"fails": null,
 						"part": null,
 						"prep_s": null
 					}
@@ -19333,17 +19318,12 @@
 					"speedup_vs": "original",
 					"year": 2025,
 					"peak_mib": 739,
-					"compile": {
-						"ms": 25.5,
+					"compile": null,
+					"tensorrt": {
+						"ms": 12.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 16.5
-					},
-					"tensorrt": {
-						"ms": null,
-						"fails": "planned for 0.2.1",
-						"part": null,
-						"prep_s": null
+						"prep_s": 118
 					}
 				},
 				{
@@ -19376,17 +19356,12 @@
 					"speedup_vs": "original",
 					"year": 2024,
 					"peak_mib": 277,
-					"compile": {
-						"ms": 73.1,
+					"compile": null,
+					"tensorrt": {
+						"ms": 109,
 						"fails": null,
 						"part": null,
-						"prep_s": 28.4
-					},
-					"tensorrt": {
-						"ms": null,
-						"fails": "planned for 0.2.1",
-						"part": null,
-						"prep_s": null
+						"prep_s": 42.9
 					}
 				}
 			]
@@ -19491,10 +19466,10 @@
 						"prep_s": 153
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "planned for 0.2.1",
+						"ms": 75.4,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 217
 					}
 				},
 				{
@@ -19577,10 +19552,10 @@
 						"prep_s": 102
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "planned for 0.2.1",
+						"ms": 106,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 241
 					}
 				},
 				{
@@ -19602,8 +19577,8 @@
 						}
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "25.97 / 0.8687",
+					"accuracy_metric": "RealEstate10K example scenes, 8 context views, RGB PSNR / SSIM",
 					"original_ms": 493.4,
 					"original_size": "480x640",
 					"original_note": null,
@@ -19786,10 +19761,10 @@
 					"year": 2026,
 					"peak_mib": 4519,
 					"compile": {
-						"ms": null,
-						"fails": "planned for 0.2.1",
+						"ms": 657,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 71
 					},
 					"tensorrt": {
 						"ms": 489,
@@ -19903,8 +19878,8 @@
 						}
 					},
 					"commercial": "no",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "23.37 / 0.8645",
+					"accuracy_metric": "RealEstate10K example scenes, 2 context views, RGB PSNR / SSIM",
 					"original_ms": 2520.8,
 					"original_size": "480x640",
 					"original_note": null,
@@ -20840,8 +20815,8 @@
 						}
 					},
 					"commercial": "yes",
-					"accuracy": "–",
-					"accuracy_metric": null,
+					"accuracy": "15.584 †",
+					"accuracy_metric": "KITTI 2015 train EPE (px)",
 					"original_ms": null,
 					"original_size": null,
 					"original_note": null,
@@ -21221,8 +21196,8 @@
 						}
 					},
 					"commercial": "yes",
-					"accuracy": "–",
-					"accuracy_metric": null,
+					"accuracy": "1.218 †",
+					"accuracy_metric": "KITTI 2015 train EPE (px)",
 					"original_ms": 3214.2,
 					"original_size": "1080x1920",
 					"original_note": null,
@@ -21275,15 +21250,10 @@
 					"speedup_vs": "original",
 					"year": 2024,
 					"peak_mib": 968,
-					"compile": {
-						"ms": 1644,
-						"fails": null,
-						"part": null,
-						"prep_s": 72.6
-					},
+					"compile": null,
 					"tensorrt": {
 						"ms": null,
-						"fails": "TensorRT engine build failed",
+						"fails": "Accuracy check failed on 10 KITTI pairs: EPE 4.672 vs 0.413",
 						"part": null,
 						"prep_s": null
 					}
@@ -21636,17 +21606,12 @@
 					"year": 2025,
 					"peak_mib": 7249,
 					"compile": {
-						"ms": null,
-						"fails": "OutOfMemoryError: CUDA out of memory. Tried to allocate 1.96",
+						"ms": 258,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 45
 					},
-					"tensorrt": {
-						"ms": null,
-						"fails": "OutOfMemoryError: CUDA out of memory. Tried to allocate 3.91",
-						"part": null,
-						"prep_s": null
-					}
+					"tensorrt": null
 				},
 				{
 					"id": "flowformer-small-chairs",
@@ -22043,6 +22008,86 @@
 					}
 				},
 				{
+					"id": "loma-b64",
+					"doc": "/models/loma",
+					"family": "loma",
+					"mem": {
+						"original": null,
+						"portable": {
+							"alloc": 854,
+							"reserved": 962
+						},
+						"kernels": {
+							"alloc": 840,
+							"reserved": 938
+						}
+					},
+					"commercial": "yes",
+					"accuracy": "54.8 / 71.4 / 83.2",
+					"accuracy_metric": "MegaDepth-1500, 300 pairs at 768 x 1024, pose AUC@5 / @10 / @20",
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": 130.8,
+					"kernels_ms": 119,
+					"speedup": 1.1,
+					"speedup_vs": "portable",
+					"year": 2026,
+					"peak_mib": 840,
+					"compile": {
+						"ms": 102,
+						"fails": null,
+						"part": null,
+						"prep_s": 86.6
+					},
+					"tensorrt": {
+						"ms": 109,
+						"fails": null,
+						"part": null,
+						"prep_s": 102
+					}
+				},
+				{
+					"id": "loma-b128",
+					"doc": "/models/loma",
+					"family": "loma",
+					"mem": {
+						"original": null,
+						"portable": {
+							"alloc": 878,
+							"reserved": 984
+						},
+						"kernels": {
+							"alloc": 852,
+							"reserved": 960
+						}
+					},
+					"commercial": "yes",
+					"accuracy": "53.0 / 70.2 / 82.1",
+					"accuracy_metric": "MegaDepth-1500, 300 pairs at 768 x 1024, pose AUC@5 / @10 / @20",
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": 150.5,
+					"kernels_ms": 128.1,
+					"speedup": 1.2,
+					"speedup_vs": "portable",
+					"year": 2026,
+					"peak_mib": 852,
+					"compile": {
+						"ms": 124,
+						"fails": null,
+						"part": null,
+						"prep_s": 86.5
+					},
+					"tensorrt": {
+						"ms": 144,
+						"fails": null,
+						"part": null,
+						"prep_s": 103
+					}
+				},
+				{
 					"id": "aliked-flexglue",
 					"doc": "/models/flexglue",
 					"family": "flexglue",
@@ -22078,80 +22123,6 @@
 					"tensorrt": {
 						"ms": null,
 						"fails": "ONNX export: torch.export failed",
-						"part": null,
-						"prep_s": null
-					}
-				},
-				{
-					"id": "loma-b64",
-					"doc": "/models/loma",
-					"family": "loma",
-					"mem": {
-						"original": null,
-						"portable": {
-							"alloc": 854,
-							"reserved": 962
-						},
-						"kernels": null
-					},
-					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
-					"original_ms": null,
-					"original_size": null,
-					"original_note": null,
-					"portable_ms": 129.1,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
-					"year": 2026,
-					"peak_mib": null,
-					"compile": {
-						"ms": 101,
-						"fails": null,
-						"part": null,
-						"prep_s": 65.6
-					},
-					"tensorrt": {
-						"ms": 109,
-						"fails": null,
-						"part": null,
-						"prep_s": 102
-					}
-				},
-				{
-					"id": "loma-b128",
-					"doc": "/models/loma",
-					"family": "loma",
-					"mem": {
-						"original": null,
-						"portable": {
-							"alloc": 878,
-							"reserved": 984
-						},
-						"kernels": null
-					},
-					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
-					"original_ms": null,
-					"original_size": null,
-					"original_note": null,
-					"portable_ms": 149.6,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
-					"year": 2026,
-					"peak_mib": null,
-					"compile": {
-						"ms": 122,
-						"fails": null,
-						"part": null,
-						"prep_s": 66.5
-					},
-					"tensorrt": {
-						"ms": null,
-						"fails": "RuntimeError: Trying to create tensor with negative dimensio",
 						"part": null,
 						"prep_s": null
 					}
@@ -22193,10 +22164,10 @@
 						"prep_s": 50.5
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "planned for 0.2.1",
+						"ms": 495,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 76.4
 					}
 				},
 				{
@@ -22212,31 +22183,34 @@
 							"alloc": 1767,
 							"reserved": 1878
 						},
-						"kernels": null
+						"kernels": {
+							"alloc": 1444,
+							"reserved": 1594
+						}
 					},
 					"commercial": "yes",
-					"accuracy": "56.2 / 72.6 / 83.9",
-					"accuracy_metric": "MegaDepth-1500, every 5th pair, relative pose AUC@5 / @10 / @20 degrees",
+					"accuracy": "58.1 / 73.5 / 84.2",
+					"accuracy_metric": "MegaDepth-1500, 300 pairs at 768 x 1024, pose AUC@5 / @10 / @20",
 					"original_ms": 1036.3,
 					"original_size": "768x1024",
 					"original_note": null,
-					"portable_ms": 308.1,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
+					"portable_ms": 309.3,
+					"kernels_ms": 270,
+					"speedup": 3.8,
+					"speedup_vs": "original",
 					"year": 2026,
-					"peak_mib": null,
+					"peak_mib": 1444,
 					"compile": {
-						"ms": 285,
+						"ms": 287,
 						"fails": null,
 						"part": null,
-						"prep_s": 104
+						"prep_s": 143
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "planned for 0.2.1",
+						"ms": 326,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 176
 					}
 				},
 				{
@@ -22249,31 +22223,111 @@
 							"alloc": 1903,
 							"reserved": 2012
 						},
-						"kernels": null
+						"kernels": {
+							"alloc": 1579,
+							"reserved": 1732
+						}
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "57.1 / 72.9 / 83.8",
+					"accuracy_metric": "MegaDepth-1500, 300 pairs at 768 x 1024, pose AUC@5 / @10 / @20",
 					"original_ms": null,
 					"original_size": null,
 					"original_note": null,
-					"portable_ms": 318.6,
+					"portable_ms": 319.8,
+					"kernels_ms": 282.2,
+					"speedup": 1.1,
+					"speedup_vs": "portable",
+					"year": 2026,
+					"peak_mib": 1579,
+					"compile": {
+						"ms": 298,
+						"fails": null,
+						"part": null,
+						"prep_s": 134
+					},
+					"tensorrt": {
+						"ms": 336,
+						"fails": null,
+						"part": null,
+						"prep_s": 157
+					}
+				},
+				{
+					"id": "loma-r",
+					"doc": "/models/loma",
+					"family": "loma",
+					"mem": {
+						"original": null,
+						"portable": {
+							"alloc": 1767,
+							"reserved": 1878
+						},
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": "55.7 / 72.5 / 84.4",
+					"accuracy_metric": "MegaDepth-1500, 300 pairs at 768 x 1024, pose AUC@5 / @10 / @20",
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": 308.6,
 					"kernels_ms": null,
 					"speedup": null,
 					"speedup_vs": null,
 					"year": 2026,
 					"peak_mib": null,
 					"compile": {
-						"ms": 295,
+						"ms": 286,
 						"fails": null,
 						"part": null,
-						"prep_s": 101
+						"prep_s": 108
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "RuntimeError: Trying to create tensor with negative dimensio",
+						"ms": 326,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 175
+					}
+				},
+				{
+					"id": "loma-g",
+					"doc": "/models/loma",
+					"family": "loma",
+					"mem": {
+						"original": null,
+						"portable": {
+							"alloc": 2444,
+							"reserved": 2548
+						},
+						"kernels": {
+							"alloc": 2120,
+							"reserved": 2288
+						}
+					},
+					"commercial": "yes",
+					"accuracy": "56.8 / 72.6 / 84.0",
+					"accuracy_metric": "MegaDepth-1500, 300 pairs at 768 x 1024, pose AUC@5 / @10 / @20",
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": 358.7,
+					"kernels_ms": 321.4,
+					"speedup": 1.1,
+					"speedup_vs": "portable",
+					"year": 2026,
+					"peak_mib": 2120,
+					"compile": {
+						"ms": 331,
+						"fails": null,
+						"part": null,
+						"prep_s": 131
+					},
+					"tensorrt": {
+						"ms": 366,
+						"fails": null,
+						"part": null,
+						"prep_s": 171
 					}
 				},
 				{
@@ -22404,54 +22458,6 @@
 						"part": null,
 						"prep_s": null
 					}
-				},
-				{
-					"id": "loma-g",
-					"doc": "/models/loma",
-					"family": "loma",
-					"mem": {
-						"original": null,
-						"portable": null,
-						"kernels": null
-					},
-					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
-					"original_ms": null,
-					"original_size": null,
-					"original_note": null,
-					"portable_ms": null,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
-					"year": 2026,
-					"peak_mib": null,
-					"compile": null,
-					"tensorrt": null
-				},
-				{
-					"id": "loma-r",
-					"doc": "/models/loma",
-					"family": "loma",
-					"mem": {
-						"original": null,
-						"portable": null,
-						"kernels": null
-					},
-					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
-					"original_ms": null,
-					"original_size": null,
-					"original_note": null,
-					"portable_ms": null,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
-					"year": 2026,
-					"peak_mib": null,
-					"compile": null,
-					"tensorrt": null
 				}
 			]
 		},
@@ -22936,10 +22942,10 @@
 					"year": 2025,
 					"peak_mib": 1368,
 					"compile": {
-						"ms": null,
-						"fails": "timeout after 900 s (audit 2026-11-16, RTX 5060 Ti: compile",
+						"ms": 1066,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 66
 					},
 					"tensorrt": {
 						"ms": null,
@@ -22979,10 +22985,10 @@
 					"year": 2025,
 					"peak_mib": 1368,
 					"compile": {
-						"ms": null,
-						"fails": "timeout after 900 s (audit 2026-11-16, RTX 5060 Ti: compile",
+						"ms": 1075,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 60
 					},
 					"tensorrt": {
 						"ms": null,
@@ -23424,15 +23430,10 @@
 					"speedup_vs": "portable",
 					"year": 2024,
 					"peak_mib": 4587,
-					"compile": {
-						"ms": 1498,
-						"fails": null,
-						"part": null,
-						"prep_s": 307
-					},
+					"compile": null,
 					"tensorrt": {
 						"ms": null,
-						"fails": "TensorRT parser: Sc node",
+						"fails": "Accuracy check failed: mean absolute pixel error 0.07687 vs",
 						"part": null,
 						"prep_s": null
 					}
@@ -24478,17 +24479,12 @@
 					"speedup_vs": "original",
 					"year": 2022,
 					"peak_mib": 1856,
-					"compile": {
-						"ms": 750,
+					"compile": null,
+					"tensorrt": {
+						"ms": 141,
 						"fails": null,
 						"part": null,
-						"prep_s": 41.9
-					},
-					"tensorrt": {
-						"ms": null,
-						"fails": "TensorRT engine build failed",
-						"part": null,
-						"prep_s": null
+						"prep_s": 89.1
 					}
 				},
 				{
@@ -24650,17 +24646,12 @@
 					"speedup_vs": "original",
 					"year": 2024,
 					"peak_mib": 2564,
-					"compile": {
-						"ms": 1210,
+					"compile": null,
+					"tensorrt": {
+						"ms": 289,
 						"fails": null,
 						"part": null,
-						"prep_s": 67.2
-					},
-					"tensorrt": {
-						"ms": null,
-						"fails": "TensorRT engine build failed",
-						"part": null,
-						"prep_s": null
+						"prep_s": 222
 					}
 				},
 				{
@@ -24693,17 +24684,12 @@
 					"speedup_vs": "original",
 					"year": 2022,
 					"peak_mib": 2298,
-					"compile": {
-						"ms": 1185,
+					"compile": null,
+					"tensorrt": {
+						"ms": 217,
 						"fails": null,
 						"part": null,
-						"prep_s": 53.4
-					},
-					"tensorrt": {
-						"ms": null,
-						"fails": "TensorRT engine build failed",
-						"part": null,
-						"prep_s": null
+						"prep_s": 92
 					}
 				},
 				{
@@ -24736,17 +24722,12 @@
 					"speedup_vs": "original",
 					"year": 2023,
 					"peak_mib": 2298,
-					"compile": {
-						"ms": 1185,
+					"compile": null,
+					"tensorrt": {
+						"ms": 217,
 						"fails": null,
 						"part": null,
-						"prep_s": 54.3
-					},
-					"tensorrt": {
-						"ms": null,
-						"fails": "TensorRT engine build failed",
-						"part": null,
-						"prep_s": null
+						"prep_s": 98.7
 					}
 				},
 				{
@@ -24794,8 +24775,8 @@
 					"mem": {
 						"original": null,
 						"portable": {
-							"alloc": 6402,
-							"reserved": 7034
+							"alloc": 6419,
+							"reserved": 8880
 						},
 						"kernels": {
 							"alloc": 6402,
@@ -24808,17 +24789,17 @@
 					"original_ms": null,
 					"original_size": "512x512",
 					"original_note": "OOM",
-					"portable_ms": 2712.4,
+					"portable_ms": 2712.2,
 					"kernels_ms": 2713,
 					"speedup": 1,
 					"speedup_vs": "portable",
 					"year": 2025,
 					"peak_mib": 6402,
 					"compile": {
-						"ms": null,
-						"fails": "load: OutOfMemoryError: CUDA out of memory. Tried to allocat",
+						"ms": 2471,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 52.2
 					},
 					"tensorrt": {
 						"ms": null,
@@ -24859,8 +24840,8 @@
 							"reserved": 2684
 						},
 						"portable": {
-							"alloc": 1092,
-							"reserved": 1508
+							"alloc": 1096,
+							"reserved": 1670
 						},
 						"kernels": {
 							"alloc": 1037,
@@ -24873,23 +24854,23 @@
 					"original_ms": 7269.8,
 					"original_size": "200x200",
 					"original_note": null,
-					"portable_ms": 67.1,
+					"portable_ms": 67.8,
 					"kernels_ms": 63.5,
 					"speedup": 114.4,
 					"speedup_vs": "original",
 					"year": 2023,
 					"peak_mib": 1037,
 					"compile": {
-						"ms": null,
-						"fails": "no exportable module (multi-network sliding-window pipeline)",
+						"ms": 60.3,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 8.46
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "no exportable module (multi-network sliding-window pipeline;",
+						"ms": 74.4,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 31.3
 					}
 				},
 				{
@@ -24949,7 +24930,7 @@
 						}
 					},
 					"commercial": "yes",
-					"accuracy": "0.99999 / 0.0015",
+					"accuracy": "0.99999 / 0.001466",
 					"accuracy_metric": "TotalSegmentator test subset (8 CT cases), encoder features vs the original fp32: cosine (worst case) / relative L2",
 					"original_ms": 273.6,
 					"original_size": "200x200",
@@ -24992,7 +24973,7 @@
 						}
 					},
 					"commercial": "yes",
-					"accuracy": "0.99940 / 0.0213",
+					"accuracy": "0.99940 / 0.02129",
 					"accuracy_metric": "TotalSegmentator test subset (8 CT cases), encoder features vs the original fp32: cosine (worst case) / relative L2",
 					"original_ms": null,
 					"original_size": null,
@@ -25026,12 +25007,12 @@
 							"reserved": 2874
 						},
 						"portable": {
-							"alloc": 2605,
-							"reserved": 2944
+							"alloc": 2017,
+							"reserved": 2244
 						},
 						"kernels": {
-							"alloc": 2349,
-							"reserved": 2704
+							"alloc": 1762,
+							"reserved": 1984
 						}
 					},
 					"commercial": "yes",
@@ -25040,17 +25021,17 @@
 					"original_ms": 45629.8,
 					"original_size": "200x200",
 					"original_note": null,
-					"portable_ms": 1927.1,
-					"kernels_ms": 1739.5,
-					"speedup": 26.2,
+					"portable_ms": 1976.9,
+					"kernels_ms": 1830.2,
+					"speedup": 24.9,
 					"speedup_vs": "original",
 					"year": 2023,
-					"peak_mib": 2349,
+					"peak_mib": 1762,
 					"compile": {
-						"ms": null,
-						"fails": "no exportable module (multi-network sliding-window pipeline)",
+						"ms": 1595,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 37
 					},
 					"tensorrt": {
 						"ms": null,
@@ -25110,8 +25091,8 @@
 			"page": "/devices/apple-m1-pro-16gb",
 			"measured": {
 				"from": "2026-11-06",
-				"to": "2026-11-17",
-				"rows": 2240
+				"to": "2026-11-18",
+				"rows": 2241
 			},
 			"memory_kind": "process-footprint",
 			"tasks": [
@@ -30766,9 +30747,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 21.749,
+						"ms": 24.725,
 						"dtype": "fp16",
-						"alloc": 774,
+						"alloc": 778,
 						"reserved": null
 					},
 					"kernels": {
@@ -30791,9 +30772,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 42.773,
+						"ms": 46.432,
 						"dtype": "fp16",
-						"alloc": 775,
+						"alloc": 779,
 						"reserved": null
 					},
 					"kernels": {
@@ -30816,9 +30797,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 192.539,
+						"ms": 218.016,
 						"dtype": "fp16",
-						"alloc": 4502,
+						"alloc": 4504,
 						"reserved": null
 					},
 					"kernels": {
@@ -30841,9 +30822,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 234.652,
+						"ms": 260.65,
 						"dtype": "fp16",
-						"alloc": 4502,
+						"alloc": 4505,
 						"reserved": null
 					},
 					"kernels": {
@@ -30866,9 +30847,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 59.419,
+						"ms": 65.205,
 						"dtype": "fp16",
-						"alloc": 1562,
+						"alloc": 1564,
 						"reserved": null
 					},
 					"kernels": {
@@ -30891,9 +30872,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 86.287,
+						"ms": 95.672,
 						"dtype": "fp16",
-						"alloc": 1563,
+						"alloc": 1566,
 						"reserved": null
 					},
 					"kernels": {
@@ -30916,9 +30897,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 11.174,
+						"ms": 12.667,
 						"dtype": "fp16",
-						"alloc": 341,
+						"alloc": 346,
 						"reserved": null
 					},
 					"kernels": {
@@ -30941,9 +30922,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 22.145,
+						"ms": 23.7,
 						"dtype": "fp16",
-						"alloc": 344,
+						"alloc": 346,
 						"reserved": null
 					},
 					"kernels": {
@@ -31066,9 +31047,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 19.96,
+						"ms": 22.529,
 						"dtype": "fp16",
-						"alloc": 728,
+						"alloc": 729,
 						"reserved": null
 					},
 					"kernels": {
@@ -31091,9 +31072,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 126.39,
+						"ms": 143.346,
 						"dtype": "fp16",
-						"alloc": 3466,
+						"alloc": 3467,
 						"reserved": null
 					},
 					"kernels": {
@@ -31116,9 +31097,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 52.725,
+						"ms": 61.455,
 						"dtype": "fp16",
-						"alloc": 1474,
+						"alloc": 1473,
 						"reserved": null
 					},
 					"kernels": {
@@ -31141,9 +31122,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 11.459,
+						"ms": 13.509,
 						"dtype": "fp16",
-						"alloc": 354,
+						"alloc": 352,
 						"reserved": null
 					},
 					"kernels": {
@@ -31686,9 +31667,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 23.071,
+						"ms": 23.989,
 						"dtype": "fp16",
-						"alloc": 775,
+						"alloc": 777,
 						"reserved": null
 					},
 					"kernels": {
@@ -31711,9 +31692,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 59.943,
+						"ms": 61.697,
 						"dtype": "fp16",
-						"alloc": 1562,
+						"alloc": 1574,
 						"reserved": null
 					},
 					"kernels": {
@@ -33112,14 +33093,16 @@
 						"status": "oom"
 					},
 					"portable": {
-						"ms": 5901.018,
+						"ms": 5130.172,
 						"dtype": "fp32",
-						"alloc": 7697,
+						"alloc": 7278,
 						"reserved": null
 					},
 					"kernels": {
-						"status": "unsupported",
-						"why": "no Metal kernels for this family (card mps_kernels)"
+						"ms": 3980.808,
+						"dtype": "fp32",
+						"alloc": 6725,
+						"reserved": null
 					},
 					"cpu": {
 						"ms": 35731.579,
@@ -37174,15 +37157,15 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 3745.86,
+						"ms": 4484.042,
 						"dtype": "fp16",
-						"alloc": 2745,
+						"alloc": 2747,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 3341.631,
+						"ms": 4126.635,
 						"dtype": "fp16",
-						"alloc": 2804,
+						"alloc": 2801,
 						"reserved": null
 					},
 					"cpu": {
@@ -39085,6 +39068,1579 @@
 						"ms": 27015.69,
 						"dtype": "fp32",
 						"alloc": 12813,
+						"reserved": null
+					}
+				}
+			}
+		},
+		{
+			"slug": "apple-m1-pro-mlx-16gb",
+			"name": "Apple M1 Pro 16 GB (MLX)",
+			"backend": "mlx",
+			"memory": "16 GB unified",
+			"details": "",
+			"software": "macOS 27, mlx 0.32.4, torch 2.14",
+			"reference": false,
+			"page": "/devices/apple-m1-pro-mlx-16gb",
+			"measured": {
+				"from": "2026-11-12",
+				"to": "2026-11-18",
+				"rows": 264
+			},
+			"memory_kind": "process-footprint",
+			"tasks": [
+				"stereo",
+				"depth",
+				"matching",
+				"segmentation",
+				"classification",
+				"features"
+			],
+			"cpu": {
+				"name": "Apple M1 Pro 16 GB (CPU)",
+				"details": "10-core CPU (8 performance, 2 efficiency), PyTorch's default threads"
+			},
+			"times": {
+				"convnext_base.fb_in1k": {
+					"task": "classification",
+					"portable": {
+						"ms": 16.136,
+						"dtype": "fp16",
+						"alloc": 1201,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 16.163,
+						"dtype": "fp16",
+						"alloc": 1202,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1159.213,
+						"dtype": "fp32",
+						"alloc": 1172,
+						"reserved": null
+					}
+				},
+				"convnext_base": {
+					"task": "classification",
+					"portable": {
+						"ms": 16.191,
+						"dtype": "fp16",
+						"alloc": 1203,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 16.448,
+						"dtype": "fp16",
+						"alloc": 1204,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1179.136,
+						"dtype": "fp32",
+						"alloc": 1164,
+						"reserved": null
+					}
+				},
+				"convnext_base.fb_in22k_ft_in1k_384": {
+					"task": "classification",
+					"portable": {
+						"ms": 33.734,
+						"dtype": "fp16",
+						"alloc": 1203,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 33.948,
+						"dtype": "fp16",
+						"alloc": 1201,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1713.993,
+						"dtype": "fp32",
+						"alloc": 1226,
+						"reserved": null
+					}
+				},
+				"convnext_large.fb_in1k": {
+					"task": "classification",
+					"portable": {
+						"ms": 29.217,
+						"dtype": "fp16",
+						"alloc": 2335,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 29.334,
+						"dtype": "fp16",
+						"alloc": 2334,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1759.572,
+						"dtype": "fp32",
+						"alloc": 2231,
+						"reserved": null
+					}
+				},
+				"convnext_large": {
+					"task": "classification",
+					"portable": {
+						"ms": 29.623,
+						"dtype": "fp16",
+						"alloc": 2334,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 29.054,
+						"dtype": "fp16",
+						"alloc": 2334,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1676.083,
+						"dtype": "fp32",
+						"alloc": 2227,
+						"reserved": null
+					}
+				},
+				"convnext_large.fb_in22k_ft_in1k_384": {
+					"task": "classification",
+					"portable": {
+						"ms": 63.835,
+						"dtype": "fp16",
+						"alloc": 2336,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 63.97,
+						"dtype": "fp16",
+						"alloc": 2334,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 2723.25,
+						"dtype": "fp32",
+						"alloc": 2303,
+						"reserved": null
+					}
+				},
+				"convnext_small.fb_in1k": {
+					"task": "classification",
+					"portable": {
+						"ms": 12.288,
+						"dtype": "fp16",
+						"alloc": 807,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 12.534,
+						"dtype": "fp16",
+						"alloc": 807,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 823.559,
+						"dtype": "fp32",
+						"alloc": 789,
+						"reserved": null
+					}
+				},
+				"convnext_small.fb_in22k_ft_in1k": {
+					"task": "classification",
+					"portable": {
+						"ms": 12.229,
+						"dtype": "fp16",
+						"alloc": 808,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 12.464,
+						"dtype": "fp16",
+						"alloc": 807,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 805.6,
+						"dtype": "fp32",
+						"alloc": 790,
+						"reserved": null
+					}
+				},
+				"convnext_small.fb_in22k_ft_in1k_384": {
+					"task": "classification",
+					"portable": {
+						"ms": 25.498,
+						"dtype": "fp16",
+						"alloc": 807,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 25.035,
+						"dtype": "fp16",
+						"alloc": 809,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1241.836,
+						"dtype": "fp32",
+						"alloc": 838,
+						"reserved": null
+					}
+				},
+				"convnext_tiny.fb_in1k": {
+					"task": "classification",
+					"portable": {
+						"ms": 7.605,
+						"dtype": "fp16",
+						"alloc": 637,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 8.005,
+						"dtype": "fp16",
+						"alloc": 636,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 425.188,
+						"dtype": "fp32",
+						"alloc": 595,
+						"reserved": null
+					}
+				},
+				"convnext_tiny.fb_in22k_ft_in1k": {
+					"task": "classification",
+					"portable": {
+						"ms": 7.569,
+						"dtype": "fp16",
+						"alloc": 639,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 7.585,
+						"dtype": "fp16",
+						"alloc": 637,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 420.185,
+						"dtype": "fp32",
+						"alloc": 582,
+						"reserved": null
+					}
+				},
+				"convnext_tiny.fb_in22k_ft_in1k_384": {
+					"task": "classification",
+					"portable": {
+						"ms": 15.394,
+						"dtype": "fp16",
+						"alloc": 700,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 15.186,
+						"dtype": "fp16",
+						"alloc": 702,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 647.575,
+						"dtype": "fp32",
+						"alloc": 632,
+						"reserved": null
+					}
+				},
+				"convnextv2_base": {
+					"task": "classification",
+					"portable": {
+						"ms": 21.562,
+						"dtype": "fp16",
+						"alloc": 1184,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 20.038,
+						"dtype": "fp16",
+						"alloc": 1183,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1230.479,
+						"dtype": "fp32",
+						"alloc": 1009,
+						"reserved": null
+					}
+				},
+				"dinov2_vitl14_lc": {
+					"task": "classification",
+					"portable": {
+						"ms": 62.992,
+						"dtype": "fp16",
+						"alloc": 4218,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 175.476,
+						"dtype": "fp32",
+						"alloc": 2641,
+						"reserved": null
+					}
+				},
+				"efficientnet_b0": {
+					"task": "classification",
+					"portable": {
+						"ms": 4.795,
+						"dtype": "fp32",
+						"alloc": 346,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 4.488,
+						"dtype": "fp16",
+						"alloc": 336,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 265.896,
+						"dtype": "fp32",
+						"alloc": 311,
+						"reserved": null
+					}
+				},
+				"efficientnet_b4": {
+					"task": "classification",
+					"portable": {
+						"ms": 17.853,
+						"dtype": "fp16",
+						"alloc": 639,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 15.995,
+						"dtype": "fp16",
+						"alloc": 639,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1637.273,
+						"dtype": "fp32",
+						"alloc": 434,
+						"reserved": null
+					}
+				},
+				"efficientnet_v2_s": {
+					"task": "classification",
+					"portable": {
+						"ms": 17.201,
+						"dtype": "fp16",
+						"alloc": 541,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 16.374,
+						"dtype": "fp16",
+						"alloc": 541,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1730.388,
+						"dtype": "fp32",
+						"alloc": 480,
+						"reserved": null
+					}
+				},
+				"mobilenet_v2": {
+					"task": "classification",
+					"portable": {
+						"ms": 3.142,
+						"dtype": "fp16",
+						"alloc": 306,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 2.718,
+						"dtype": "fp16",
+						"alloc": 307,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 46.865,
+						"dtype": "fp32",
+						"alloc": 295,
+						"reserved": null
+					}
+				},
+				"mobilenet_v3_large": {
+					"task": "classification",
+					"portable": {
+						"ms": 3.564,
+						"dtype": "fp32",
+						"alloc": 334,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 3.163,
+						"dtype": "fp16",
+						"alloc": 325,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 132.669,
+						"dtype": "fp32",
+						"alloc": 297,
+						"reserved": null
+					}
+				},
+				"mobilenetv1_100": {
+					"task": "classification",
+					"portable": {
+						"ms": 2.378,
+						"dtype": "fp16",
+						"alloc": 353,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 233.789,
+						"dtype": "fp32",
+						"alloc": 341,
+						"reserved": null
+					}
+				},
+				"regnety_160": {
+					"task": "classification",
+					"portable": {
+						"ms": 22.537,
+						"dtype": "fp16",
+						"alloc": 1038,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 18.3,
+						"dtype": "fp16",
+						"alloc": 1038,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 71.953,
+						"dtype": "fp32",
+						"alloc": 869,
+						"reserved": null
+					}
+				},
+				"repvit_m0_9": {
+					"task": "classification",
+					"portable": {
+						"ms": 5.62,
+						"dtype": "fp16",
+						"alloc": 370,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 250.136,
+						"dtype": "fp32",
+						"alloc": 358,
+						"reserved": null
+					}
+				},
+				"repvit_m0_9.dist_450e_in1k": {
+					"task": "classification",
+					"portable": {
+						"ms": 4.454,
+						"dtype": "fp16",
+						"alloc": 368,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 230.575,
+						"dtype": "fp32",
+						"alloc": 360,
+						"reserved": null
+					}
+				},
+				"repvit_m1_0": {
+					"task": "classification",
+					"portable": {
+						"ms": 5.408,
+						"dtype": "fp16",
+						"alloc": 397,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 297.971,
+						"dtype": "fp32",
+						"alloc": 385,
+						"reserved": null
+					}
+				},
+				"repvit_m1_0.dist_450e_in1k": {
+					"task": "classification",
+					"portable": {
+						"ms": 5.475,
+						"dtype": "fp16",
+						"alloc": 400,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 267.491,
+						"dtype": "fp32",
+						"alloc": 380,
+						"reserved": null
+					}
+				},
+				"repvit_m1_1": {
+					"task": "classification",
+					"portable": {
+						"ms": 4.566,
+						"dtype": "fp16",
+						"alloc": 411,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 277.488,
+						"dtype": "fp32",
+						"alloc": 385,
+						"reserved": null
+					}
+				},
+				"repvit_m1_1.dist_450e_in1k": {
+					"task": "classification",
+					"portable": {
+						"ms": 4.755,
+						"dtype": "fp16",
+						"alloc": 416,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 293.158,
+						"dtype": "fp32",
+						"alloc": 384,
+						"reserved": null
+					}
+				},
+				"repvit_m1_5": {
+					"task": "classification",
+					"portable": {
+						"ms": 7.079,
+						"dtype": "fp16",
+						"alloc": 488,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 514.005,
+						"dtype": "fp32",
+						"alloc": 435,
+						"reserved": null
+					}
+				},
+				"repvit_m1_5.dist_450e_in1k": {
+					"task": "classification",
+					"portable": {
+						"ms": 7.917,
+						"dtype": "fp32",
+						"alloc": 536,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 473.991,
+						"dtype": "fp32",
+						"alloc": 446,
+						"reserved": null
+					}
+				},
+				"repvit_m2_3": {
+					"task": "classification",
+					"portable": {
+						"ms": 10.721,
+						"dtype": "fp16",
+						"alloc": 609,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 788.329,
+						"dtype": "fp32",
+						"alloc": 543,
+						"reserved": null
+					}
+				},
+				"repvit_m2_3.dist_450e_in1k": {
+					"task": "classification",
+					"portable": {
+						"ms": 10.955,
+						"dtype": "fp16",
+						"alloc": 622,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 769.995,
+						"dtype": "fp32",
+						"alloc": 534,
+						"reserved": null
+					}
+				},
+				"resnet152": {
+					"task": "classification",
+					"portable": {
+						"ms": 16.957,
+						"dtype": "fp16",
+						"alloc": 724,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 16.776,
+						"dtype": "fp16",
+						"alloc": 722,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 82.073,
+						"dtype": "fp32",
+						"alloc": 714,
+						"reserved": null
+					}
+				},
+				"resnet18": {
+					"task": "classification",
+					"portable": {
+						"ms": 3.737,
+						"dtype": "fp16",
+						"alloc": 373,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 4.248,
+						"dtype": "fp32",
+						"alloc": 388,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 9.733,
+						"dtype": "fp32",
+						"alloc": 334,
+						"reserved": null
+					}
+				},
+				"resnet50": {
+					"task": "classification",
+					"portable": {
+						"ms": 6.678,
+						"dtype": "fp16",
+						"alloc": 495,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 7.123,
+						"dtype": "fp16",
+						"alloc": 492,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 25.235,
+						"dtype": "fp32",
+						"alloc": 433,
+						"reserved": null
+					}
+				},
+				"starnet_s1": {
+					"task": "classification",
+					"portable": {
+						"ms": 3.283,
+						"dtype": "fp16",
+						"alloc": 328,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 207.161,
+						"dtype": "fp32",
+						"alloc": 337,
+						"reserved": null
+					}
+				},
+				"starnet_s2": {
+					"task": "classification",
+					"portable": {
+						"ms": 5.636,
+						"dtype": "fp16",
+						"alloc": 337,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 190.62,
+						"dtype": "fp32",
+						"alloc": 347,
+						"reserved": null
+					}
+				},
+				"starnet_s3": {
+					"task": "classification",
+					"portable": {
+						"ms": 5.012,
+						"dtype": "fp32",
+						"alloc": 381,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 289.969,
+						"dtype": "fp32",
+						"alloc": 361,
+						"reserved": null
+					}
+				},
+				"starnet_s4": {
+					"task": "classification",
+					"portable": {
+						"ms": 5.885,
+						"dtype": "fp16",
+						"alloc": 385,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 413.315,
+						"dtype": "fp32",
+						"alloc": 374,
+						"reserved": null
+					}
+				},
+				"depth-anything-v2-b": {
+					"task": "depth",
+					"portable": {
+						"ms": 200.198,
+						"dtype": "fp16",
+						"alloc": 2004,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 192.469,
+						"dtype": "fp16",
+						"alloc": 1931,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 642.075,
+						"dtype": "fp32",
+						"alloc": 2652,
+						"reserved": null
+					}
+				},
+				"depth-anything-v2-l": {
+					"task": "depth",
+					"portable": {
+						"ms": 582.467,
+						"dtype": "fp16",
+						"alloc": 2859,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 548.252,
+						"dtype": "fp16",
+						"alloc": 2788,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1943.922,
+						"dtype": "fp32",
+						"alloc": 5429,
+						"reserved": null
+					}
+				},
+				"depth-anything-v2-metric-hypersim-b": {
+					"task": "depth",
+					"portable": {
+						"ms": 191.193,
+						"dtype": "fp16",
+						"alloc": 2003,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 189.225,
+						"dtype": "fp16",
+						"alloc": 1929,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 621.628,
+						"dtype": "fp32",
+						"alloc": 2655,
+						"reserved": null
+					}
+				},
+				"depth-anything-v2-metric-hypersim-l": {
+					"task": "depth",
+					"portable": {
+						"ms": 596.319,
+						"dtype": "fp16",
+						"alloc": 2811,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 534.298,
+						"dtype": "fp16",
+						"alloc": 2785,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1981.612,
+						"dtype": "fp32",
+						"alloc": 5425,
+						"reserved": null
+					}
+				},
+				"depth-anything-v2-metric-hypersim-s": {
+					"task": "depth",
+					"portable": {
+						"ms": 79.857,
+						"dtype": "fp16",
+						"alloc": 1072,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 73.154,
+						"dtype": "fp16",
+						"alloc": 963,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 269.346,
+						"dtype": "fp32",
+						"alloc": 1410,
+						"reserved": null
+					}
+				},
+				"depth-anything-v2-metric-vkitti-b": {
+					"task": "depth",
+					"portable": {
+						"ms": 193.503,
+						"dtype": "fp16",
+						"alloc": 2007,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 185.244,
+						"dtype": "fp16",
+						"alloc": 1930,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 634.523,
+						"dtype": "fp32",
+						"alloc": 2650,
+						"reserved": null
+					}
+				},
+				"depth-anything-v2-metric-vkitti-l": {
+					"task": "depth",
+					"portable": {
+						"ms": 562.482,
+						"dtype": "fp16",
+						"alloc": 2813,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 535.252,
+						"dtype": "fp16",
+						"alloc": 2787,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1948.885,
+						"dtype": "fp32",
+						"alloc": 5428,
+						"reserved": null
+					}
+				},
+				"depth-anything-v2-metric-vkitti-s": {
+					"task": "depth",
+					"portable": {
+						"ms": 80.292,
+						"dtype": "fp16",
+						"alloc": 1070,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 75,
+						"dtype": "fp16",
+						"alloc": 915,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 252.321,
+						"dtype": "fp32",
+						"alloc": 1410,
+						"reserved": null
+					}
+				},
+				"depth-anything-v2-s": {
+					"task": "depth",
+					"portable": {
+						"ms": 82.365,
+						"dtype": "fp16",
+						"alloc": 1065,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 79.089,
+						"dtype": "fp16",
+						"alloc": 911,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 273.811,
+						"dtype": "fp32",
+						"alloc": 1406,
+						"reserved": null
+					}
+				},
+				"distill-any-depth-b": {
+					"task": "depth",
+					"portable": {
+						"ms": 210.521,
+						"dtype": "fp16",
+						"alloc": 2005,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 203.235,
+						"dtype": "fp16",
+						"alloc": 1931,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 625.485,
+						"dtype": "fp32",
+						"alloc": 2651,
+						"reserved": null
+					}
+				},
+				"distill-any-depth-l": {
+					"task": "depth",
+					"portable": {
+						"ms": 594.915,
+						"dtype": "fp16",
+						"alloc": 2862,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 567.967,
+						"dtype": "fp16",
+						"alloc": 2789,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1956.661,
+						"dtype": "fp32",
+						"alloc": 5434,
+						"reserved": null
+					}
+				},
+				"distill-any-depth-s": {
+					"task": "depth",
+					"portable": {
+						"ms": 83.332,
+						"dtype": "fp16",
+						"alloc": 1065,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 76.721,
+						"dtype": "fp16",
+						"alloc": 913,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 243.404,
+						"dtype": "fp32",
+						"alloc": 1412,
+						"reserved": null
+					}
+				},
+				"c-radio-v3-b": {
+					"task": "features",
+					"portable": {
+						"ms": 16.393,
+						"dtype": "fp16",
+						"alloc": 934,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 56.686,
+						"dtype": "fp32",
+						"alloc": 688,
+						"reserved": null
+					}
+				},
+				"c-radio-v3-g": {
+					"task": "features",
+					"portable": {
+						"ms": 158.523,
+						"dtype": "fp16",
+						"alloc": 5152,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 428.137,
+						"dtype": "fp32",
+						"alloc": 4743,
+						"reserved": null
+					}
+				},
+				"c-radio-v3-h": {
+					"task": "features",
+					"portable": {
+						"ms": 96.384,
+						"dtype": "fp16",
+						"alloc": 3178,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 253.58,
+						"dtype": "fp32",
+						"alloc": 2801,
+						"reserved": null
+					}
+				},
+				"c-radio-v3-l": {
+					"task": "features",
+					"portable": {
+						"ms": 47.364,
+						"dtype": "fp16",
+						"alloc": 1879,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 144.384,
+						"dtype": "fp32",
+						"alloc": 1527,
+						"reserved": null
+					}
+				},
+				"convnext_base.fb_in22k": {
+					"task": "features",
+					"portable": {
+						"ms": 16.042,
+						"dtype": "fp16",
+						"alloc": 1360,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 16.1,
+						"dtype": "fp16",
+						"alloc": 1358,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1311.523,
+						"dtype": "fp32",
+						"alloc": 1346,
+						"reserved": null
+					}
+				},
+				"convnext_large.fb_in22k": {
+					"task": "features",
+					"portable": {
+						"ms": 29.087,
+						"dtype": "fp16",
+						"alloc": 2569,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 29.102,
+						"dtype": "fp16",
+						"alloc": 2570,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 2216.268,
+						"dtype": "fp32",
+						"alloc": 2484,
+						"reserved": null
+					}
+				},
+				"convnext_small.fb_in22k": {
+					"task": "features",
+					"portable": {
+						"ms": 12.016,
+						"dtype": "fp16",
+						"alloc": 925,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 12.08,
+						"dtype": "fp16",
+						"alloc": 925,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 962.878,
+						"dtype": "fp32",
+						"alloc": 921,
+						"reserved": null
+					}
+				},
+				"convnext_tiny.fb_in22k": {
+					"task": "features",
+					"portable": {
+						"ms": 7.433,
+						"dtype": "fp16",
+						"alloc": 754,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 7.532,
+						"dtype": "fp16",
+						"alloc": 754,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 524.243,
+						"dtype": "fp32",
+						"alloc": 712,
+						"reserved": null
+					}
+				},
+				"dinov2-vitb14": {
+					"task": "features",
+					"portable": {
+						"ms": 18.508,
+						"dtype": "fp16",
+						"alloc": 807,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 53.988,
+						"dtype": "fp32",
+						"alloc": 503,
+						"reserved": null
+					}
+				},
+				"dinov2-vitb14-reg": {
+					"task": "features",
+					"portable": {
+						"ms": 18.886,
+						"dtype": "fp16",
+						"alloc": 808,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 55.538,
+						"dtype": "fp32",
+						"alloc": 503,
+						"reserved": null
+					}
+				},
+				"dinov2-vitg14": {
+					"task": "features",
+					"portable": {
+						"ms": 193.441,
+						"dtype": "fp16",
+						"alloc": 3223,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 506.201,
+						"dtype": "fp32",
+						"alloc": 4502,
+						"reserved": null
+					}
+				},
+				"dinov2-vitg14-reg": {
+					"task": "features",
+					"portable": {
+						"ms": 205.67,
+						"dtype": "fp16",
+						"alloc": 3204,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 505.314,
+						"dtype": "fp32",
+						"alloc": 4503,
+						"reserved": null
+					}
+				},
+				"dinov2-vitl14": {
+					"task": "features",
+					"portable": {
+						"ms": 59.703,
+						"dtype": "fp16",
+						"alloc": 1575,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 174.16,
+						"dtype": "fp32",
+						"alloc": 1324,
+						"reserved": null
+					}
+				},
+				"dinov2-vitl14-reg": {
+					"task": "features",
+					"portable": {
+						"ms": 58.653,
+						"dtype": "fp16",
+						"alloc": 1595,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 169.155,
+						"dtype": "fp32",
+						"alloc": 1324,
+						"reserved": null
+					}
+				},
+				"dinov2-vits14": {
+					"task": "features",
+					"portable": {
+						"ms": 8.602,
+						"dtype": "fp16",
+						"alloc": 382,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 21.526,
+						"dtype": "fp32",
+						"alloc": 247,
+						"reserved": null
+					}
+				},
+				"dinov2-vits14-reg": {
+					"task": "features",
+					"portable": {
+						"ms": 8.139,
+						"dtype": "fp16",
+						"alloc": 382,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 23.319,
+						"dtype": "fp32",
+						"alloc": 249,
+						"reserved": null
+					}
+				},
+				"dinov3-convnext-base": {
+					"task": "features",
+					"portable": {
+						"ms": 16.212,
+						"dtype": "fp16",
+						"alloc": 501,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 16.492,
+						"dtype": "fp16",
+						"alloc": 503,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1090.63,
+						"dtype": "fp32",
+						"alloc": 508,
+						"reserved": null
+					}
+				},
+				"dinov3-convnext-large": {
+					"task": "features",
+					"portable": {
+						"ms": 29.05,
+						"dtype": "fp16",
+						"alloc": 841,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 28.982,
+						"dtype": "fp16",
+						"alloc": 839,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1673.047,
+						"dtype": "fp32",
+						"alloc": 917,
+						"reserved": null
+					}
+				},
+				"dinov3-convnext-small": {
+					"task": "features",
+					"portable": {
+						"ms": 12.008,
+						"dtype": "fp16",
+						"alloc": 377,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 11.868,
+						"dtype": "fp16",
+						"alloc": 378,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 820.807,
+						"dtype": "fp32",
+						"alloc": 362,
+						"reserved": null
+					}
+				},
+				"dinov3-convnext-tiny": {
+					"task": "features",
+					"portable": {
+						"ms": 8.022,
+						"dtype": "fp16",
+						"alloc": 306,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 8.001,
+						"dtype": "fp16",
+						"alloc": 305,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 522.78,
+						"dtype": "fp32",
+						"alloc": 296,
+						"reserved": null
+					}
+				},
+				"dinov3-vitb16": {
+					"task": "features",
+					"portable": {
+						"ms": 16.136,
+						"dtype": "fp16",
+						"alloc": 784,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 55.664,
+						"dtype": "fp32",
+						"alloc": 489,
+						"reserved": null
+					}
+				},
+				"dinov3-vith16plus": {
+					"task": "features",
+					"portable": {
+						"ms": 133.347,
+						"dtype": "fp16",
+						"alloc": 2605,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 352.1,
+						"dtype": "fp32",
+						"alloc": 3375,
+						"reserved": null
+					}
+				},
+				"dinov3-vitl16": {
+					"task": "features",
+					"portable": {
+						"ms": 54.805,
+						"dtype": "fp16",
+						"alloc": 1597,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 158.604,
+						"dtype": "fp32",
+						"alloc": 1321,
+						"reserved": null
+					}
+				},
+				"dinov3-vits16": {
+					"task": "features",
+					"portable": {
+						"ms": 8.32,
+						"dtype": "fp32",
+						"alloc": 346,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 27.12,
+						"dtype": "fp32",
+						"alloc": 249,
+						"reserved": null
+					}
+				},
+				"tipsv2-b14": {
+					"task": "features",
+					"portable": {
+						"ms": 19.392,
+						"dtype": "fp16",
+						"alloc": 797,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 72.148,
+						"dtype": "fp32",
+						"alloc": 524,
+						"reserved": null
+					}
+				},
+				"tipsv2-l14": {
+					"task": "features",
+					"portable": {
+						"ms": 56.877,
+						"dtype": "fp16",
+						"alloc": 1542,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 196.144,
+						"dtype": "fp32",
+						"alloc": 1342,
+						"reserved": null
+					}
+				},
+				"romav2": {
+					"task": "matching",
+					"portable": {
+						"ms": 6235.135,
+						"dtype": "fp32",
+						"alloc": 4896,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 3931.093,
+						"dtype": "fp32",
+						"alloc": 4178,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 35731.579,
+						"dtype": "fp32",
+						"alloc": 12608,
+						"reserved": null
+					}
+				},
+				"dinov2-b-linear-ade20k": {
+					"task": "segmentation",
+					"portable": {
+						"ms": 929.355,
+						"dtype": "fp32",
+						"alloc": 3844,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 1238.923,
+						"dtype": "fp32",
+						"alloc": 1888,
+						"reserved": null
+					}
+				},
+				"dinov2-l-linear-ade20k": {
+					"task": "segmentation",
+					"portable": {
+						"ms": 1348.301,
+						"dtype": "fp16",
+						"alloc": 3270,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 2934.761,
+						"dtype": "fp32",
+						"alloc": 2759,
+						"reserved": null
+					}
+				},
+				"dinov2-s-linear-ade20k": {
+					"task": "segmentation",
+					"portable": {
+						"ms": 707.53,
+						"dtype": "fp32",
+						"alloc": 2751,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 811.014,
+						"dtype": "fp32",
+						"alloc": 1547,
+						"reserved": null
+					}
+				},
+				"crestereo-eth3d": {
+					"task": "stereo",
+					"portable": {
+						"ms": 4307.98,
+						"dtype": "fp16",
+						"alloc": 2543,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 3058.233,
+						"dtype": "fp16",
+						"alloc": 2812,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 21063.132,
+						"dtype": "fp32",
+						"alloc": 3963,
 						"reserved": null
 					}
 				}

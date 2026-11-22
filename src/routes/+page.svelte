@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '#lib/base.ts';
 	import CopyCommand from '#lib/components/CopyCommand.svelte';
 	import SpeedChart from '#lib/components/SpeedChart.svelte';
 	import { data, LINKS, REFERENCE, SITE_URL, TASK_META, TASK_ORDER } from '#lib/site.ts';
@@ -53,7 +54,7 @@
 			<div class="actions">
 				<CopyCommand command="pip install fastforks" />
 				<div class="buttons">
-					<a class="button primary" href="/models">Browse {t.models} models</a>
+					<a class="button primary" href="{base}/models">Browse {t.models} models</a>
 					<a class="button" href={LINKS.github}>GitHub ↗</a>
 				</div>
 			</div>
@@ -145,7 +146,7 @@ depth.<span class="k">load</span>(<span class="s">"depth-anything-v2-s"</span>)(
 				{@const m = TASK_META[id]}
 				{@const task = data.tasks.find((x) => x.id === id)!}
 				<li>
-					<a href="/models?task={id}">
+					<a href="{base}/models?task={id}">
 						<span class="count">{task.models.length}</span>
 						<h3>{m.name}</h3>
 						<code class="call">{m.pkg}.load(…) → {m.call}</code>
@@ -163,8 +164,8 @@ depth.<span class="k">load</span>(<span class="s">"depth-anything-v2-s"</span>)(
 		<h2 id="pipelines-title">Pipelines</h2>
 		<p class="lede">
 			Models chained with GPU geometry:
-			<a href="/sfm">structure from motion</a>, <a href="/stereo-geometry">calibrated stereo and rectification</a>,
-			<a href="/pipelines#pose">two-view pose with RANSAC</a>. <a href="/pipelines">All pipelines →</a>
+			<a href="{base}/sfm">structure from motion</a>, <a href="{base}/stereo-geometry">calibrated stereo and rectification</a>,
+			<a href="{base}/pipelines#pose">two-view pose with RANSAC</a>. <a href="{base}/pipelines">All pipelines →</a>
 		</p>
 	</div>
 </section>

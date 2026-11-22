@@ -14,7 +14,8 @@
 		"fix": "vp check --fix",
 		"sync": "node scripts/sync-data.ts",
 		"build:prod": "VITE_SITE_URL=https://fastforks.dev vp build",
-		"ship": "pnpm build:prod && wrangler pages deploy build --project-name=fastforks --branch=main --commit-dirty=true"
+		"ship": "VITE_SITE_URL=https://fastforks.dev pnpm build:versions && wrangler pages deploy dist --project-name=fastforks --branch=main --commit-dirty=true",
+		"build:versions": "node scripts/build-versions.ts"
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-static": "4.0.1",

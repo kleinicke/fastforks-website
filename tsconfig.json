@@ -5,6 +5,7 @@
 	"compilerOptions": {
 		"strict": true,
 		"resolveJsonModule": true,
+		"paths": { "#data/*": ["./src/lib/data/*"] },
 		"allowImportingTsExtensions": true,
 		"types": ["$app/types", "node"]
 	}

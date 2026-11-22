@@ -1,8 +1,10 @@
 <script lang="ts">
+	import { base } from '#lib/base.ts';
 	import '../app.css';
 	import { afterNavigate, beforeNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import { LINKS, SITE_URL } from '#lib/site.ts';
+	import { CURRENT, LATEST, VERSION_OPTIONS, versionBase } from '#lib/version.ts';
 
 	let { children } = $props();
 	// Smooth scrolling (app.css) is for jumps within a page: a new page starts at its top (or its saved position)
@@ -13,21 +15,30 @@
 	afterNavigate(() => {
 		requestAnimationFrame(() => document.documentElement.style.removeProperty('scroll-behavior'));
 	});
-	const canonical = $derived(SITE_URL + (page.url.pathname === '/' ? '/' : page.url.pathname));
+	// The page's path without the version prefix (/models/x), the same in every version.
+	const path = $derived(page.url.pathname.slice(base.length) || '/');
+	const canonical = $derived(SITE_URL + versionBase(CURRENT) + (path === '/' ? '/' : path));
+	// Only the latest release is indexed; older releases and the development state are for people.
+	const indexed = CURRENT === LATEST;
 	// The header marks the part a page belongs to: the models (table and cards), or the docs (guides, tasks, devices).
 	const section = $derived(
-		page.url.pathname === '/models' || page.url.pathname.startsWith('/models/')
+		path === '/models' || path.startsWith('/models/')
 			? 'models'
-			: ['/pipelines', '/sfm', '/stereo-geometry'].includes(page.url.pathname)
+			: ['/pipelines', '/sfm', '/stereo-geometry'].includes(path)
 				? 'pipelines'
-				: ['/', '/impressum', '/datenschutz'].includes(page.url.pathname)
+				: ['/', '/impressum', '/datenschutz'].includes(path)
 					? null
 					: 'docs'
 	);
+	// Same page in another version (a page that version lacks shows its not-found page, which links to its start page).
+	const switchTo = (v: string) => {
+		location.href = versionBase(v) + path + page.url.search + page.url.hash;
+	};
 </script>
 
 <svelte:head>
 	<link rel="canonical" href={canonical} />
+	{#if !indexed}<meta name="robots" content="noindex" />{/if}
 	<meta property="og:url" content={canonical} />
 	<meta property="og:type" content="website" />
 	<meta property="og:site_name" content="fastforks" />
@@ -42,7 +53,7 @@
 
 <header class="site-header">
 	<div class="wrap bar">
-		<a class="logo" href="/" aria-label="fastforks home">
+		<a class="logo" href="{base}/" aria-label="fastforks home">
 			<svg viewBox="0 0 32 32" aria-hidden="true"
 				><rect width="32" height="32" rx="7" /><path
 					d="M10 7v8a6 6 0 0 0 12 0V7M16 21v5M16 7v8"
@@ -51,13 +62,26 @@
 			<span>fastforks</span>
 		</a>
 		<nav aria-label="Main">
-			<a href="/models" aria-current={section === 'models' ? 'page' : undefined}>Models</a>
-			<a href="/pipelines" aria-current={section === 'pipelines' ? 'page' : undefined}>Pipelines</a>
+			<a href="{base}/models" aria-current={section === 'models' ? 'page' : undefined}>Models</a>
+			<a href="{base}/pipelines" aria-current={section === 'pipelines' ? 'page' : undefined}>Pipelines</a>
 			<a href={LINKS.usage} aria-current={section === 'docs' ? 'page' : undefined}>Docs</a>
 			<a href={LINKS.github}>GitHub ↗</a>
+			{#if VERSION_OPTIONS.length > 1}
+				<select class="version" aria-label="Site version" value={CURRENT} onchange={(e) => switchTo(e.currentTarget.value)}>
+					{#each VERSION_OPTIONS as o (o.value)}<option value={o.value}>{o.label}</option>{/each}
+				</select>
+			{/if}
 		</nav>
 	</div>
 </header>
+{#if !indexed && VERSION_OPTIONS.length > 1}
+	<p class="notice">
+		{#if CURRENT === 'next'}You are looking at the development state of fastforks: results that are not in a release yet.{:else}You
+			are looking at an older release, {CURRENT}.{/if}
+		<!-- A button, not a link: the latest release lives outside this build's base path, which prerendering rejects. -->
+		<button type="button" onclick={() => LATEST && switchTo(LATEST)}>Go to the latest release{LATEST ? ` (${LATEST})` : ''}</button>
+	</p>
+{/if}
 
 <main id="main">
 	{@render children()}
@@ -146,6 +170,32 @@
 		display: flex;
 		gap: clamp(0.9rem, 2.5vw, 2rem);
 		font-size: 0.88rem;
+	}
+	.version {
+		font: inherit;
+		font-size: 0.85rem;
+		color: var(--ink);
+		background: var(--surface);
+		border: 1px solid var(--line);
+		border-radius: 6px;
+		padding: 0.15rem 0.4rem;
+	}
+	.notice {
+		margin: 0;
+		padding: 0.5rem 1rem;
+		text-align: center;
+		font-size: 0.9rem;
+		background: var(--surface);
+		border-bottom: 1px solid var(--line);
+	}
+	.notice button {
+		font: inherit;
+		color: inherit;
+		background: none;
+		border: 0;
+		padding: 0;
+		text-decoration: underline;
+		cursor: pointer;
 	}
 	nav a {
 		white-space: nowrap;

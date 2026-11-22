@@ -2,23 +2,34 @@
 //
 //   pnpm sync                      # uses ../fastforks
 //   FASTFORKS_REPO=/path pnpm sync
+//   pnpm sync --out <dir>          # or DATA_OUT=<dir>; default src/lib/data (models.json, benchmarks.json, docs/, cards/)
 //
 // Speed numbers come from docs/overview.md (generated there by tools/gen_docs.py: one standard input per task,
 // measured on the reference GPU), the other devices from docs/data/devices.toml and docs/data/speed/. Licences come from `fastforks list --format json`. Nothing here measures anything.
 import { execFileSync } from 'node:child_process';
-import { existsSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { renderDocs, type ModeRow } from './docs.ts';
 
 const repo = resolve(process.env.FASTFORKS_REPO ?? '../fastforks');
-const out = resolve('src/lib/data/models.json');
+// FASTFORKS_PYTHON=<python>: run the repo's tools with that interpreter (put the repo's src and tools on PYTHONPATH)
+// instead of `uv run --project <repo>`, e.g. for a frozen snapshot that must not build an environment.
+const py = process.env.FASTFORKS_PYTHON;
+const pyCmd = (...args: string[]): [string, string[]] =>
+	py
+		? [py, args]
+		: ['uv', ['run', '--project', repo, ...(args[0] === '-m' ? ['fastforks', ...args.slice(2)] : ['python', ...args])]];
+const argOut = process.argv.indexOf('--out');
+const dataDir = resolve((argOut >= 0 ? process.argv[argOut + 1] : undefined) ?? process.env.DATA_OUT ?? 'src/lib/data');
+mkdirSync(dataDir, { recursive: true });
+const out = resolve(dataDir, 'models.json');
 // Docs pages rendered for the site (src/lib/data/docs/), plus each variant's per-backend time and memory.
-const docs = renderDocs(repo, resolve('src/lib/data/docs'));
+const docs = renderDocs(repo, resolve(dataDir, 'docs'));
 // Model cards (/models/<family>): structured per-family data from tools/site_data.py (card, licences, weights files,
 // every measured speed / quality / device row). The site renders it; nothing is computed here.
-const cardsDir = resolve('src/lib/data/cards');
+const cardsDir = resolve(dataDir, 'cards');
 rmSync(cardsDir, { recursive: true, force: true });
-execFileSync('uv', ['run', '--project', repo, 'python', 'tools/site_data.py', '--out', cardsDir], {
+execFileSync(...pyCmd('tools/site_data.py', '--out', cardsDir), {
 	cwd: repo,
 	stdio: ['ignore', 'inherit', 'inherit']
 });
@@ -304,7 +315,7 @@ for (const line of md) {
 
 // Licences for every model (also the ones the overview leaves out).
 const list = JSON.parse(
-	execFileSync('uv', ['run', '--project', repo, 'fastforks', 'list', '--format', 'json'], {
+	execFileSync(...pyCmd('-m', 'fastforks', 'list', '--format', 'json'), {
 		cwd: repo,
 		encoding: 'utf8',
 		stdio: ['ignore', 'pipe', 'inherit']
@@ -522,7 +533,7 @@ console.log(
 	}
 	// Most widely measured benchmark first.
 	for (const t of Object.values(byTask)) t.datasets.sort((a, b) => b.count - a.count || a.id.localeCompare(b.id));
-	const benchOut = resolve('src/lib/data/benchmarks.json');
+	const benchOut = resolve(dataDir, 'benchmarks.json');
 	writeFileSync(benchOut, JSON.stringify(byTask) + '\n');
 	console.log(`wrote ${benchOut}: ${Object.values(byTask).reduce((n, t) => n + t.datasets.length, 0)} benchmarks`);
 }

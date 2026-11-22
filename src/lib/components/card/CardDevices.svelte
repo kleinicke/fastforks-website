@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '#lib/base.ts';
 	import { dt, mib, ms, type DeviceRows } from '#lib/cards.ts';
 
 	let { devices }: { devices: DeviceRows[] } = $props();
@@ -29,7 +30,7 @@
 						<tr class:first={i === 0}>
 							{#if i === 0}
 								<th scope="rowgroup" rowspan={d.rows.length}>
-									<a href="/devices/{d.slug}">{d.name}</a>
+									<a href="{base}/devices/{d.slug}">{d.name}</a>
 									<small>{d.backend.toUpperCase()}, torch {d.torch}, {d.date}</small>
 								</th>
 							{/if}

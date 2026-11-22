@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '#lib/base.ts';
 	import { page } from '$app/state';
 </script>
 
@@ -11,7 +12,7 @@
 	<div class="wrap">
 		<p class="eyebrow">{page.status}</p>
 		<h1>{page.status === 404 ? 'This page is not here.' : 'Something went wrong.'}</h1>
-		<p class="lede">Try the <a href="/">start page</a> or the <a href="/models">model list</a>.</p>
+		<p class="lede">Try the <a href="{base}/">start page</a> or the <a href="{base}/models">model list</a>.</p>
 	</div>
 </section>
 

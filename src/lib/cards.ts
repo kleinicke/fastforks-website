@@ -1,7 +1,7 @@
 // Model cards (/models/<family>): one JSON file per family, written by the fastforks repo's tools/site_data.py
 // (`pnpm sync`). Loaded lazily so a page's bundle carries only its own family. Nothing here computes a measurement;
 // the helpers below only pick, label and format rows.
-import cardIndex from './data/cards/index.json';
+import cardIndex from '#data/cards/index.json';
 
 export type Mode = 'original32' | 'original16' | 'portable32' | 'portable' | 'kernels';
 
@@ -53,6 +53,24 @@ export type SpeedInput = {
 			{ ms: number; crop_ms: number; network_ms: number; rest_ms: number; network_has_decode: boolean }
 		>
 	>;
+};
+/** One measured run with an explicit `stream` option (docs/data/speed_options.jsonl): same build, input and workload. */
+export type StreamRow = {
+	ref: string;
+	mode: string;
+	input: string;
+	options: { stream: boolean };
+	status?: string;
+	ms?: number | null;
+	peak_alloc_mb?: number | null;
+	peak_reserved_mb?: number | null;
+	load_s?: number | null;
+	gpu?: string;
+	torch?: string;
+	date?: string;
+	commit?: string;
+	scene?: string;
+	protocol?: string;
 };
 export type DeviceRow = {
 	mode: string;
@@ -143,6 +161,8 @@ export type Variant = {
 	input_size: string;
 	tested_max: { size: string; alloc_mib: number; reserved_mib: number } | null;
 	speed: { standard: string; inputs: SpeedInput[] };
+	/** Explicit `stream` runs of this checkpoint, both settings and out-of-memory runs included; [] when none. */
+	streaming?: StreamRow[];
 	devices: DeviceRows[];
 	quality: Dataset[];
 	/** One rendered example output (tools/examples.py), or null when none is rendered yet. */
@@ -222,13 +242,17 @@ export const UPCOMING = new Set(
 	(cardIndex as CardIndex).families.flatMap((f) => f.variants.filter((v) => !v.released).flatMap((v) => [v.id, v.name]))
 );
 
-const files = import.meta.glob<Card>(['./data/cards/*.json', '!./data/cards/index.json'], { import: 'default' });
-const PREFIX = './data/cards/';
+// The keys of a glob over an alias differ by build (relative, root-absolute, /@fs/...), so slugs come from the tail.
+const files = Object.fromEntries(
+	Object.entries(import.meta.glob<Card>(['#data/cards/*.json', '!#data/cards/index.json'], { import: 'default' })).map(
+		([k, load]) => [k.match(/([^/]+)\.json$/)![1], load]
+	)
+);
 
-export const cardSlugs = () => Object.keys(files).map((k) => k.slice(PREFIX.length, -'.json'.length));
+export const cardSlugs = () => Object.keys(files);
 
 export async function loadCard(family: string): Promise<Card | null> {
-	const f = files[`${PREFIX}${family}.json`];
+	const f = files[family];
 	return f ? await f() : null;
 }
 

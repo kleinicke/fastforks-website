@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '#lib/base.ts';
 	import { data, DEVICES, modelHref, REFERENCE, TASK_META, TASK_ORDER, fmtMs, timings, type Timing } from '#lib/site.ts';
 
 	const LIMIT = 8;
@@ -119,10 +120,10 @@
 				· every release is checked against these times
 			{:else}
 				· a survey on {device.measured?.to}, fastest passing dtype per mode, no original timed here ·
-				<a href={device.page}>device page</a>
+				<a href="{base}{device.page}">device page</a>
 			{/if}
 		</p>
-		<a class="button more" href="/models?task={selected}{device.reference ? '' : `&device=${device.slug}`}"
+		<a class="button more" href="{base}/models?task={selected}{device.reference ? '' : `&device=${device.slug}`}"
 			>All {all.length} {TASK_META[selected].name.toLowerCase()} models in the table →</a
 		>
 	</div>

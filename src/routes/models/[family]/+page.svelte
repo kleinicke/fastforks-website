@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '#lib/base.ts';
 	import { onMount } from 'svelte';
 	import { replaceState } from '$app/navigation';
 	import DocPage from '#lib/components/DocPage.svelte';
@@ -6,6 +7,7 @@
 	import CardSpeed from '#lib/components/card/CardSpeed.svelte';
 	import CardQuality from '#lib/components/card/CardQuality.svelte';
 	import CardDevices from '#lib/components/card/CardDevices.svelte';
+	import CardStreaming from '#lib/components/card/CardStreaming.svelte';
 	import CardLicence from '#lib/components/card/CardLicence.svelte';
 	import CardExample from '#lib/components/card/CardExample.svelte';
 	import CardPose from '#lib/components/card/CardPose.svelte';
@@ -103,6 +105,7 @@
 	const SECTIONS = $derived([
 		['use', 'Use it'],
 		['speed', 'Speed and memory'],
+		...(variant.streaming?.length ? [['streaming', 'Streaming']] : []),
 		['devices', 'Other devices'],
 		['licence', 'Licence and weights'],
 		['accuracy', 'Accuracy'],
@@ -115,18 +118,18 @@
 
 <DocPage doc={{ title: card.name, description: card.plain }}>
 	{#snippet side()}
-		<a class="back" href="/models?task={card.task}">← All models</a>
+		<a class="back" href="{base}/models?task={card.task}">← All models</a>
 		<p class="eyebrow">On this page</p>
 		<ul class="side-list">
 			{#each SECTIONS as [id, label] (id)}<li><a href="#{id}">{label}</a></li>{/each}
 		</ul>
 		<p class="eyebrow">{meta?.name}</p>
 		<ul class="side-list">
-			<li><a href="/tasks/{card.task}">Task overview</a></li>
-			<li><a href="/models?task={card.task}">All {meta?.name.toLowerCase()} models</a></li>
+			<li><a href="{base}/tasks/{card.task}">Task overview</a></li>
+			<li><a href="{base}/models?task={card.task}">All {meta?.name.toLowerCase()} models</a></li>
 		</ul>
 	{/snippet}
-	{#snippet eyebrow()}<a href="/models?task={card.task}">Models</a> · <a href="/tasks/{card.task}">{meta?.name}</a>{/snippet}
+	{#snippet eyebrow()}<a href="{base}/models?task={card.task}">Models</a> · <a href="{base}/tasks/{card.task}">{meta?.name}</a>{/snippet}
 	{#snippet intro()}
 		{#if allUpcoming}
 			<p class="banner">
@@ -261,7 +264,7 @@ pose.R, pose.t, pose.inliers  <span class="c"># rotation, unit translation, inli
 	<CopyCommand command="fastforks bench {variant.id}" />
 	<p class="after">
 		Times the model on this machine. <code>load(…, mode="portable")</code> or <code>mode="kernels"</code> picks a backend;
-		<a href="/usage">usage guide</a>.
+		<a href="{base}/usage">usage guide</a>.
 	</p>
 
 	<h2 id="speed">Speed and memory</h2>
@@ -271,6 +274,15 @@ pose.R, pose.t, pose.inliers  <span class="c"># rotation, unit translation, inli
 		Portable runs {dt(card.portable_dtype)} on CUDA.
 	</p>
 	<CardSpeed {variant} variants={card.variants} reference={REFERENCE.name} onpick={pick} />
+
+	{#if variant.streaming?.length}
+		<h2 id="streaming">Streaming</h2>
+		<p>
+			The same checkpoint with the card’s <code>stream</code> option off and on, same input and workload. Memory is
+			torch’s peak reserved on the GPU. No CPU memory is recorded for these runs.
+		</p>
+		<CardStreaming rows={variant.streaming} />
+	{/if}
 
 	<h2 id="devices">Other devices</h2>
 	<CardDevices devices={variant.devices} />
@@ -397,7 +409,7 @@ pose.R, pose.t, pose.inliers  <span class="c"># rotation, unit translation, inli
 			<summary>Full reference, generated from the repository</summary>
 			<!-- Rendered at sync time from the fastforks repo's own Markdown, not user input. -->
 			<!-- eslint-disable-next-line svelte/no-at-html-tags -->
-			{@html data.doc.html}
+			{@html data.doc.html.replaceAll('href="/', `href="${base}/`)}
 		</details>
 	{/if}
 

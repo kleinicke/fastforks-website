@@ -15,7 +15,16 @@ pnpm check        # vp check (format, lint, TS types) + svelte-check; must stay 
 pnpm fix          # vp check --fix: format and autofix
 pnpm build        # vp build, static site in build/
 pnpm sync         # refresh src/lib/data/models.json from the fastforks repo
+pnpm build:versions  # every version into dist/ (what `pnpm ship` deploys)
 ```
+
+## Versions
+
+One codebase, one build per version. The latest release is at the root, older releases under `/v/<tag>`, the
+development state (`src/lib/data`, results not in a release yet) under `/next`; a picker in the header switches
+between them and keeps the page. Only the latest release is indexed. Each release's data is frozen in
+`snapshots/<tag>/` (see `snapshots/README.md`); new measurements never touch a snapshot. To cut a release: write its
+snapshot once, then `pnpm build:versions` makes it the root and moves the previous one to `/v/<tag>`.
 
 ## Data
 
