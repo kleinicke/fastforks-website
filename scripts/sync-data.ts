@@ -274,10 +274,16 @@ for (const line of md) {
 		if (cell.startsWith('planned')) return { ms: null, fails: cell, part: null, prep_s: null };
 		return { ms: num(cell), fails: null, part: cell.match(/\(([^)]+) only\)/)?.[1] ?? null, prep_s: num(prep) };
 	};
+	// One block row per (model, input). Only the row at the overview's own input counts: the other columns are
+	// measured there, so a compile or TensorRT time from another input would not be comparable (the model's page
+	// lists every input on its own). A model measured only at other inputs shows a dash.
+	const iIn = at('input');
+	const taskInput = new Map(tasks.flatMap((t) => t.models.map((m) => [m.id, t.input] as const)));
 	for (const line of lines.slice(2)) {
 		const c = cells(line);
 		const m = byId.get(c[0]) ?? byId.get(c[0].split('.')[0]);
 		if (!m) continue; // a variant the overview does not list
+		if (c[iIn] !== (m.original_size ?? taskInput.get(m.id))) continue;
 		m.compile = extra(c[iC], c[iCs]);
 		m.tensorrt = extra(c[iT], c[iTs]);
 	}
@@ -338,8 +344,16 @@ const ref = readFileSync(resolve(repo, 'docs/overview.md'), 'utf8').match(/Measu
 // passing row over all dtypes (the rule of the device pages: ok and not a golden fail), else the reason it has none.
 // The authors' original code (`upstream` rows) only where it was run on that device, so far Apple silicon.
 // Memory of the fastest row: torch peak allocated / reserved on CUDA, the process footprint on Apple (no reserved).
+// `load_s` / `first_call_s`: the one-time cost of the same row (loading the weights, the first call incl. kernel loading).
 type Cell =
-	| { ms: number; dtype: string; alloc: number | null; reserved: number | null }
+	| {
+			ms: number;
+			dtype: string;
+			alloc: number | null;
+			reserved: number | null;
+			load_s: number | null;
+			first_call_s: number | null;
+	  }
 	| { status: string; why?: string };
 type SurveyRow = {
 	note?: string;
@@ -348,6 +362,8 @@ type SurveyRow = {
 	mode: string;
 	dtype: string;
 	ms?: number;
+	load_s?: number;
+	first_call_s?: number;
 	status: string;
 	golden?: string;
 	date: string;
@@ -394,7 +410,9 @@ function survey(slug: string): { rows: SurveyRow[]; times: Times } {
 					ms: r.ms,
 					dtype: DTYPE[r.dtype] ?? r.dtype,
 					alloc: r.peak_alloc_mb ?? r.peak_footprint_mb ?? null,
-					reserved: r.peak_reserved_mb ?? null
+					reserved: r.peak_reserved_mb ?? null,
+					load_s: r.load_s ?? null,
+					first_call_s: r.first_call_s ?? null
 				};
 		} else if (!prev)
 			entry[key] = {

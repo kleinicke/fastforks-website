@@ -32,7 +32,7 @@
 	);
 	// Same page in another version (a page that version lacks shows its not-found page, which links to its start page).
 	const switchTo = (v: string) => {
-		location.href = versionBase(v) + path + page.url.search + page.url.hash;
+		location.href = versionBase(v) + path + location.search + location.hash; // the live URL: pages set filters with replaceState
 	};
 </script>
 

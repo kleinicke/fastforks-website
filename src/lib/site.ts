@@ -209,7 +209,14 @@ export const licenceOf = (id: string): Licence | undefined =>
 	Object.entries(LICENCES).find(([k]) => bare(k).split('.')[0] === id)?.[1];
 
 type Cell =
-	| { ms: number; dtype: string; alloc: number | null; reserved: number | null }
+	| {
+			ms: number;
+			dtype: string;
+			alloc: number | null;
+			reserved: number | null;
+			load_s: number | null;
+			first_call_s: number | null;
+	  }
 	| { status: string; why?: string };
 export type Device = {
 	slug: string;
@@ -229,6 +236,13 @@ export type Device = {
 	times: Record<string, { task: string; original?: Cell; portable?: Cell; kernels?: Cell; cpu?: Cell }> | null;
 };
 export const DEVICES = data.devices as Device[];
+
+/** Who makes the device and where fastforks runs on it (a new vendor, e.g. AMD, is one more entry). */
+export const VENDORS = [
+	{ id: 'apple', name: 'Apple silicon', os: 'macOS', backends: ['mps', 'mlx'] },
+	{ id: 'nvidia', name: 'NVIDIA', os: 'Linux and Windows', backends: ['cuda'] }
+] as const;
+export const vendorOf = (d: Device) => VENDORS.find((v) => (v.backends as readonly string[]).includes(d.backend));
 export const REFERENCE = DEVICES.find((d) => d.reference)!;
 
 /** Peak MiB of one run; reserved is null where only a process footprint exists (Apple). */
@@ -245,6 +259,11 @@ export type Timing = Pick<Model, 'id' | 'doc' | 'commercial'> & {
 	cpu_ms: number | null;
 	cpu_note: string | null;
 	kernels_ms: number | null;
+	/** One-time cost of the same row as the time: loading the weights and the first call (survey devices only). */
+	start: Record<
+		'original' | 'portable' | 'kernels',
+		{ load_s: number | null; first_call_s: number | null } | null
+	> | null;
 	portable_note: string | null;
 	kernels_note: string | null;
 	speedup: number | null;
@@ -263,6 +282,7 @@ export type Timing = Pick<Model, 'id' | 'doc' | 'commercial'> & {
 export type Extra = { ms: number | null; fails: string | null; part: string | null; prep_s: number | null } | null;
 
 const ms = (c: Cell | undefined) => (c && 'ms' in c ? c.ms : null);
+const start = (c: Cell | undefined) => (c && 'ms' in c ? { load_s: c.load_s, first_call_s: c.first_call_s } : null);
 const mem = (c: Cell | undefined) =>
 	c && 'ms' in c && c.alloc !== null ? { alloc: c.alloc, reserved: c.reserved } : null;
 // "unsupported" = no kernels path on that backend: kernels were only written where they beat portable there.
@@ -276,7 +296,15 @@ export function timings(device: Device, task: Task): Timing[] {
 	if (!device.times)
 		return task.models.map(
 			(m) =>
-				({ ...m, original_why: null, cpu_ms: null, cpu_note: null, portable_note: null, kernels_note: null }) as Timing
+				({
+					...m,
+					original_why: null,
+					start: null,
+					cpu_ms: null,
+					cpu_note: null,
+					portable_note: null,
+					kernels_note: null
+				}) as Timing
 		);
 	const times = device.times;
 	const ranOriginal = Object.values(times).some((t) => t.original);
@@ -304,6 +332,7 @@ export function timings(device: Device, task: Task): Timing[] {
 				speedup_vs: p !== null && k !== null ? 'portable' : null,
 				year: null,
 				peak_mib: null,
+				start: { original: start(t.original), portable: start(t.portable), kernels: start(t.kernels) },
 				mem: { original: mem(t.original), portable: mem(t.portable), kernels: mem(t.kernels) },
 				compile: null,
 				tensorrt: null,
