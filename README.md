@@ -20,10 +20,11 @@ pnpm build:versions  # every version into dist/ (what `pnpm ship` deploys)
 
 ## Versions
 
-One codebase, one build per version. The current state (`src/lib/data`, refreshed by `pnpm sync`) is at the root, so
-visitors see the newest measurements; each older release is frozen in `snapshots/<tag>/` (see `snapshots/README.md`)
-and served under `/v/<tag>`. A picker in the header switches between them and keeps the page. Only the current state is
-indexed. To freeze a release, write its snapshot once; new measurements never touch a snapshot.
+One codebase, one build per version. The latest release is at the root, older releases under `/v/<tag>`, the
+development state (`src/lib/data`, results not in a release yet, refreshed by `pnpm sync`) under `/next`; a picker in
+the header switches between them and keeps the page. Only the latest release is indexed. Each release's data is frozen
+in `snapshots/<tag>/` (see `snapshots/README.md`); new measurements never touch a snapshot. To cut a release: write its
+snapshot once, then `pnpm build:versions` makes it the root and moves the previous one to `/v/<tag>`.
 
 ## Data
 

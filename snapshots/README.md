@@ -3,6 +3,8 @@
 `v0.2.0/` is the website data (`cards/`, `docs/`, `models.json`, `benchmarks.json`, same layout as `src/lib/data`)
 generated from the fastforks tag `v0.2.0`. Every number comes from that tag's own files.
 
+`v0.3.0/` was generated from the fastforks tag `v0.3.0` (commit 16fc3ecd) the same way, with no patch needed.
+
 `v0.2.1/` was generated from the branch `origin/dev/v0.2.1` (commit a9816f40) before the tag existed: regenerate it
 against the tag once `v0.2.1` is released (same command with `/tmp/ff-v0.2.1` checked out at the tag; the branch's own
 `tools/site_data.py` needs no patch).

@@ -1,14 +1,14 @@
 {
 	"source": {
 		"repo": "https://github.com/kleinicke/fastforks",
-		"commit": "a9816f40",
+		"commit": "2ad546ac",
 		"reference_gpu": "RTX 5060 Ti 16 GB"
 	},
 	"totals": {
-		"models": 578,
+		"models": 584,
 		"families": 202,
 		"tasks": 20,
-		"commercial": 529,
+		"commercial": 535,
 		"vs_original": {
 			"models": 541,
 			"median": 3.3,
@@ -1155,10 +1155,10 @@
 						"prep_s": 61.7
 					},
 					"tensorrt": {
-						"ms": 220,
+						"ms": null,
 						"fails": null,
 						"part": null,
-						"prep_s": 131
+						"prep_s": null
 					}
 				},
 				{
@@ -2177,10 +2177,10 @@
 						"prep_s": 63.7
 					},
 					"tensorrt": {
-						"ms": 307,
+						"ms": null,
 						"fails": null,
 						"part": null,
-						"prep_s": 98.6
+						"prep_s": null
 					}
 				},
 				{
@@ -25040,6 +25040,150 @@
 						"part": null,
 						"prep_s": 127
 					}
+				},
+				{
+					"id": "totalsegmentator-total-6mm",
+					"doc": "/models/totalsegmentator",
+					"family": "totalsegmentator",
+					"mem": {
+						"original": null,
+						"portable": null,
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": null,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2023,
+					"peak_mib": null,
+					"compile": null,
+					"tensorrt": null
+				},
+				{
+					"id": "totalsegmentator-v3-total",
+					"doc": "/models/totalsegmentator",
+					"family": "totalsegmentator",
+					"mem": {
+						"original": null,
+						"portable": null,
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": null,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2023,
+					"peak_mib": null,
+					"compile": null,
+					"tensorrt": null
+				},
+				{
+					"id": "totalsegmentator-v3-total-3mm",
+					"doc": "/models/totalsegmentator",
+					"family": "totalsegmentator",
+					"mem": {
+						"original": null,
+						"portable": null,
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": null,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2023,
+					"peak_mib": null,
+					"compile": null,
+					"tensorrt": null
+				},
+				{
+					"id": "totalsegmentator-v3-total-6mm",
+					"doc": "/models/totalsegmentator",
+					"family": "totalsegmentator",
+					"mem": {
+						"original": null,
+						"portable": null,
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": null,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2023,
+					"peak_mib": null,
+					"compile": null,
+					"tensorrt": null
+				},
+				{
+					"id": "totalsegmentator-v3-total-small",
+					"doc": "/models/totalsegmentator",
+					"family": "totalsegmentator",
+					"mem": {
+						"original": null,
+						"portable": null,
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": null,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2023,
+					"peak_mib": null,
+					"compile": null,
+					"tensorrt": null
+				},
+				{
+					"id": "totalsegmentator-v3-total-small-3mm",
+					"doc": "/models/totalsegmentator",
+					"family": "totalsegmentator",
+					"mem": {
+						"original": null,
+						"portable": null,
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": null,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2023,
+					"peak_mib": null,
+					"compile": null,
+					"tensorrt": null
 				}
 			]
 		}
@@ -25092,8 +25236,8 @@
 			"page": "/devices/apple-m1-pro-16gb",
 			"measured": {
 				"from": "2026-11-06",
-				"to": "2026-11-22",
-				"rows": 2239
+				"to": "2026-11-24",
+				"rows": 2252
 			},
 			"memory_kind": "process-footprint",
 			"tasks": [
@@ -28232,9 +28376,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 1458.929,
+						"ms": 1458.949,
 						"dtype": "fp16",
-						"alloc": 6628,
+						"alloc": 5628,
 						"reserved": null
 					},
 					"kernels": {
@@ -28257,9 +28401,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 1552.612,
+						"ms": 1461.143,
 						"dtype": "fp16",
-						"alloc": 6632,
+						"alloc": 5628,
 						"reserved": null
 					},
 					"kernels": {
@@ -28282,9 +28426,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 2497.717,
+						"ms": 2492.336,
 						"dtype": "fp16",
-						"alloc": 6640,
+						"alloc": 5590,
 						"reserved": null
 					},
 					"kernels": {
@@ -28307,9 +28451,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 1654.841,
+						"ms": 1513.878,
 						"dtype": "fp16",
-						"alloc": 6671,
+						"alloc": 5602,
 						"reserved": null
 					},
 					"kernels": {
@@ -28606,9 +28750,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 1689.885,
+						"ms": 1651.849,
 						"dtype": "fp16",
-						"alloc": 8985,
+						"alloc": 6615,
 						"reserved": null
 					},
 					"kernels": {
@@ -29063,14 +29207,14 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 1087.199,
+						"ms": 1075.048,
 						"dtype": "fp32",
-						"alloc": 6001,
+						"alloc": 3952,
 						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
-						"why": "the card has no kernels mode"
+						"why": "no Metal kernels for this family (card mps_kernels)"
 					},
 					"cpu": {
 						"ms": 2524.082,
@@ -31705,7 +31849,10 @@
 						"status": "oom"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 17027.898,
+						"dtype": "fp16",
+						"alloc": 5818,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -31722,7 +31869,10 @@
 						"status": "oom"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 18138.867,
+						"dtype": "fp16",
+						"alloc": 4793,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -31739,7 +31889,10 @@
 						"status": "oom"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 17595.619,
+						"dtype": "fp16",
+						"alloc": 4793,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -31756,7 +31909,10 @@
 						"status": "oom"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 2756.416,
+						"dtype": "fp16",
+						"alloc": 8660,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -31775,7 +31931,10 @@
 						"status": "oom"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 2702.773,
+						"dtype": "fp32",
+						"alloc": 10686,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -31794,9 +31953,9 @@
 						"status": "oom"
 					},
 					"portable": {
-						"ms": 3268.047,
-						"dtype": "fp16",
-						"alloc": 12736,
+						"ms": 2693.655,
+						"dtype": "fp32",
+						"alloc": 10687,
 						"reserved": null
 					},
 					"kernels": {
@@ -31866,7 +32025,10 @@
 						"status": "oom"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 6038.754,
+						"dtype": "fp16",
+						"alloc": 9667,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -31885,7 +32047,10 @@
 						"status": "oom"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 10998.161,
+						"dtype": "fp16",
+						"alloc": 9696,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -31904,7 +32069,10 @@
 						"status": "oom"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 11156.075,
+						"dtype": "fp16",
+						"alloc": 9694,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -31923,7 +32091,10 @@
 						"status": "oom"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 10866.888,
+						"dtype": "fp16",
+						"alloc": 9689,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -31942,7 +32113,10 @@
 						"status": "oom"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 11300.337,
+						"dtype": "fp16",
+						"alloc": 9692,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -31961,7 +32135,10 @@
 						"status": "oom"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 5725.174,
+						"dtype": "fp16",
+						"alloc": 9669,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -31980,7 +32157,10 @@
 						"status": "oom"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 5981.976,
+						"dtype": "fp16",
+						"alloc": 9577,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -31999,9 +32179,9 @@
 						"status": "oom"
 					},
 					"portable": {
-						"ms": 11196.056,
+						"ms": 11141.493,
 						"dtype": "fp16",
-						"alloc": 8969,
+						"alloc": 8832,
 						"reserved": null
 					},
 					"kernels": {
@@ -32108,17 +32288,8 @@
 				},
 				"memfof-kitti": {
 					"task": "flow",
-					"original": {
-						"ms": 3241.757,
-						"dtype": "fp32",
-						"alloc": 5176,
-						"reserved": null
-					},
 					"portable": {
-						"ms": 2467.859,
-						"dtype": "fp32",
-						"alloc": 4958,
-						"reserved": null
+						"status": "oom"
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -32755,7 +32926,10 @@
 						"reserved": null
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 4477.045,
+						"dtype": "fp16",
+						"alloc": 9219,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -32775,7 +32949,10 @@
 						"why": "original needs cupy (CUDA softsplat kernels), no CUDA on the Mac"
 					},
 					"portable": {
-						"status": "failed"
+						"ms": 17906.448,
+						"dtype": "fp16",
+						"alloc": 11886,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -32792,7 +32969,10 @@
 						"why": "original needs cupy (CUDA softsplat kernels), no CUDA on the Mac"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 18001.847,
+						"dtype": "fp16",
+						"alloc": 11881,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -33043,14 +33223,79 @@
 				"loma-b": {
 					"task": "matching",
 					"portable": {
-						"ms": 3037.483,
+						"ms": 3041.122,
 						"dtype": "fp32",
-						"alloc": 8147,
+						"alloc": 8137,
 						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
 						"why": "the card has no kernels mode"
+					}
+				},
+				"loma-b128": {
+					"task": "matching",
+					"portable": {
+						"ms": 1065.162,
+						"dtype": "fp32",
+						"alloc": 4740,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "no Metal kernels for this family (card mps_kernels)"
+					}
+				},
+				"loma-b64": {
+					"task": "matching",
+					"portable": {
+						"ms": 916.644,
+						"dtype": "fp32",
+						"alloc": 4674,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "no Metal kernels for this family (card mps_kernels)"
+					}
+				},
+				"loma-g": {
+					"task": "matching",
+					"portable": {
+						"ms": 3627.752,
+						"dtype": "fp32",
+						"alloc": 8495,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "no Metal kernels for this family (card mps_kernels)"
+					}
+				},
+				"loma-l": {
+					"task": "matching",
+					"portable": {
+						"ms": 3178.181,
+						"dtype": "fp32",
+						"alloc": 7941,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "no Metal kernels for this family (card mps_kernels)"
+					}
+				},
+				"loma-r": {
+					"task": "matching",
+					"portable": {
+						"ms": 3076.499,
+						"dtype": "fp32",
+						"alloc": 8124,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "no Metal kernels for this family (card mps_kernels)"
 					}
 				},
 				"romav1": {
@@ -33601,14 +33846,16 @@
 						"why": "upstream's Gaussian rotation (e3nn Wigner D) builds complex tensors, which MPS cannot concatenate (cat_int32_t_float_float2)"
 					},
 					"portable": {
-						"ms": 1040.387,
+						"ms": 1039.618,
 						"dtype": "fp32",
-						"alloc": 4540,
+						"alloc": 4532,
 						"reserved": null
 					},
 					"kernels": {
-						"status": "unsupported",
-						"why": "no Metal kernels for this family (card mps_kernels)"
+						"ms": 896.267,
+						"dtype": "fp32",
+						"alloc": 4293,
+						"reserved": null
 					},
 					"cpu": {
 						"ms": 4674.49,
@@ -35677,7 +35924,10 @@
 						"status": "oom"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 12430.685,
+						"dtype": "fp16",
+						"alloc": 5367,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -35696,7 +35946,10 @@
 						"status": "oom"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 6277.296,
+						"dtype": "fp16",
+						"alloc": 5688,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -35740,7 +35993,10 @@
 						"status": "oom"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 13687.279,
+						"dtype": "fp16",
+						"alloc": 13390,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -35759,7 +36015,10 @@
 						"status": "oom"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 8043.968,
+						"dtype": "fp16",
+						"alloc": 6650,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -35828,7 +36087,10 @@
 						"status": "oom"
 					},
 					"portable": {
-						"status": "oom"
+						"ms": 7774.895,
+						"dtype": "fp16",
+						"alloc": 6652,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -37013,9 +37275,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 2539.37,
+						"ms": 2471.562,
 						"dtype": "fp16",
-						"alloc": 8483,
+						"alloc": 8460,
 						"reserved": null
 					},
 					"kernels": {
@@ -37035,9 +37297,9 @@
 						"status": "oom"
 					},
 					"portable": {
-						"ms": 25782.567,
+						"ms": 23525.803,
 						"dtype": "fp16",
-						"alloc": 12573,
+						"alloc": 12489,
 						"reserved": null
 					},
 					"kernels": {
@@ -37452,9 +37714,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 2714.749,
+						"ms": 2476.867,
 						"dtype": "fp16",
-						"alloc": 8478,
+						"alloc": 8462,
 						"reserved": null
 					},
 					"kernels": {
@@ -37498,9 +37760,9 @@
 						"status": "oom"
 					},
 					"portable": {
-						"ms": 19700.406,
+						"ms": 19059.02,
 						"dtype": "fp16",
-						"alloc": 13239,
+						"alloc": 13094,
 						"reserved": null
 					},
 					"kernels": {
@@ -37522,9 +37784,9 @@
 						"status": "oom"
 					},
 					"portable": {
-						"ms": 11458.615,
-						"dtype": "fp16",
-						"alloc": 10531,
+						"ms": 9112.529,
+						"dtype": "fp32",
+						"alloc": 11795,
 						"reserved": null
 					},
 					"kernels": {
@@ -37566,9 +37828,9 @@
 						"status": "oom"
 					},
 					"portable": {
-						"ms": 26930.306,
-						"dtype": "fp16",
-						"alloc": 11544,
+						"ms": 15639.651,
+						"dtype": "fp32",
+						"alloc": 12460,
 						"reserved": null
 					},
 					"kernels": {
@@ -38711,9 +38973,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 3200.419,
+						"ms": 3066.844,
 						"dtype": "fp16",
-						"alloc": 3806,
+						"alloc": 3782,
 						"reserved": null
 					},
 					"kernels": {
@@ -38780,9 +39042,9 @@
 				"cotracker3-offline": {
 					"task": "tracking",
 					"portable": {
-						"ms": 1430.353,
+						"ms": 1528.262,
 						"dtype": "fp32",
-						"alloc": 4725,
+						"alloc": 2737,
 						"reserved": null
 					},
 					"kernels": {
@@ -38793,9 +39055,9 @@
 				"cotracker3-online": {
 					"task": "tracking",
 					"portable": {
-						"ms": 1731.129,
+						"ms": 1828.709,
 						"dtype": "fp32",
-						"alloc": 4767,
+						"alloc": 2734,
 						"reserved": null
 					},
 					"kernels": {
@@ -38812,9 +39074,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 2104.282,
+						"ms": 1786.471,
 						"dtype": "fp32",
-						"alloc": 2474,
+						"alloc": 1470,
 						"reserved": null
 					},
 					"kernels": {
@@ -38950,9 +39212,9 @@
 						"reserved": null
 					},
 					"portable": {
-						"ms": 8353.935,
+						"ms": 8370.107,
 						"dtype": "fp32",
-						"alloc": 6102,
+						"alloc": 3823,
 						"reserved": null
 					},
 					"kernels": {
@@ -39078,8 +39340,8 @@
 			"page": "/devices/apple-m1-pro-mlx-16gb",
 			"measured": {
 				"from": "2026-11-19",
-				"to": "2026-11-22",
-				"rows": 771
+				"to": "2026-11-24",
+				"rows": 1548
 			},
 			"memory_kind": "process-footprint",
 			"tasks": [
@@ -39136,6 +39398,231 @@
 						"ms": 2935.738,
 						"dtype": "fp32",
 						"alloc": 1338,
+						"reserved": null
+					}
+				},
+				"alexnet": {
+					"task": "classification",
+					"portable": {
+						"ms": 2.847,
+						"dtype": "fp16",
+						"alloc": 1024,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 13.079,
+						"dtype": "fp32",
+						"alloc": 496,
+						"reserved": null
+					}
+				},
+				"coatnet_0_rw_224": {
+					"task": "classification",
+					"portable": {
+						"ms": 9.658,
+						"dtype": "fp16",
+						"alloc": 735,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 9.647,
+						"dtype": "fp16",
+						"alloc": 745,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 32.144,
+						"dtype": "fp32",
+						"alloc": 538,
+						"reserved": null
+					}
+				},
+				"coatnet_1_rw_224": {
+					"task": "classification",
+					"portable": {
+						"ms": 15.993,
+						"dtype": "fp16",
+						"alloc": 966,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 16.04,
+						"dtype": "fp16",
+						"alloc": 970,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 80.262,
+						"dtype": "fp32",
+						"alloc": 672,
+						"reserved": null
+					}
+				},
+				"coatnet_2_rw_224": {
+					"task": "classification",
+					"portable": {
+						"ms": 23.498,
+						"dtype": "fp16",
+						"alloc": 1288,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 22.98,
+						"dtype": "fp16",
+						"alloc": 1311,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 119.869,
+						"dtype": "fp32",
+						"alloc": 952,
+						"reserved": null
+					}
+				},
+				"coatnet_nano_rw_224": {
+					"task": "classification",
+					"portable": {
+						"ms": 7.62,
+						"dtype": "fp16",
+						"alloc": 600,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 7.881,
+						"dtype": "fp16",
+						"alloc": 605,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 28.563,
+						"dtype": "fp32",
+						"alloc": 436,
+						"reserved": null
+					}
+				},
+				"coatnet_rmlp_1_rw2_224": {
+					"task": "classification",
+					"portable": {
+						"ms": 16.254,
+						"dtype": "fp16",
+						"alloc": 968,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 16.303,
+						"dtype": "fp16",
+						"alloc": 969,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 86.07,
+						"dtype": "fp32",
+						"alloc": 670,
+						"reserved": null
+					}
+				},
+				"coatnet_rmlp_1_rw_224": {
+					"task": "classification",
+					"portable": {
+						"ms": 16.131,
+						"dtype": "fp16",
+						"alloc": 968,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 16.087,
+						"dtype": "fp16",
+						"alloc": 975,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 57.485,
+						"dtype": "fp32",
+						"alloc": 653,
+						"reserved": null
+					}
+				},
+				"coatnet_rmlp_2_rw_224": {
+					"task": "classification",
+					"portable": {
+						"ms": 23.275,
+						"dtype": "fp16",
+						"alloc": 1306,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 23.339,
+						"dtype": "fp16",
+						"alloc": 1324,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 125.792,
+						"dtype": "fp32",
+						"alloc": 952,
+						"reserved": null
+					}
+				},
+				"coatnet_rmlp_2_rw_224.sw_in1k": {
+					"task": "classification",
+					"portable": {
+						"ms": 23.209,
+						"dtype": "fp16",
+						"alloc": 1303,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 23.031,
+						"dtype": "fp16",
+						"alloc": 1322,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 152.933,
+						"dtype": "fp32",
+						"alloc": 974,
+						"reserved": null
+					}
+				},
+				"coatnet_rmlp_2_rw_384": {
+					"task": "classification",
+					"portable": {
+						"ms": 56.766,
+						"dtype": "fp16",
+						"alloc": 1543,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 57.509,
+						"dtype": "fp16",
+						"alloc": 1560,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 324.305,
+						"dtype": "fp32",
+						"alloc": 1239,
+						"reserved": null
+					}
+				},
+				"coatnet_rmlp_nano_rw_224": {
+					"task": "classification",
+					"portable": {
+						"ms": 8.282,
+						"dtype": "fp16",
+						"alloc": 622,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 8.048,
+						"dtype": "fp16",
+						"alloc": 625,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 63.809,
+						"dtype": "fp32",
+						"alloc": 465,
 						"reserved": null
 					}
 				},
@@ -39331,15 +39818,15 @@
 				"convnext_tiny.fb_in1k": {
 					"task": "classification",
 					"portable": {
-						"ms": 7.265,
+						"ms": 7.341,
 						"dtype": "fp16",
-						"alloc": 642,
+						"alloc": 658,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 7.461,
+						"ms": 7.332,
 						"dtype": "fp16",
-						"alloc": 646,
+						"alloc": 656,
 						"reserved": null
 					},
 					"cpu": {
@@ -39412,6 +39899,81 @@
 						"reserved": null
 					}
 				},
+				"davit_base": {
+					"task": "classification",
+					"portable": {
+						"ms": 18.858,
+						"dtype": "fp16",
+						"alloc": 1338,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1172.666,
+						"dtype": "fp32",
+						"alloc": 1035,
+						"reserved": null
+					}
+				},
+				"davit_small": {
+					"task": "classification",
+					"portable": {
+						"ms": 14.433,
+						"dtype": "fp16",
+						"alloc": 952,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 881.444,
+						"dtype": "fp32",
+						"alloc": 712,
+						"reserved": null
+					}
+				},
+				"davit_tiny": {
+					"task": "classification",
+					"portable": {
+						"ms": 8.233,
+						"dtype": "fp16",
+						"alloc": 715,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 468.78,
+						"dtype": "fp32",
+						"alloc": 546,
+						"reserved": null
+					}
+				},
+				"deit_base_patch16_224": {
+					"task": "classification",
+					"portable": {
+						"ms": 14.425,
+						"dtype": "fp16",
+						"alloc": 1254,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 48.745,
+						"dtype": "fp32",
+						"alloc": 962,
+						"reserved": null
+					}
+				},
+				"densenet121": {
+					"task": "classification",
+					"portable": {
+						"ms": 9.926,
+						"dtype": "fp16",
+						"alloc": 414,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 31.073,
+						"dtype": "fp32",
+						"alloc": 348,
+						"reserved": null
+					}
+				},
 				"dinov2_vitl14_lc": {
 					"task": "classification",
 					"portable": {
@@ -39431,18 +39993,123 @@
 						"reserved": null
 					}
 				},
+				"efficientformer_l1": {
+					"task": "classification",
+					"portable": {
+						"ms": 5.218,
+						"dtype": "fp16",
+						"alloc": 534,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 18.059,
+						"dtype": "fp32",
+						"alloc": 454,
+						"reserved": null
+					}
+				},
+				"efficientformer_l3": {
+					"task": "classification",
+					"portable": {
+						"ms": 8.923,
+						"dtype": "fp16",
+						"alloc": 779,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 36.666,
+						"dtype": "fp32",
+						"alloc": 666,
+						"reserved": null
+					}
+				},
+				"efficientformer_l7": {
+					"task": "classification",
+					"portable": {
+						"ms": 17.201,
+						"dtype": "fp16",
+						"alloc": 1357,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 61.266,
+						"dtype": "fp32",
+						"alloc": 1139,
+						"reserved": null
+					}
+				},
+				"efficientformerv2_l": {
+					"task": "classification",
+					"portable": {
+						"ms": 11.688,
+						"dtype": "fp16",
+						"alloc": 718,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1951.996,
+						"dtype": "fp32",
+						"alloc": 699,
+						"reserved": null
+					}
+				},
+				"efficientformerv2_s0": {
+					"task": "classification",
+					"portable": {
+						"ms": 4.216,
+						"dtype": "fp16",
+						"alloc": 421,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 525.556,
+						"dtype": "fp32",
+						"alloc": 374,
+						"reserved": null
+					}
+				},
+				"efficientformerv2_s1": {
+					"task": "classification",
+					"portable": {
+						"ms": 5.657,
+						"dtype": "fp16",
+						"alloc": 466,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 702.937,
+						"dtype": "fp32",
+						"alloc": 415,
+						"reserved": null
+					}
+				},
+				"efficientformerv2_s2": {
+					"task": "classification",
+					"portable": {
+						"ms": 8.502,
+						"dtype": "fp16",
+						"alloc": 551,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1235.949,
+						"dtype": "fp32",
+						"alloc": 510,
+						"reserved": null
+					}
+				},
 				"efficientnet_b0": {
 					"task": "classification",
 					"portable": {
-						"ms": 4.393,
+						"ms": 3.799,
 						"dtype": "fp16",
-						"alloc": 345,
+						"alloc": 360,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 4.517,
+						"ms": 3.64,
 						"dtype": "fp16",
-						"alloc": 344,
+						"alloc": 358,
 						"reserved": null
 					},
 					"cpu": {
@@ -39494,18 +40161,342 @@
 						"reserved": null
 					}
 				},
-				"mobilenet_v2": {
+				"efficientvit_b2": {
 					"task": "classification",
 					"portable": {
-						"ms": 2.783,
+						"ms": 10.18,
 						"dtype": "fp16",
-						"alloc": 319,
+						"alloc": 735,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1276.521,
+						"dtype": "fp32",
+						"alloc": 538,
+						"reserved": null
+					}
+				},
+				"eva02_large_patch14_448": {
+					"task": "classification",
+					"portable": {
+						"ms": 198.555,
+						"dtype": "fp16",
+						"alloc": 3399,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 764.183,
+						"dtype": "fp32",
+						"alloc": 2714,
+						"reserved": null
+					}
+				},
+				"falconsai-nsfw-vit": {
+					"task": "classification",
+					"portable": {
+						"ms": 13.963,
+						"dtype": "fp16",
+						"alloc": 992,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 44.583,
+						"dtype": "fp32",
+						"alloc": 719,
+						"reserved": null
+					}
+				},
+				"fastvit_sa24": {
+					"task": "classification",
+					"portable": {
+						"ms": 8.687,
+						"dtype": "fp16",
+						"alloc": 623,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 2.8,
+						"ms": 8.698,
 						"dtype": "fp16",
-						"alloc": 318,
+						"alloc": 623,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 712.279,
+						"dtype": "fp32",
+						"alloc": 483,
+						"reserved": null
+					}
+				},
+				"fastvit_t12.apple_dist_in1k": {
+					"task": "classification",
+					"portable": {
+						"ms": 4.569,
+						"dtype": "fp16",
+						"alloc": 449,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 4.559,
+						"dtype": "fp16",
+						"alloc": 448,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 446.941,
+						"dtype": "fp32",
+						"alloc": 382,
+						"reserved": null
+					}
+				},
+				"fastvit_t8.apple_dist_in1k": {
+					"task": "classification",
+					"portable": {
+						"ms": 3.64,
+						"dtype": "fp16",
+						"alloc": 404,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 3.693,
+						"dtype": "fp16",
+						"alloc": 405,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 290.124,
+						"dtype": "fp32",
+						"alloc": 347,
+						"reserved": null
+					}
+				},
+				"focalnet_base_lrf": {
+					"task": "classification",
+					"portable": {
+						"ms": 23.358,
+						"dtype": "fp16",
+						"alloc": 1395,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 2091.801,
+						"dtype": "fp32",
+						"alloc": 1031,
+						"reserved": null
+					}
+				},
+				"focalnet_base_srf": {
+					"task": "classification",
+					"portable": {
+						"ms": 22.405,
+						"dtype": "fp16",
+						"alloc": 1381,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1326.833,
+						"dtype": "fp32",
+						"alloc": 1022,
+						"reserved": null
+					}
+				},
+				"focalnet_small_lrf": {
+					"task": "classification",
+					"portable": {
+						"ms": 18.022,
+						"dtype": "fp16",
+						"alloc": 977,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1585.449,
+						"dtype": "fp32",
+						"alloc": 719,
+						"reserved": null
+					}
+				},
+				"focalnet_small_srf": {
+					"task": "classification",
+					"portable": {
+						"ms": 16.946,
+						"dtype": "fp16",
+						"alloc": 967,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 987.397,
+						"dtype": "fp32",
+						"alloc": 712,
+						"reserved": null
+					}
+				},
+				"focalnet_tiny_lrf": {
+					"task": "classification",
+					"portable": {
+						"ms": 10.21,
+						"dtype": "fp16",
+						"alloc": 732,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 797.79,
+						"dtype": "fp32",
+						"alloc": 548,
+						"reserved": null
+					}
+				},
+				"focalnet_tiny_srf": {
+					"task": "classification",
+					"portable": {
+						"ms": 9.53,
+						"dtype": "fp16",
+						"alloc": 720,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 531.019,
+						"dtype": "fp32",
+						"alloc": 545,
+						"reserved": null
+					}
+				},
+				"hgnetv2_b0": {
+					"task": "classification",
+					"portable": {
+						"ms": 2.963,
+						"dtype": "fp16",
+						"alloc": 456,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 72.464,
+						"dtype": "fp32",
+						"alloc": 360,
+						"reserved": null
+					}
+				},
+				"hgnetv2_b1": {
+					"task": "classification",
+					"portable": {
+						"ms": 3.454,
+						"dtype": "fp16",
+						"alloc": 463,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 107.52,
+						"dtype": "fp32",
+						"alloc": 369,
+						"reserved": null
+					}
+				},
+				"hgnetv2_b2": {
+					"task": "classification",
+					"portable": {
+						"ms": 4.256,
+						"dtype": "fp16",
+						"alloc": 553,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 4.234,
+						"dtype": "fp16",
+						"alloc": 557,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 205.012,
+						"dtype": "fp32",
+						"alloc": 427,
+						"reserved": null
+					}
+				},
+				"hgnetv2_b3": {
+					"task": "classification",
+					"portable": {
+						"ms": 6.636,
+						"dtype": "fp32",
+						"alloc": 712,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 255.043,
+						"dtype": "fp32",
+						"alloc": 485,
+						"reserved": null
+					}
+				},
+				"hgnetv2_b4": {
+					"task": "classification",
+					"portable": {
+						"ms": 6.268,
+						"dtype": "fp16",
+						"alloc": 710,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 385.143,
+						"dtype": "fp32",
+						"alloc": 521,
+						"reserved": null
+					}
+				},
+				"hgnetv2_b5": {
+					"task": "classification",
+					"portable": {
+						"ms": 11.058,
+						"dtype": "fp16",
+						"alloc": 1063,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 840.031,
+						"dtype": "fp32",
+						"alloc": 740,
+						"reserved": null
+					}
+				},
+				"hgnetv2_b6": {
+					"task": "classification",
+					"portable": {
+						"ms": 21.77,
+						"dtype": "fp16",
+						"alloc": 1542,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1895.143,
+						"dtype": "fp32",
+						"alloc": 1162,
+						"reserved": null
+					}
+				},
+				"inception_v3": {
+					"task": "classification",
+					"portable": {
+						"ms": 11.164,
+						"dtype": "fp16",
+						"alloc": 642,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 32.579,
+						"dtype": "fp32",
+						"alloc": 470,
+						"reserved": null
+					}
+				},
+				"mobilenet_v2": {
+					"task": "classification",
+					"portable": {
+						"ms": 2.659,
+						"dtype": "fp32",
+						"alloc": 339,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 2.479,
+						"dtype": "fp16",
+						"alloc": 330,
 						"reserved": null
 					},
 					"cpu": {
@@ -39518,15 +40509,15 @@
 				"mobilenet_v3_large": {
 					"task": "classification",
 					"portable": {
-						"ms": 3.198,
-						"dtype": "fp32",
-						"alloc": 339,
+						"ms": 2.973,
+						"dtype": "fp16",
+						"alloc": 351,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 3.311,
-						"dtype": "fp32",
-						"alloc": 338,
+						"ms": 2.652,
+						"dtype": "fp16",
+						"alloc": 348,
 						"reserved": null
 					},
 					"cpu": {
@@ -39551,18 +40542,33 @@
 						"reserved": null
 					}
 				},
+				"mobilenetv4_conv_medium": {
+					"task": "classification",
+					"portable": {
+						"ms": 4.648,
+						"dtype": "fp16",
+						"alloc": 507,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 546.415,
+						"dtype": "fp32",
+						"alloc": 400,
+						"reserved": null
+					}
+				},
 				"regnety_160": {
 					"task": "classification",
 					"portable": {
-						"ms": 18.916,
+						"ms": 18.046,
 						"dtype": "fp16",
-						"alloc": 1047,
+						"alloc": 1063,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 18.924,
+						"ms": 17.947,
 						"dtype": "fp16",
-						"alloc": 1046,
+						"alloc": 1056,
 						"reserved": null
 					},
 					"cpu": {
@@ -39605,10 +40611,14 @@
 				"repvit_m1_0": {
 					"task": "classification",
 					"portable": {
-						"ms": 5.199,
+						"ms": 4.436,
 						"dtype": "fp16",
-						"alloc": 410,
+						"alloc": 424,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 297.971,
@@ -39767,21 +40777,111 @@
 				"resnet50": {
 					"task": "classification",
 					"portable": {
-						"ms": 6.767,
+						"ms": 6.514,
 						"dtype": "fp16",
-						"alloc": 503,
+						"alloc": 518,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 6.765,
+						"ms": 6.487,
 						"dtype": "fp16",
-						"alloc": 500,
+						"alloc": 521,
 						"reserved": null
 					},
 					"cpu": {
 						"ms": 25.235,
 						"dtype": "fp32",
 						"alloc": 433,
+						"reserved": null
+					}
+				},
+				"shufflenet_v2_x1_0": {
+					"task": "classification",
+					"portable": {
+						"ms": 3.273,
+						"dtype": "fp16",
+						"alloc": 309,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 36.13,
+						"dtype": "fp32",
+						"alloc": 285,
+						"reserved": null
+					}
+				},
+				"shvit_s1": {
+					"task": "classification",
+					"portable": {
+						"ms": 4.432,
+						"dtype": "fp16",
+						"alloc": 439,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 232.851,
+						"dtype": "fp32",
+						"alloc": 366,
+						"reserved": null
+					}
+				},
+				"shvit_s2": {
+					"task": "classification",
+					"portable": {
+						"ms": 5.113,
+						"dtype": "fp16",
+						"alloc": 509,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 296.132,
+						"dtype": "fp32",
+						"alloc": 415,
+						"reserved": null
+					}
+				},
+				"shvit_s3": {
+					"task": "classification",
+					"portable": {
+						"ms": 5.686,
+						"dtype": "fp16",
+						"alloc": 538,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 382.802,
+						"dtype": "fp32",
+						"alloc": 440,
+						"reserved": null
+					}
+				},
+				"shvit_s4": {
+					"task": "classification",
+					"portable": {
+						"ms": 7.821,
+						"dtype": "fp16",
+						"alloc": 572,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 425.936,
+						"dtype": "fp32",
+						"alloc": 470,
+						"reserved": null
+					}
+				},
+				"squeezenet1_1": {
+					"task": "classification",
+					"portable": {
+						"ms": 1.955,
+						"dtype": "fp16",
+						"alloc": 297,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 5.096,
+						"dtype": "fp32",
+						"alloc": 256,
 						"reserved": null
 					}
 				},
@@ -39845,6 +40945,237 @@
 						"reserved": null
 					}
 				},
+				"swin_base_patch4_window7_224": {
+					"task": "classification",
+					"portable": {
+						"ms": 19.218,
+						"dtype": "fp16",
+						"alloc": 1366,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 69.308,
+						"dtype": "fp32",
+						"alloc": 1005,
+						"reserved": null
+					}
+				},
+				"tiny_vit_11m_224.dist_in22k_ft_in1k": {
+					"task": "classification",
+					"portable": {
+						"ms": 5.222,
+						"dtype": "fp16",
+						"alloc": 516,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 241.856,
+						"dtype": "fp32",
+						"alloc": 413,
+						"reserved": null
+					}
+				},
+				"tiny_vit_21m_224.dist_in22k_ft_in1k": {
+					"task": "classification",
+					"portable": {
+						"ms": 7.442,
+						"dtype": "fp16",
+						"alloc": 639,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 344.313,
+						"dtype": "fp32",
+						"alloc": 517,
+						"reserved": null
+					}
+				},
+				"tiny_vit_21m_384": {
+					"task": "classification",
+					"portable": {
+						"ms": 15.363,
+						"dtype": "fp16",
+						"alloc": 779,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 493.641,
+						"dtype": "fp32",
+						"alloc": 682,
+						"reserved": null
+					}
+				},
+				"tiny_vit_21m_512": {
+					"task": "classification",
+					"portable": {
+						"ms": 26.885,
+						"dtype": "fp16",
+						"alloc": 973,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 707.916,
+						"dtype": "fp32",
+						"alloc": 1081,
+						"reserved": null
+					}
+				},
+				"tiny_vit_5m_224.dist_in22k_ft_in1k": {
+					"task": "classification",
+					"portable": {
+						"ms": 4.644,
+						"dtype": "fp16",
+						"alloc": 451,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 196.826,
+						"dtype": "fp32",
+						"alloc": 369,
+						"reserved": null
+					}
+				},
+				"vgg16": {
+					"task": "classification",
+					"portable": {
+						"ms": 13.787,
+						"dtype": "fp16",
+						"alloc": 2521,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 41.728,
+						"dtype": "fp32",
+						"alloc": 1468,
+						"reserved": null
+					}
+				},
+				"vit_base_patch16_224": {
+					"task": "classification",
+					"portable": {
+						"ms": 14.198,
+						"dtype": "fp16",
+						"alloc": 1246,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 14.3,
+						"dtype": "fp16",
+						"alloc": 1246,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 45.073,
+						"dtype": "fp32",
+						"alloc": 960,
+						"reserved": null
+					}
+				},
+				"vit_so400m_patch14_siglip_378": {
+					"task": "classification",
+					"portable": {
+						"ms": 179.185,
+						"dtype": "fp16",
+						"alloc": 4547,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 179.057,
+						"dtype": "fp16",
+						"alloc": 4547,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 559.661,
+						"dtype": "fp32",
+						"alloc": 3632,
+						"reserved": null
+					}
+				},
+				"wd-convnext-tagger-v3": {
+					"task": "classification",
+					"portable": {
+						"ms": 47.259,
+						"dtype": "fp16",
+						"alloc": 1519,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 47.018,
+						"dtype": "fp16",
+						"alloc": 1521,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 2042.615,
+						"dtype": "fp32",
+						"alloc": 1356,
+						"reserved": null
+					}
+				},
+				"wd-eva02-large-tagger-v3": {
+					"task": "classification",
+					"portable": {
+						"ms": 205.691,
+						"dtype": "fp16",
+						"alloc": 3502,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 206.636,
+						"dtype": "fp16",
+						"alloc": 3506,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 655.049,
+						"dtype": "fp32",
+						"alloc": 2807,
+						"reserved": null
+					}
+				},
+				"wd-vit-large-tagger-v3": {
+					"task": "classification",
+					"portable": {
+						"ms": 182.648,
+						"dtype": "fp16",
+						"alloc": 3502,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 179.406,
+						"dtype": "fp16",
+						"alloc": 3518,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 640.74,
+						"dtype": "fp32",
+						"alloc": 2792,
+						"reserved": null
+					}
+				},
+				"wd-vit-tagger-v3": {
+					"task": "classification",
+					"portable": {
+						"ms": 45.579,
+						"dtype": "fp16",
+						"alloc": 1342,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 46.181,
+						"dtype": "fp16",
+						"alloc": 1344,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 141.398,
+						"dtype": "fp32",
+						"alloc": 1073,
+						"reserved": null
+					}
+				},
 				"any2full-b": {
 					"task": "depth",
 					"portable": {
@@ -39875,10 +41206,14 @@
 				"da3-giant-1.1": {
 					"task": "depth",
 					"portable": {
-						"ms": 646.987,
+						"ms": 606.245,
 						"dtype": "fp16",
-						"alloc": 3454,
+						"alloc": 3231,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 1830.536,
@@ -39890,10 +41225,14 @@
 				"da3-large-1.1": {
 					"task": "depth",
 					"portable": {
-						"ms": 268.391,
+						"ms": 225.585,
 						"dtype": "fp16",
-						"alloc": 1763,
+						"alloc": 1594,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 814.149,
@@ -39905,10 +41244,14 @@
 				"da3metric-large": {
 					"task": "depth",
 					"portable": {
-						"ms": 230.934,
+						"ms": 227.436,
 						"dtype": "fp16",
-						"alloc": 1555,
+						"alloc": 1561,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 747.163,
@@ -39920,10 +41263,14 @@
 				"da3mono-large": {
 					"task": "depth",
 					"portable": {
-						"ms": 231.271,
+						"ms": 226.557,
 						"dtype": "fp16",
-						"alloc": 1557,
+						"alloc": 1563,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 837.897,
@@ -39935,10 +41282,14 @@
 				"da3nested-giant-large-1.1": {
 					"task": "depth",
 					"portable": {
-						"ms": 877.547,
+						"ms": 840.084,
 						"dtype": "fp16",
-						"alloc": 4123,
+						"alloc": 3895,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 2582.833,
@@ -39950,15 +41301,15 @@
 				"depth-anything-v2-b": {
 					"task": "depth",
 					"portable": {
-						"ms": 181.783,
+						"ms": 184.208,
 						"dtype": "fp16",
 						"alloc": 1026,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 168.146,
+						"ms": 168.756,
 						"dtype": "fp16",
-						"alloc": 1029,
+						"alloc": 1026,
 						"reserved": null
 					},
 					"cpu": {
@@ -39971,15 +41322,15 @@
 				"depth-anything-v2-l": {
 					"task": "depth",
 					"portable": {
-						"ms": 521.695,
+						"ms": 517.939,
 						"dtype": "fp16",
-						"alloc": 1896,
+						"alloc": 1893,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 501.093,
+						"ms": 497.953,
 						"dtype": "fp16",
-						"alloc": 1768,
+						"alloc": 1759,
 						"reserved": null
 					},
 					"cpu": {
@@ -40118,15 +41469,15 @@
 				"depth-anything-v2-s": {
 					"task": "depth",
 					"portable": {
-						"ms": 73.448,
+						"ms": 73.23,
 						"dtype": "fp16",
-						"alloc": 727,
+						"alloc": 729,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 66.284,
+						"ms": 66.164,
 						"dtype": "fp16",
-						"alloc": 698,
+						"alloc": 700,
 						"reserved": null
 					},
 					"cpu": {
@@ -40139,10 +41490,14 @@
 				"depth-pro": {
 					"task": "depth",
 					"portable": {
-						"ms": 4653.312,
+						"ms": 4270.756,
 						"dtype": "fp16",
-						"alloc": 5490,
+						"alloc": 4905,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 41100.634,
@@ -40154,7 +41509,10 @@
 				"depthfm-v1": {
 					"task": "depth",
 					"portable": {
-						"status": "failed"
+						"ms": 39311.655,
+						"dtype": "fp16",
+						"alloc": 8118,
+						"reserved": null
 					}
 				},
 				"distill-any-depth-b": {
@@ -40333,10 +41691,14 @@
 				"midas-dpt-beit-large-512": {
 					"task": "depth",
 					"portable": {
-						"ms": 668.208,
+						"ms": 785.391,
 						"dtype": "fp16",
-						"alloc": 1994,
+						"alloc": 2025,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 1883.473,
@@ -40348,9 +41710,9 @@
 				"moge-2-vitb-normal": {
 					"task": "depth",
 					"portable": {
-						"ms": 1143.556,
+						"ms": 442.913,
 						"dtype": "fp16",
-						"alloc": 2183,
+						"alloc": 1389,
 						"reserved": null
 					},
 					"kernels": {
@@ -40367,10 +41729,14 @@
 				"moge-2-vitl-normal": {
 					"task": "depth",
 					"portable": {
-						"ms": 2080.71,
+						"ms": 1035.5,
 						"dtype": "fp16",
-						"alloc": 3009,
+						"alloc": 1950,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 6634.622,
@@ -40382,9 +41748,9 @@
 				"moge-2-vits-normal": {
 					"task": "depth",
 					"portable": {
-						"ms": 886.3,
+						"ms": 281.745,
 						"dtype": "fp16",
-						"alloc": 2024,
+						"alloc": 1250,
 						"reserved": null
 					},
 					"kernels": {
@@ -40401,10 +41767,14 @@
 				"moge-3-vitl": {
 					"task": "depth",
 					"portable": {
-						"ms": 3256.83,
+						"ms": 2542.756,
 						"dtype": "fp16",
-						"alloc": 3170,
+						"alloc": 2566,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 15928.854,
@@ -40504,9 +41874,9 @@
 				"unidepth-v2-vitl14": {
 					"task": "depth",
 					"portable": {
-						"ms": 1691.151,
-						"dtype": "fp32",
-						"alloc": 3855,
+						"ms": 1172.899,
+						"dtype": "fp16",
+						"alloc": 1825,
 						"reserved": null
 					},
 					"cpu": {
@@ -40558,10 +41928,14 @@
 				"zoedepth-nk": {
 					"task": "depth",
 					"portable": {
-						"ms": 861.85,
-						"dtype": "fp32",
-						"alloc": 2895,
+						"ms": 836.99,
+						"dtype": "fp16",
+						"alloc": 1919,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 1949.817,
@@ -40570,12 +41944,102 @@
 						"reserved": null
 					}
 				},
+				"deim-l-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 59.675,
+						"dtype": "fp16",
+						"alloc": 872,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 635.129,
+						"dtype": "fp32",
+						"alloc": 757,
+						"reserved": null
+					}
+				},
+				"deim-m-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 46.875,
+						"dtype": "fp16",
+						"alloc": 809,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 400.783,
+						"dtype": "fp32",
+						"alloc": 643,
+						"reserved": null
+					}
+				},
+				"deim-n-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 21.045,
+						"dtype": "fp16",
+						"alloc": 602,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 150.247,
+						"dtype": "fp32",
+						"alloc": 440,
+						"reserved": null
+					}
+				},
+				"deim-s-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 30.805,
+						"dtype": "fp16",
+						"alloc": 674,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 221.475,
+						"dtype": "fp32",
+						"alloc": 501,
+						"reserved": null
+					}
+				},
+				"deim-x-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 94.829,
+						"dtype": "fp16",
+						"alloc": 1117,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1200.916,
+						"dtype": "fp32",
+						"alloc": 1218,
+						"reserved": null
+					}
+				},
+				"detr-r101-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 144.285,
+						"dtype": "fp16",
+						"alloc": 1397,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 453.604,
+						"dtype": "fp32",
+						"alloc": 1659,
+						"reserved": null
+					}
+				},
 				"detr-r50-coco": {
 					"task": "detection",
 					"portable": {
-						"ms": 106.396,
+						"ms": 97.195,
 						"dtype": "fp16",
-						"alloc": 1924,
+						"alloc": 1414,
 						"reserved": null
 					},
 					"kernels": {
@@ -40586,6 +42050,36 @@
 						"ms": 323.428,
 						"dtype": "fp32",
 						"alloc": 1492,
+						"reserved": null
+					}
+				},
+				"dfine-l-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 59.897,
+						"dtype": "fp16",
+						"alloc": 881,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 616.639,
+						"dtype": "fp32",
+						"alloc": 758,
+						"reserved": null
+					}
+				},
+				"dfine-m-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 46.567,
+						"dtype": "fp16",
+						"alloc": 821,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 380.382,
+						"dtype": "fp32",
+						"alloc": 651,
 						"reserved": null
 					}
 				},
@@ -40608,12 +42102,84 @@
 						"reserved": null
 					}
 				},
+				"dfine-s-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 29.516,
+						"dtype": "fp16",
+						"alloc": 652,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 216.243,
+						"dtype": "fp32",
+						"alloc": 503,
+						"reserved": null
+					}
+				},
+				"dfine-x-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 94.648,
+						"dtype": "fp16",
+						"alloc": 1133,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1173.607,
+						"dtype": "fp32",
+						"alloc": 1216,
+						"reserved": null
+					}
+				},
+				"faster-rcnn-r50-fpn-3x-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 126.332,
+						"dtype": "fp16",
+						"alloc": 1156,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 639.289,
+						"dtype": "fp32",
+						"alloc": 1848,
+						"reserved": null
+					}
+				},
+				"grounding-dino-base": {
+					"task": "detection",
+					"portable": {
+						"ms": 889.266,
+						"dtype": "fp16",
+						"alloc": 1687,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 2524.082,
+						"dtype": "fp32",
+						"alloc": 2680,
+						"reserved": null
+					}
+				},
 				"grounding-dino-tiny": {
 					"task": "detection",
 					"portable": {
-						"ms": 1043.372,
-						"dtype": "fp32",
-						"alloc": 1645,
+						"ms": 753.306,
+						"dtype": "fp16",
+						"alloc": 1499,
 						"reserved": null
 					},
 					"kernels": {
@@ -40624,6 +42190,51 @@
 						"ms": 1852.777,
 						"dtype": "fp32",
 						"alloc": 2377,
+						"reserved": null
+					}
+				},
+				"lw-detr-large-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 64.603,
+						"dtype": "fp16",
+						"alloc": 891,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 211.045,
+						"dtype": "fp32",
+						"alloc": 609,
+						"reserved": null
+					}
+				},
+				"lw-detr-medium-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 47.443,
+						"dtype": "fp32",
+						"alloc": 773,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 148.731,
+						"dtype": "fp32",
+						"alloc": 453,
+						"reserved": null
+					}
+				},
+				"lw-detr-small-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 33.336,
+						"dtype": "fp32",
+						"alloc": 736,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 108.164,
+						"dtype": "fp32",
+						"alloc": 433,
 						"reserved": null
 					}
 				},
@@ -40646,12 +42257,27 @@
 						"reserved": null
 					}
 				},
+				"lw-detr-xlarge-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 116.932,
+						"dtype": "fp16",
+						"alloc": 1077,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 514.901,
+						"dtype": "fp32",
+						"alloc": 723,
+						"reserved": null
+					}
+				},
 				"mask-rcnn-r50-fpn-3x-coco": {
 					"task": "detection",
 					"portable": {
-						"ms": 411.155,
+						"ms": 144.007,
 						"dtype": "fp16",
-						"alloc": 1533,
+						"alloc": 1174,
 						"reserved": null
 					},
 					"kernels": {
@@ -40665,12 +42291,42 @@
 						"reserved": null
 					}
 				},
+				"mm-grounding-dino-base": {
+					"task": "detection",
+					"portable": {
+						"ms": 915.61,
+						"dtype": "fp16",
+						"alloc": 1719,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 3500.432,
+						"dtype": "fp32",
+						"alloc": 2682,
+						"reserved": null
+					}
+				},
+				"mm-grounding-dino-tiny": {
+					"task": "detection",
+					"portable": {
+						"ms": 766.459,
+						"dtype": "fp16",
+						"alloc": 1507,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 2497.36,
+						"dtype": "fp32",
+						"alloc": 2373,
+						"reserved": null
+					}
+				},
 				"owlv2-b16": {
 					"task": "detection",
 					"portable": {
-						"ms": 294.162,
+						"ms": 290.274,
 						"dtype": "fp16",
-						"alloc": 991,
+						"alloc": 1046,
 						"reserved": null
 					},
 					"kernels": {
@@ -40684,12 +42340,69 @@
 						"reserved": null
 					}
 				},
+				"owlv2-l14": {
+					"task": "detection",
+					"portable": {
+						"ms": 1425.556,
+						"dtype": "fp16",
+						"alloc": 1793,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 6162.123,
+						"dtype": "fp32",
+						"alloc": 1236,
+						"reserved": null
+					}
+				},
+				"rf-detr-l-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 46.91,
+						"dtype": "fp16",
+						"alloc": 731,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 145.199,
+						"dtype": "fp32",
+						"alloc": 602,
+						"reserved": null
+					}
+				},
+				"rf-detr-m-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 33.27,
+						"dtype": "fp16",
+						"alloc": 740,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 103.445,
+						"dtype": "fp32",
+						"alloc": 571,
+						"reserved": null
+					}
+				},
 				"rf-detr-n-coco": {
 					"task": "detection",
 					"portable": {
-						"ms": 22.062,
-						"dtype": "fp32",
-						"alloc": 714,
+						"ms": 18.992,
+						"dtype": "fp16",
+						"alloc": 657,
 						"reserved": null
 					},
 					"kernels": {
@@ -40703,12 +42416,190 @@
 						"reserved": null
 					}
 				},
+				"rf-detr-s-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 28.005,
+						"dtype": "fp16",
+						"alloc": 679,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 84.274,
+						"dtype": "fp32",
+						"alloc": 562,
+						"reserved": null
+					}
+				},
+				"rf-detr-seg-2xl-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 136.526,
+						"dtype": "fp16",
+						"alloc": 936,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 1692.074,
+						"dtype": "fp32",
+						"alloc": 948,
+						"reserved": null
+					}
+				},
+				"rf-detr-seg-l-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 50.6,
+						"dtype": "fp16",
+						"alloc": 814,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 538.702,
+						"dtype": "fp32",
+						"alloc": 648,
+						"reserved": null
+					}
+				},
+				"rf-detr-seg-m-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 39.878,
+						"dtype": "fp16",
+						"alloc": 821,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 414.106,
+						"dtype": "fp32",
+						"alloc": 584,
+						"reserved": null
+					}
+				},
+				"rf-detr-seg-n-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 23.828,
+						"dtype": "fp16",
+						"alloc": 730,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 215.154,
+						"dtype": "fp32",
+						"alloc": 560,
+						"reserved": null
+					}
+				},
+				"rf-detr-seg-s-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 30.192,
+						"dtype": "fp16",
+						"alloc": 729,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 274.319,
+						"dtype": "fp32",
+						"alloc": 573,
+						"reserved": null
+					}
+				},
+				"rf-detr-seg-xl-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 84.745,
+						"dtype": "fp16",
+						"alloc": 859,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 876.042,
+						"dtype": "fp32",
+						"alloc": 807,
+						"reserved": null
+					}
+				},
+				"rtdetrv2-l-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 67.831,
+						"dtype": "fp16",
+						"alloc": 815,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 379.432,
+						"dtype": "fp32",
+						"alloc": 915,
+						"reserved": null
+					}
+				},
+				"rtdetrv2-m-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 50.047,
+						"dtype": "fp16",
+						"alloc": 811,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 174.969,
+						"dtype": "fp32",
+						"alloc": 779,
+						"reserved": null
+					}
+				},
+				"rtdetrv2-ms-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 57.356,
+						"dtype": "fp16",
+						"alloc": 791,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 190.324,
+						"dtype": "fp32",
+						"alloc": 839,
+						"reserved": null
+					}
+				},
 				"rtdetrv2-s-coco": {
 					"task": "detection",
 					"portable": {
-						"ms": 39.453,
+						"ms": 37.063,
 						"dtype": "fp16",
-						"alloc": 904,
+						"alloc": 751,
 						"reserved": null
 					},
 					"kernels": {
@@ -40719,6 +42610,100 @@
 						"ms": 121.178,
 						"dtype": "fp32",
 						"alloc": 711,
+						"reserved": null
+					}
+				},
+				"rtdetrv2-x-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 117.531,
+						"dtype": "fp16",
+						"alloc": 953,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 406.211,
+						"dtype": "fp32",
+						"alloc": 1192,
+						"reserved": null
+					}
+				},
+				"rtmdet-l-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 74.854,
+						"dtype": "fp16",
+						"alloc": 928,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 657.128,
+						"dtype": "fp32",
+						"alloc": 1144,
+						"reserved": null
+					}
+				},
+				"rtmdet-m-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 50.1,
+						"dtype": "fp16",
+						"alloc": 921,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 381.918,
+						"dtype": "fp32",
+						"alloc": 847,
+						"reserved": null
+					}
+				},
+				"rtmdet-m-person": {
+					"task": "detection",
+					"portable": {
+						"ms": 47.667,
+						"dtype": "fp16",
+						"alloc": 880,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 381.012,
+						"dtype": "fp32",
+						"alloc": 725,
+						"reserved": null
+					}
+				},
+				"rtmdet-nano-person": {
+					"task": "detection",
+					"portable": {
+						"ms": 8.873,
+						"dtype": "fp16",
+						"alloc": 417,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 60.081,
+						"dtype": "fp32",
+						"alloc": 328,
+						"reserved": null
+					}
+				},
+				"rtmdet-s-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 25.902,
+						"dtype": "fp16",
+						"alloc": 721,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 149.688,
+						"dtype": "fp32",
+						"alloc": 614,
 						"reserved": null
 					}
 				},
@@ -40738,6 +42723,72 @@
 						"ms": 102.824,
 						"dtype": "fp32",
 						"alloc": 521,
+						"reserved": null
+					}
+				},
+				"rtmdet-x-coco": {
+					"task": "detection",
+					"portable": {
+						"ms": 126.489,
+						"dtype": "fp16",
+						"alloc": 1219,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1001.037,
+						"dtype": "fp32",
+						"alloc": 1545,
+						"reserved": null
+					}
+				},
+				"yolox-l": {
+					"task": "detection",
+					"portable": {
+						"ms": 69.629,
+						"dtype": "fp16",
+						"alloc": 851,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 198.897,
+						"dtype": "fp32",
+						"alloc": 927,
+						"reserved": null
+					}
+				},
+				"yolox-m": {
+					"task": "detection",
+					"portable": {
+						"ms": 44.604,
+						"dtype": "fp16",
+						"alloc": 736,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 124.397,
+						"dtype": "fp32",
+						"alloc": 549,
+						"reserved": null
+					}
+				},
+				"yolox-s": {
+					"task": "detection",
+					"portable": {
+						"ms": 22.428,
+						"dtype": "fp16",
+						"alloc": 607,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 20.769,
+						"dtype": "fp16",
+						"alloc": 618,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 72.532,
+						"dtype": "fp32",
+						"alloc": 506,
 						"reserved": null
 					}
 				},
@@ -40762,18 +42813,33 @@
 						"reserved": null
 					}
 				},
+				"yolox-x": {
+					"task": "detection",
+					"portable": {
+						"ms": 121.284,
+						"dtype": "fp16",
+						"alloc": 1229,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 349.011,
+						"dtype": "fp32",
+						"alloc": 1261,
+						"reserved": null
+					}
+				},
 				"anyline": {
 					"task": "edges",
 					"portable": {
-						"ms": 197.458,
+						"ms": 43.807,
 						"dtype": "fp16",
-						"alloc": 1776,
+						"alloc": 729,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 181.225,
+						"ms": 39.776,
 						"dtype": "fp16",
-						"alloc": 1604,
+						"alloc": 731,
 						"reserved": null
 					},
 					"cpu": {
@@ -40786,9 +42852,9 @@
 				"hed": {
 					"task": "edges",
 					"portable": {
-						"ms": 81.9,
-						"dtype": "fp32",
-						"alloc": 1144,
+						"ms": 65.216,
+						"dtype": "fp16",
+						"alloc": 1174,
 						"reserved": null
 					},
 					"kernels": {
@@ -40805,14 +42871,16 @@
 				"lineart": {
 					"task": "edges",
 					"portable": {
-						"ms": 108.156,
+						"ms": 51.612,
 						"dtype": "fp16",
-						"alloc": 1099,
+						"alloc": 882,
 						"reserved": null
 					},
 					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"ms": 51.543,
+						"dtype": "fp16",
+						"alloc": 883,
+						"reserved": null
 					},
 					"cpu": {
 						"ms": 610.425,
@@ -40837,6 +42905,27 @@
 						"ms": 99,
 						"dtype": "fp32",
 						"alloc": 705,
+						"reserved": null
+					}
+				},
+				"lineart-coarse": {
+					"task": "edges",
+					"portable": {
+						"ms": 51.802,
+						"dtype": "fp16",
+						"alloc": 867,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 52.368,
+						"dtype": "fp16",
+						"alloc": 842,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 587.912,
+						"dtype": "fp32",
+						"alloc": 3882,
 						"reserved": null
 					}
 				},
@@ -40961,6 +43050,59 @@
 						"reserved": null
 					}
 				},
+				"c-radio-v4-h": {
+					"task": "features",
+					"portable": {
+						"ms": 88.024,
+						"dtype": "fp16",
+						"alloc": 2947,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 248.3,
+						"dtype": "fp32",
+						"alloc": 2807,
+						"reserved": null
+					}
+				},
+				"c-radio-v4-so400m": {
+					"task": "features",
+					"portable": {
+						"ms": 62.16,
+						"dtype": "fp16",
+						"alloc": 2077,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 173.399,
+						"dtype": "fp32",
+						"alloc": 1963,
+						"reserved": null
+					}
+				},
+				"clip-b16-laion2b": {
+					"task": "features",
+					"portable": {
+						"ms": 14.228,
+						"dtype": "fp16",
+						"alloc": 1245,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 44.775,
+						"dtype": "fp32",
+						"alloc": 959,
+						"reserved": null
+					}
+				},
 				"clip-b16-openai": {
 					"task": "features",
 					"portable": {
@@ -40976,6 +43118,108 @@
 						"reserved": null
 					}
 				},
+				"clip-h14-378-dfn5b": {
+					"task": "features",
+					"portable": {
+						"ms": 105.241,
+						"dtype": "fp16",
+						"alloc": 5248,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 304.648,
+						"dtype": "fp32",
+						"alloc": 5160,
+						"reserved": null
+					}
+				},
+				"clip-h14-dfn5b": {
+					"task": "features",
+					"portable": {
+						"ms": 105.241,
+						"dtype": "fp16",
+						"alloc": 5255,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 303.893,
+						"dtype": "fp32",
+						"alloc": 5150,
+						"reserved": null
+					}
+				},
+				"clip-h14-laion2b": {
+					"task": "features",
+					"portable": {
+						"ms": 105.441,
+						"dtype": "fp16",
+						"alloc": 5245,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 294.511,
+						"dtype": "fp32",
+						"alloc": 5146,
+						"reserved": null
+					}
+				},
+				"clip-l14-336-openai": {
+					"task": "features",
+					"portable": {
+						"ms": 54.467,
+						"dtype": "fp16",
+						"alloc": 2964,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 179.07,
+						"dtype": "fp32",
+						"alloc": 2637,
+						"reserved": null
+					}
+				},
+				"clip-l14-datacompxl": {
+					"task": "features",
+					"portable": {
+						"ms": 54.632,
+						"dtype": "fp16",
+						"alloc": 2962,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 172.747,
+						"dtype": "fp32",
+						"alloc": 2633,
+						"reserved": null
+					}
+				},
+				"clip-l14-dfn2b": {
+					"task": "features",
+					"portable": {
+						"ms": 54.418,
+						"dtype": "fp16",
+						"alloc": 2961,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 178.615,
+						"dtype": "fp32",
+						"alloc": 2634,
+						"reserved": null
+					}
+				},
 				"clip-l14-laion2b": {
 					"task": "features",
 					"portable": {
@@ -40988,6 +43232,25 @@
 						"ms": 173.987,
 						"dtype": "fp32",
 						"alloc": 2632,
+						"reserved": null
+					}
+				},
+				"clip-l14-openai": {
+					"task": "features",
+					"portable": {
+						"ms": 54.701,
+						"dtype": "fp16",
+						"alloc": 3425,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 179.29,
+						"dtype": "fp32",
+						"alloc": 3108,
 						"reserved": null
 					}
 				},
@@ -41387,6 +43650,40 @@
 						"reserved": null
 					}
 				},
+				"pe-core-b16-224": {
+					"task": "features",
+					"portable": {
+						"ms": 17.979,
+						"dtype": "fp32",
+						"alloc": 1509,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 57.166,
+						"dtype": "fp32",
+						"alloc": 1032,
+						"reserved": null
+					}
+				},
+				"pe-core-g14-448": {
+					"task": "features",
+					"portable": {
+						"ms": 295.539,
+						"dtype": "fp32",
+						"alloc": 14856,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 3258.016,
+						"dtype": "fp32",
+						"alloc": 14739,
+						"reserved": null
+					}
+				},
 				"pe-core-l14-336": {
 					"task": "features",
 					"portable": {
@@ -41399,6 +43696,21 @@
 						"ms": 211.461,
 						"dtype": "fp32",
 						"alloc": 2756,
+						"reserved": null
+					}
+				},
+				"pe-core-s16-384": {
+					"task": "features",
+					"portable": {
+						"ms": 7.589,
+						"dtype": "fp32",
+						"alloc": 708,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 36.244,
+						"dtype": "fp32",
+						"alloc": 490,
 						"reserved": null
 					}
 				},
@@ -41417,6 +43729,85 @@
 						"reserved": null
 					}
 				},
+				"pe-spatial-b16-512": {
+					"task": "features",
+					"portable": {
+						"ms": 17.553,
+						"dtype": "fp32",
+						"alloc": 1431,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 59.578,
+						"dtype": "fp32",
+						"alloc": 983,
+						"reserved": null
+					}
+				},
+				"pe-spatial-g14-448": {
+					"task": "features",
+					"portable": {
+						"ms": 291.122,
+						"dtype": "fp32",
+						"alloc": 14815,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 3537.87,
+						"dtype": "fp32",
+						"alloc": 14511,
+						"reserved": null
+					}
+				},
+				"pe-spatial-l14-448": {
+					"task": "features",
+					"portable": {
+						"ms": 66.349,
+						"dtype": "fp32",
+						"alloc": 3629,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 216.54,
+						"dtype": "fp32",
+						"alloc": 2661,
+						"reserved": null
+					}
+				},
+				"pe-spatial-s16-512": {
+					"task": "features",
+					"portable": {
+						"ms": 7.378,
+						"dtype": "fp32",
+						"alloc": 682,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 28.452,
+						"dtype": "fp32",
+						"alloc": 475,
+						"reserved": null
+					}
+				},
+				"pe-spatial-t16-512": {
+					"task": "features",
+					"portable": {
+						"ms": 4.307,
+						"dtype": "fp32",
+						"alloc": 452,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 17.304,
+						"dtype": "fp32",
+						"alloc": 343,
+						"reserved": null
+					}
+				},
 				"siglip2-b16-256": {
 					"task": "features",
 					"portable": {
@@ -41432,6 +43823,108 @@
 						"reserved": null
 					}
 				},
+				"siglip2-b16-512": {
+					"task": "features",
+					"portable": {
+						"ms": 14.66,
+						"dtype": "fp16",
+						"alloc": 1322,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 51.917,
+						"dtype": "fp32",
+						"alloc": 1029,
+						"reserved": null
+					}
+				},
+				"siglip2-g16-256": {
+					"task": "features",
+					"portable": {
+						"ms": 149.726,
+						"dtype": "fp16",
+						"alloc": 9161,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 535.567,
+						"dtype": "fp32",
+						"alloc": 9215,
+						"reserved": null
+					}
+				},
+				"siglip2-g16-384": {
+					"task": "features",
+					"portable": {
+						"ms": 153.516,
+						"dtype": "fp16",
+						"alloc": 9166,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 1514.331,
+						"dtype": "fp32",
+						"alloc": 9219,
+						"reserved": null
+					}
+				},
+				"siglip2-l16-256": {
+					"task": "features",
+					"portable": {
+						"ms": 44.488,
+						"dtype": "fp16",
+						"alloc": 3010,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 162.069,
+						"dtype": "fp32",
+						"alloc": 2728,
+						"reserved": null
+					}
+				},
+				"siglip2-l16-512": {
+					"task": "features",
+					"portable": {
+						"ms": 44.704,
+						"dtype": "fp16",
+						"alloc": 3017,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 199.249,
+						"dtype": "fp32",
+						"alloc": 2742,
+						"reserved": null
+					}
+				},
+				"siglip2-so400m14-224": {
+					"task": "features",
+					"portable": {
+						"ms": 65.704,
+						"dtype": "fp16",
+						"alloc": 3796,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 238.485,
+						"dtype": "fp32",
+						"alloc": 3593,
+						"reserved": null
+					}
+				},
 				"siglip2-so400m14-378": {
 					"task": "features",
 					"portable": {
@@ -41444,6 +43937,44 @@
 						"ms": 237.253,
 						"dtype": "fp32",
 						"alloc": 3600,
+						"reserved": null
+					}
+				},
+				"siglip2-so400m16-256": {
+					"task": "features",
+					"portable": {
+						"ms": 65.232,
+						"dtype": "fp16",
+						"alloc": 3801,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 224.633,
+						"dtype": "fp32",
+						"alloc": 3589,
+						"reserved": null
+					}
+				},
+				"siglip2-so400m16-512": {
+					"task": "features",
+					"portable": {
+						"ms": 64.02,
+						"dtype": "fp16",
+						"alloc": 3806,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 226.29,
+						"dtype": "fp32",
+						"alloc": 3597,
 						"reserved": null
 					}
 				},
@@ -41484,7 +44015,10 @@
 				"flowformer-small-chairs": {
 					"task": "flow",
 					"portable": {
-						"status": "failed"
+						"ms": 13009.215,
+						"dtype": "fp16",
+						"alloc": 1920,
+						"reserved": null
 					},
 					"kernels": {
 						"status": "unsupported",
@@ -41493,6 +44027,40 @@
 					"cpu": {
 						"status": "failed",
 						"why": "over the 30 min worker budget while swapping (16 GB unified memory, CPU fp32)"
+					}
+				},
+				"flowformer-small-sintel": {
+					"task": "flow",
+					"portable": {
+						"ms": 13043.721,
+						"dtype": "fp16",
+						"alloc": 1920,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"status": "oom",
+						"why": "worker killed under memory pressure (16 GB unified memory, CPU fp32)"
+					}
+				},
+				"flowformer-small-things": {
+					"task": "flow",
+					"portable": {
+						"ms": 13010.739,
+						"dtype": "fp16",
+						"alloc": 1915,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"status": "oom",
+						"why": "worker killed under memory pressure (16 GB unified memory, CPU fp32)"
 					}
 				},
 				"flowseek-t": {
@@ -41514,6 +44082,63 @@
 						"reserved": null
 					}
 				},
+				"flowseek-t-things": {
+					"task": "flow",
+					"portable": {
+						"ms": 1760.467,
+						"dtype": "fp16",
+						"alloc": 5769,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 19036.735,
+						"dtype": "fp32",
+						"alloc": 13410,
+						"reserved": null
+					}
+				},
+				"flowseek-t-things-notartan": {
+					"task": "flow",
+					"portable": {
+						"ms": 1760.117,
+						"dtype": "fp16",
+						"alloc": 5766,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 18410.08,
+						"dtype": "fp32",
+						"alloc": 14712,
+						"reserved": null
+					}
+				},
+				"gmflow-scale1-mixdata": {
+					"task": "flow",
+					"portable": {
+						"ms": 4339.975,
+						"dtype": "fp16",
+						"alloc": 12170,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 12569.002,
+						"dtype": "fp32",
+						"alloc": 11590,
+						"reserved": null
+					}
+				},
 				"gmflow-scale1-things": {
 					"task": "flow",
 					"portable": {
@@ -41530,6 +44155,111 @@
 						"ms": 14474.283,
 						"dtype": "fp32",
 						"alloc": 11590,
+						"reserved": null
+					}
+				},
+				"gmflow-scale2-mixdata": {
+					"task": "flow",
+					"portable": {
+						"ms": 8276.243,
+						"dtype": "fp16",
+						"alloc": 11508,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 40443.944,
+						"dtype": "fp32",
+						"alloc": 14268,
+						"reserved": null
+					}
+				},
+				"gmflow-scale2-regrefine6-kitti": {
+					"task": "flow",
+					"portable": {
+						"ms": 11251.231,
+						"dtype": "fp16",
+						"alloc": 11324,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 85276.983,
+						"dtype": "fp32",
+						"alloc": 12375,
+						"reserved": null
+					}
+				},
+				"gmflow-scale2-regrefine6-mixdata": {
+					"task": "flow",
+					"portable": {
+						"ms": 11296.002,
+						"dtype": "fp16",
+						"alloc": 10699,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 66805.405,
+						"dtype": "fp32",
+						"alloc": 13011,
+						"reserved": null
+					}
+				},
+				"gmflow-scale2-regrefine6-sintelft": {
+					"task": "flow",
+					"portable": {
+						"ms": 10974.669,
+						"dtype": "fp16",
+						"alloc": 12341,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 76048.539,
+						"dtype": "fp32",
+						"alloc": 14134,
+						"reserved": null
+					}
+				},
+				"gmflow-scale2-regrefine6-things": {
+					"task": "flow",
+					"portable": {
+						"ms": 11279.693,
+						"dtype": "fp16",
+						"alloc": 10551,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 77746.125,
+						"dtype": "fp32",
+						"alloc": 12932,
+						"reserved": null
+					}
+				},
+				"gmflow-scale2-sintel": {
+					"task": "flow",
+					"portable": {
+						"ms": 8283.217,
+						"dtype": "fp16",
+						"alloc": 11046,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 32124.431,
+						"dtype": "fp32",
+						"alloc": 12992,
+						"reserved": null
+					}
+				},
+				"gmflow-scale2-things": {
+					"task": "flow",
+					"portable": {
+						"ms": 8261.103,
+						"dtype": "fp16",
+						"alloc": 11819,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 36535.92,
+						"dtype": "fp32",
+						"alloc": 14071,
 						"reserved": null
 					}
 				},
@@ -41567,12 +44297,42 @@
 						"reserved": null
 					}
 				},
+				"memflow-kitti": {
+					"task": "flow",
+					"portable": {
+						"ms": 6987.842,
+						"dtype": "fp16",
+						"alloc": 7586,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 43816.448,
+						"dtype": "fp32",
+						"alloc": 13462,
+						"reserved": null
+					}
+				},
+				"memflow-sintel": {
+					"task": "flow",
+					"portable": {
+						"ms": 6990.299,
+						"dtype": "fp16",
+						"alloc": 8075,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 42275.228,
+						"dtype": "fp32",
+						"alloc": 13636,
+						"reserved": null
+					}
+				},
 				"memfof": {
 					"task": "flow",
 					"portable": {
-						"ms": 3380.619,
+						"ms": 3317.21,
 						"dtype": "fp16",
-						"alloc": 2417,
+						"alloc": 1986,
 						"reserved": null
 					},
 					"kernels": {
@@ -41586,12 +44346,49 @@
 						"reserved": null
 					}
 				},
+				"memfof-kitti": {
+					"task": "flow",
+					"portable": {
+						"ms": 16074.25,
+						"dtype": "fp16",
+						"alloc": 3652,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 10525.327,
+						"dtype": "fp32",
+						"alloc": 5133,
+						"reserved": null
+					}
+				},
+				"memfof-sintel": {
+					"task": "flow",
+					"portable": {
+						"ms": 16049.061,
+						"dtype": "fp16",
+						"alloc": 3643,
+						"reserved": null
+					}
+				},
+				"memfof-spring": {
+					"task": "flow",
+					"portable": {
+						"ms": 3319.053,
+						"dtype": "fp16",
+						"alloc": 1986,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					}
+				},
 				"neuflow-v2": {
 					"task": "flow",
 					"portable": {
-						"ms": 1086.917,
+						"ms": 780.574,
 						"dtype": "fp32",
-						"alloc": 9252,
+						"alloc": 9253,
 						"reserved": null
 					},
 					"kernels": {
@@ -41605,12 +44402,50 @@
 						"reserved": null
 					}
 				},
+				"neuflow-v2-sintel": {
+					"task": "flow",
+					"portable": {
+						"ms": 960.025,
+						"dtype": "fp16",
+						"alloc": 9271,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 5658.362,
+						"dtype": "fp32",
+						"alloc": 11424,
+						"reserved": null
+					}
+				},
+				"neuflow-v2-things": {
+					"task": "flow",
+					"portable": {
+						"ms": 940.57,
+						"dtype": "fp32",
+						"alloc": 9267,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 8298.894,
+						"dtype": "fp32",
+						"alloc": 11370,
+						"reserved": null
+					}
+				},
 				"raft-large": {
 					"task": "flow",
 					"portable": {
-						"ms": 2133.677,
+						"ms": 996.144,
 						"dtype": "fp16",
-						"alloc": 8987,
+						"alloc": 2004,
 						"reserved": null
 					},
 					"kernels": {
@@ -41624,12 +44459,69 @@
 						"reserved": null
 					}
 				},
+				"raft-large-kitti": {
+					"task": "flow",
+					"portable": {
+						"ms": 1093.91,
+						"dtype": "fp16",
+						"alloc": 2056,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 40657.541,
+						"dtype": "fp32",
+						"alloc": 10799,
+						"reserved": null
+					}
+				},
+				"raft-large-things": {
+					"task": "flow",
+					"portable": {
+						"ms": 1126.856,
+						"dtype": "fp16",
+						"alloc": 2036,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 56782.893,
+						"dtype": "fp32",
+						"alloc": 9061,
+						"reserved": null
+					}
+				},
+				"raft-small": {
+					"task": "flow",
+					"portable": {
+						"ms": 331.66,
+						"dtype": "fp16",
+						"alloc": 1645,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 9508.619,
+						"dtype": "fp32",
+						"alloc": 11484,
+						"reserved": null
+					}
+				},
 				"recover-cx": {
 					"task": "flow",
 					"portable": {
-						"ms": 1755.096,
-						"dtype": "fp32",
-						"alloc": 1933,
+						"ms": 757.68,
+						"dtype": "fp16",
+						"alloc": 1297,
 						"reserved": null
 					},
 					"kernels": {
@@ -41643,12 +44535,50 @@
 						"reserved": null
 					}
 				},
+				"recover-mn": {
+					"task": "flow",
+					"portable": {
+						"ms": 315.616,
+						"dtype": "fp16",
+						"alloc": 1181,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 2140.692,
+						"dtype": "fp32",
+						"alloc": 1850,
+						"reserved": null
+					}
+				},
+				"recover-rn": {
+					"task": "flow",
+					"portable": {
+						"ms": 429.313,
+						"dtype": "fp16",
+						"alloc": 1224,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 2454.238,
+						"dtype": "fp32",
+						"alloc": 3467,
+						"reserved": null
+					}
+				},
 				"sea-raft-m": {
 					"task": "flow",
 					"portable": {
-						"ms": 1387.043,
+						"ms": 1010.691,
 						"dtype": "fp16",
-						"alloc": 5600,
+						"alloc": 2583,
 						"reserved": null
 					},
 					"kernels": {
@@ -41662,12 +44592,110 @@
 						"reserved": null
 					}
 				},
+				"sea-raft-m-kitti": {
+					"task": "flow",
+					"portable": {
+						"ms": 1042.57,
+						"dtype": "fp16",
+						"alloc": 2545,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 16090.81,
+						"dtype": "fp32",
+						"alloc": 12140,
+						"reserved": null
+					}
+				},
+				"sea-raft-m-spring": {
+					"task": "flow",
+					"portable": {
+						"ms": 281.316,
+						"dtype": "fp16",
+						"alloc": 1484,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1424.969,
+						"dtype": "fp32",
+						"alloc": 2305,
+						"reserved": null
+					}
+				},
+				"sea-raft-m-things": {
+					"task": "flow",
+					"portable": {
+						"ms": 1041.208,
+						"dtype": "fp16",
+						"alloc": 2506,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 10636.331,
+						"dtype": "fp32",
+						"alloc": 13181,
+						"reserved": null
+					}
+				},
+				"sea-raft-s": {
+					"task": "flow",
+					"portable": {
+						"ms": 664.765,
+						"dtype": "fp16",
+						"alloc": 2512,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 11792.229,
+						"dtype": "fp32",
+						"alloc": 12561,
+						"reserved": null
+					}
+				},
+				"sea-raft-s-kitti": {
+					"task": "flow",
+					"portable": {
+						"ms": 665.464,
+						"dtype": "fp16",
+						"alloc": 2509,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 11908.528,
+						"dtype": "fp32",
+						"alloc": 14222,
+						"reserved": null
+					}
+				},
+				"sea-raft-s-spring": {
+					"task": "flow",
+					"portable": {
+						"ms": 171.645,
+						"dtype": "fp16",
+						"alloc": 1401,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1040.895,
+						"dtype": "fp32",
+						"alloc": 2265,
+						"reserved": null
+					}
+				},
 				"waft-a1": {
 					"task": "flow",
 					"portable": {
-						"ms": 6430.872,
+						"ms": 6079.563,
 						"dtype": "fp16",
-						"alloc": 2697,
+						"alloc": 2583,
 						"reserved": null
 					},
 					"kernels": {
@@ -41681,18 +44709,105 @@
 						"reserved": null
 					}
 				},
+				"waft-a1-kitti": {
+					"task": "flow",
+					"portable": {
+						"ms": 6077.656,
+						"dtype": "fp16",
+						"alloc": 2564,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 31859.592,
+						"dtype": "fp32",
+						"alloc": 10258,
+						"reserved": null
+					}
+				},
+				"waft-a1-sintel": {
+					"task": "flow",
+					"portable": {
+						"ms": 6075.528,
+						"dtype": "fp16",
+						"alloc": 2564,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 30432.422,
+						"dtype": "fp32",
+						"alloc": 11245,
+						"reserved": null
+					}
+				},
+				"ema-vfi": {
+					"task": "interpolation",
+					"portable": {
+						"ms": 1319.861,
+						"dtype": "fp16",
+						"alloc": 3386,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 25978.565,
+						"dtype": "fp32",
+						"alloc": 12785,
+						"reserved": null
+					}
+				},
+				"ema-vfi-small": {
+					"task": "interpolation",
+					"portable": {
+						"ms": 425.668,
+						"dtype": "fp16",
+						"alloc": 1930,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 6712.454,
+						"dtype": "fp32",
+						"alloc": 8015,
+						"reserved": null
+					}
+				},
 				"ema-vfi-small-t": {
 					"task": "interpolation",
 					"portable": {
-						"ms": 876.216,
+						"ms": 426.613,
 						"dtype": "fp16",
-						"alloc": 2460,
+						"alloc": 1932,
 						"reserved": null
 					},
 					"cpu": {
 						"ms": 7640.004,
 						"dtype": "fp32",
 						"alloc": 8016,
+						"reserved": null
+					}
+				},
+				"ema-vfi-t": {
+					"task": "interpolation",
+					"portable": {
+						"ms": 1325.321,
+						"dtype": "fp16",
+						"alloc": 3463,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 32028.516,
+						"dtype": "fp32",
+						"alloc": 11875,
 						"reserved": null
 					}
 				},
@@ -41723,18 +44838,28 @@
 						"status": "failed"
 					}
 				},
-				"rife-4.25": {
+				"gimm-vfi-r-p": {
 					"task": "interpolation",
 					"portable": {
-						"ms": 210.906,
+						"ms": 16157.25,
 						"dtype": "fp16",
-						"alloc": 1680,
+						"alloc": 10310,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 179.77,
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"status": "failed"
+					}
+				},
+				"rife-4.25": {
+					"task": "interpolation",
+					"portable": {
+						"ms": 78.457,
 						"dtype": "fp16",
-						"alloc": 1655,
+						"alloc": 921,
 						"reserved": null
 					},
 					"cpu": {
@@ -41747,9 +44872,9 @@
 				"rife-4.25-lite": {
 					"task": "interpolation",
 					"portable": {
-						"ms": 199.592,
-						"dtype": "fp32",
-						"alloc": 1590,
+						"ms": 63.275,
+						"dtype": "fp16",
+						"alloc": 935,
 						"reserved": null
 					},
 					"cpu": {
@@ -41759,22 +44884,45 @@
 						"reserved": null
 					}
 				},
+				"rife-4.26": {
+					"task": "interpolation",
+					"portable": {
+						"ms": 78.26,
+						"dtype": "fp16",
+						"alloc": 923,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 689.96,
+						"dtype": "fp32",
+						"alloc": 2319,
+						"reserved": null
+					}
+				},
 				"aliked-flexglue": {
 					"task": "matching",
 					"portable": {
-						"ms": 1100.368,
-						"dtype": "fp16",
-						"alloc": 1387,
+						"ms": 937.935,
+						"dtype": "fp32",
+						"alloc": 1644,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					}
 				},
 				"aliked-lightglue": {
 					"task": "matching",
 					"portable": {
-						"ms": 460.597,
+						"ms": 101.444,
 						"dtype": "fp32",
-						"alloc": 2416,
+						"alloc": 1105,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 1450.715,
@@ -41786,9 +44934,9 @@
 				"dedode-v2-b": {
 					"task": "matching",
 					"portable": {
-						"ms": 1755.503,
+						"ms": 1814.072,
 						"dtype": "fp16",
-						"alloc": 4273,
+						"alloc": 3622,
 						"reserved": null
 					},
 					"kernels": {
@@ -41805,9 +44953,9 @@
 				"dedode-v2-g": {
 					"task": "matching",
 					"portable": {
-						"ms": 3329.498,
+						"ms": 3221.758,
 						"dtype": "fp16",
-						"alloc": 4871,
+						"alloc": 4226,
 						"reserved": null
 					},
 					"cpu": {
@@ -41820,10 +44968,14 @@
 				"disk-lightglue": {
 					"task": "matching",
 					"portable": {
-						"ms": 1177.597,
-						"dtype": "fp32",
-						"alloc": 2333,
+						"ms": 696.949,
+						"dtype": "fp16",
+						"alloc": 1729,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 3898.479,
@@ -41832,13 +44984,36 @@
 						"reserved": null
 					}
 				},
+				"loftr-indoor": {
+					"task": "matching",
+					"portable": {
+						"ms": 1548.767,
+						"dtype": "fp16",
+						"alloc": 3675,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 2434.647,
+						"dtype": "fp32",
+						"alloc": 6954,
+						"reserved": null
+					}
+				},
 				"loftr-outdoor": {
 					"task": "matching",
 					"portable": {
-						"ms": 2017.456,
-						"dtype": "fp32",
-						"alloc": 3685,
+						"ms": 1526.247,
+						"dtype": "fp16",
+						"alloc": 3703,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 2389.26,
@@ -41850,18 +45025,71 @@
 				"loma-b": {
 					"task": "matching",
 					"portable": {
-						"ms": 3859.62,
-						"dtype": "fp32",
-						"alloc": 6150,
+						"ms": 2759.658,
+						"dtype": "fp16",
+						"alloc": 4561,
 						"reserved": null
+					}
+				},
+				"loma-b128": {
+					"task": "matching",
+					"portable": {
+						"ms": 1084.761,
+						"dtype": "fp16",
+						"alloc": 1902,
+						"reserved": null
+					}
+				},
+				"loma-b64": {
+					"task": "matching",
+					"portable": {
+						"ms": 828.318,
+						"dtype": "fp16",
+						"alloc": 1630,
+						"reserved": null
+					}
+				},
+				"loma-g": {
+					"task": "matching",
+					"portable": {
+						"ms": 3230.109,
+						"dtype": "fp16",
+						"alloc": 5159,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					}
+				},
+				"loma-l": {
+					"task": "matching",
+					"portable": {
+						"ms": 2809.953,
+						"dtype": "fp16",
+						"alloc": 4929,
+						"reserved": null
+					}
+				},
+				"loma-r": {
+					"task": "matching",
+					"portable": {
+						"ms": 2708.035,
+						"dtype": "fp16",
+						"alloc": 4549,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					}
 				},
 				"romav1": {
 					"task": "matching",
 					"portable": {
-						"ms": 4439.829,
-						"dtype": "fp32",
-						"alloc": 4499,
+						"ms": 3135.183,
+						"dtype": "fp16",
+						"alloc": 2460,
 						"reserved": null
 					},
 					"cpu": {
@@ -41874,15 +45102,15 @@
 				"romav2": {
 					"task": "matching",
 					"portable": {
-						"ms": 6426.291,
-						"dtype": "fp32",
-						"alloc": 4489,
+						"ms": 5563.132,
+						"dtype": "fp16",
+						"alloc": 2949,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 4042.602,
-						"dtype": "fp32",
-						"alloc": 3150,
+						"ms": 3367.901,
+						"dtype": "fp16",
+						"alloc": 3128,
 						"reserved": null
 					},
 					"cpu": {
@@ -41895,10 +45123,14 @@
 				"xfeat": {
 					"task": "matching",
 					"portable": {
-						"ms": 164.424,
+						"ms": 29.877,
 						"dtype": "fp32",
-						"alloc": 538,
+						"alloc": 642,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 204.174,
@@ -41907,12 +45139,31 @@
 						"reserved": null
 					}
 				},
+				"xfeat-lighterglue": {
+					"task": "matching",
+					"portable": {
+						"ms": 134.867,
+						"dtype": "fp32",
+						"alloc": 816,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 568.446,
+						"dtype": "fp32",
+						"alloc": 801,
+						"reserved": null
+					}
+				},
 				"ben2": {
 					"task": "matting",
 					"portable": {
-						"ms": 1705.714,
-						"dtype": "fp32",
-						"alloc": 5012,
+						"ms": 850.177,
+						"dtype": "fp16",
+						"alloc": 2863,
 						"reserved": null
 					},
 					"kernels": {
@@ -41929,9 +45180,9 @@
 				"birefnet": {
 					"task": "matting",
 					"portable": {
-						"ms": 1203.101,
+						"ms": 1048.486,
 						"dtype": "fp16",
-						"alloc": 2705,
+						"alloc": 2364,
 						"reserved": null
 					},
 					"kernels": {
@@ -41945,12 +45196,31 @@
 						"reserved": null
 					}
 				},
+				"birefnet-lite": {
+					"task": "matting",
+					"portable": {
+						"ms": 382.107,
+						"dtype": "fp16",
+						"alloc": 1810,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 2695.862,
+						"dtype": "fp32",
+						"alloc": 5917,
+						"reserved": null
+					}
+				},
 				"inspyrenet": {
 					"task": "matting",
 					"portable": {
-						"ms": 1273.348,
-						"dtype": "fp32",
-						"alloc": 2332,
+						"ms": 679,
+						"dtype": "fp16",
+						"alloc": 1741,
 						"reserved": null
 					},
 					"kernels": {
@@ -41961,6 +45231,42 @@
 						"ms": 8321.817,
 						"dtype": "fp32",
 						"alloc": 13050,
+						"reserved": null
+					}
+				},
+				"inspyrenet-fast": {
+					"task": "matting",
+					"portable": {
+						"ms": 95.614,
+						"dtype": "fp16",
+						"alloc": 1060,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 623.21,
+						"dtype": "fp32",
+						"alloc": 2520,
+						"reserved": null
+					}
+				},
+				"isnet": {
+					"task": "matting",
+					"portable": {
+						"ms": 145.372,
+						"dtype": "fp16",
+						"alloc": 1200,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 120.842,
+						"dtype": "fp16",
+						"alloc": 1254,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1304.136,
+						"dtype": "fp32",
+						"alloc": 3368,
 						"reserved": null
 					}
 				},
@@ -41985,12 +45291,40 @@
 						"reserved": null
 					}
 				},
+				"matanyone": {
+					"task": "matting",
+					"portable": {
+						"ms": 3512.684,
+						"dtype": "fp16",
+						"alloc": 3562,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 64427.424,
+						"dtype": "fp32",
+						"alloc": 13089,
+						"reserved": null
+					}
+				},
+				"rmbg-2.0": {
+					"task": "matting",
+					"portable": {
+						"ms": 1050.353,
+						"dtype": "fp16",
+						"alloc": 2508,
+						"reserved": null
+					}
+				},
 				"u2net": {
 					"task": "matting",
 					"portable": {
-						"ms": 62.928,
+						"ms": 62.284,
 						"dtype": "fp16",
-						"alloc": 1156,
+						"alloc": 992,
 						"reserved": null
 					},
 					"kernels": {
@@ -42004,12 +45338,46 @@
 						"reserved": null
 					}
 				},
+				"u2net-human-seg": {
+					"task": "matting",
+					"portable": {
+						"ms": 62.652,
+						"dtype": "fp16",
+						"alloc": 972,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 320.096,
+						"dtype": "fp32",
+						"alloc": 1600,
+						"reserved": null
+					}
+				},
+				"u2netp": {
+					"task": "matting",
+					"portable": {
+						"ms": 28.303,
+						"dtype": "fp16",
+						"alloc": 574,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 221.536,
+						"dtype": "fp32",
+						"alloc": 1325,
+						"reserved": null
+					}
+				},
 				"vitmatte-b": {
 					"task": "matting",
 					"portable": {
-						"ms": 1670.108,
+						"ms": 1651.61,
 						"dtype": "fp16",
-						"alloc": 1824,
+						"alloc": 1741,
 						"reserved": null
 					},
 					"cpu": {
@@ -42022,9 +45390,9 @@
 				"vitmatte-s": {
 					"task": "matting",
 					"portable": {
-						"ms": 806.227,
+						"ms": 815.5,
 						"dtype": "fp16",
-						"alloc": 1676,
+						"alloc": 1622,
 						"reserved": null
 					},
 					"kernels": {
@@ -42056,9 +45424,9 @@
 				"depthsplat-small-re10k": {
 					"task": "multiview",
 					"portable": {
-						"ms": 1269.893,
-						"dtype": "fp32",
-						"alloc": 2671,
+						"ms": 708.584,
+						"dtype": "fp16",
+						"alloc": 1716,
 						"reserved": null
 					},
 					"cpu": {
@@ -42110,9 +45478,15 @@
 				"mvsplat-re10k": {
 					"task": "multiview",
 					"portable": {
-						"ms": 1258.504,
+						"ms": 1144.554,
 						"dtype": "fp16",
-						"alloc": 2541,
+						"alloc": 2342,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 972.565,
+						"dtype": "fp16",
+						"alloc": 2848,
 						"reserved": null
 					},
 					"cpu": {
@@ -42155,6 +45529,15 @@
 						"ms": 14648.725,
 						"dtype": "fp16",
 						"alloc": 5639,
+						"reserved": null
+					}
+				},
+				"resplat-small-dl3dv": {
+					"task": "multiview",
+					"portable": {
+						"ms": 2113.304,
+						"dtype": "fp16",
+						"alloc": 1760,
 						"reserved": null
 					}
 				},
@@ -42203,6 +45586,21 @@
 						"reserved": null
 					}
 				},
+				"parseq-tiny": {
+					"task": "ocr",
+					"portable": {
+						"ms": 7.457,
+						"dtype": "fp16",
+						"alloc": 407,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 15.102,
+						"dtype": "fp32",
+						"alloc": 279,
+						"reserved": null
+					}
+				},
 				"ppocrv5-mobile": {
 					"task": "ocr",
 					"portable": {
@@ -42230,12 +45628,87 @@
 						"status": "oom"
 					}
 				},
+				"dwpose-l": {
+					"task": "pose",
+					"portable": {
+						"ms": 81.315,
+						"dtype": "fp16",
+						"alloc": 1157,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 846.421,
+						"dtype": "fp32",
+						"alloc": 1161,
+						"reserved": null
+					}
+				},
+				"dwpose-l-384": {
+					"task": "pose",
+					"portable": {
+						"ms": 164.962,
+						"dtype": "fp16",
+						"alloc": 1207,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1062.497,
+						"dtype": "fp32",
+						"alloc": 2080,
+						"reserved": null
+					}
+				},
+				"dwpose-m": {
+					"task": "pose",
+					"portable": {
+						"ms": 54.454,
+						"dtype": "fp16",
+						"alloc": 968,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 414.956,
+						"dtype": "fp32",
+						"alloc": 881,
+						"reserved": null
+					}
+				},
+				"dwpose-s": {
+					"task": "pose",
+					"portable": {
+						"ms": 34.42,
+						"dtype": "fp16",
+						"alloc": 793,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 157.038,
+						"dtype": "fp32",
+						"alloc": 648,
+						"reserved": null
+					}
+				},
+				"dwpose-t": {
+					"task": "pose",
+					"portable": {
+						"ms": 28.55,
+						"dtype": "fp16",
+						"alloc": 761,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 106.209,
+						"dtype": "fp32",
+						"alloc": 550,
+						"reserved": null
+					}
+				},
 				"hrnet-w32": {
 					"task": "pose",
 					"portable": {
-						"ms": 116.918,
+						"ms": 108.995,
 						"dtype": "fp16",
-						"alloc": 911,
+						"alloc": 860,
 						"reserved": null
 					},
 					"kernels": {
@@ -42246,6 +45719,66 @@
 						"ms": 727.708,
 						"dtype": "fp32",
 						"alloc": 1370,
+						"reserved": null
+					}
+				},
+				"hrnet-w32-384": {
+					"task": "pose",
+					"portable": {
+						"ms": 237.006,
+						"dtype": "fp16",
+						"alloc": 1104,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1193.832,
+						"dtype": "fp32",
+						"alloc": 2448,
+						"reserved": null
+					}
+				},
+				"hrnet-w48": {
+					"task": "pose",
+					"portable": {
+						"ms": 221.604,
+						"dtype": "fp16",
+						"alloc": 897,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1084.865,
+						"dtype": "fp32",
+						"alloc": 1588,
+						"reserved": null
+					}
+				},
+				"hrnet-w48-384": {
+					"task": "pose",
+					"portable": {
+						"ms": 448.879,
+						"dtype": "fp16",
+						"alloc": 1058,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 2280.82,
+						"dtype": "fp32",
+						"alloc": 2608,
+						"reserved": null
+					}
+				},
+				"retinaface-mobilenet0.25": {
+					"task": "pose",
+					"portable": {
+						"ms": 19.754,
+						"dtype": "fp16",
+						"alloc": 621,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 82.364,
+						"dtype": "fp32",
+						"alloc": 454,
 						"reserved": null
 					}
 				},
@@ -42271,9 +45804,9 @@
 				"rf-detr-keypoint-preview": {
 					"task": "pose",
 					"portable": {
-						"ms": 92.629,
-						"dtype": "fp32",
-						"alloc": 997,
+						"ms": 66.967,
+						"dtype": "fp16",
+						"alloc": 915,
 						"reserved": null
 					},
 					"kernels": {
@@ -42287,12 +45820,69 @@
 						"reserved": null
 					}
 				},
+				"rtmo-l": {
+					"task": "pose",
+					"portable": {
+						"ms": 71.939,
+						"dtype": "fp16",
+						"alloc": 1171,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 214.185,
+						"dtype": "fp32",
+						"alloc": 953,
+						"reserved": null
+					}
+				},
+				"rtmo-m": {
+					"task": "pose",
+					"portable": {
+						"ms": 45.039,
+						"dtype": "fp16",
+						"alloc": 999,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 141.185,
+						"dtype": "fp32",
+						"alloc": 686,
+						"reserved": null
+					}
+				},
+				"rtmo-s": {
+					"task": "pose",
+					"portable": {
+						"ms": 25.639,
+						"dtype": "fp16",
+						"alloc": 763,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 85.421,
+						"dtype": "fp32",
+						"alloc": 504,
+						"reserved": null
+					}
+				},
 				"rtmo-t": {
 					"task": "pose",
 					"portable": {
-						"ms": 17.908,
-						"dtype": "fp32",
-						"alloc": 667,
+						"ms": 14.42,
+						"dtype": "fp16",
+						"alloc": 596,
 						"reserved": null
 					},
 					"kernels": {
@@ -42303,6 +45893,216 @@
 						"ms": 41.535,
 						"dtype": "fp32",
 						"alloc": 398,
+						"reserved": null
+					}
+				},
+				"rtmpose-l": {
+					"task": "pose",
+					"portable": {
+						"ms": 75.116,
+						"dtype": "fp16",
+						"alloc": 1094,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 828.571,
+						"dtype": "fp32",
+						"alloc": 1146,
+						"reserved": null
+					}
+				},
+				"rtmpose-l-384": {
+					"task": "pose",
+					"portable": {
+						"ms": 150.381,
+						"dtype": "fp16",
+						"alloc": 1157,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1126.753,
+						"dtype": "fp32",
+						"alloc": 2115,
+						"reserved": null
+					}
+				},
+				"rtmpose-l-halpe26": {
+					"task": "pose",
+					"portable": {
+						"ms": 75.458,
+						"dtype": "fp16",
+						"alloc": 1096,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 941.048,
+						"dtype": "fp32",
+						"alloc": 1155,
+						"reserved": null
+					}
+				},
+				"rtmpose-l-halpe26-384": {
+					"task": "pose",
+					"portable": {
+						"ms": 150.674,
+						"dtype": "fp16",
+						"alloc": 1161,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1250.033,
+						"dtype": "fp32",
+						"alloc": 2121,
+						"reserved": null
+					}
+				},
+				"rtmpose-m": {
+					"task": "pose",
+					"portable": {
+						"ms": 50.747,
+						"dtype": "fp16",
+						"alloc": 933,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 436.446,
+						"dtype": "fp32",
+						"alloc": 858,
+						"reserved": null
+					}
+				},
+				"rtmpose-m-384": {
+					"task": "pose",
+					"portable": {
+						"ms": 107.718,
+						"dtype": "fp16",
+						"alloc": 1047,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 697.825,
+						"dtype": "fp32",
+						"alloc": 1431,
+						"reserved": null
+					}
+				},
+				"rtmpose-m-ap10k": {
+					"task": "pose",
+					"portable": {
+						"ms": 65.431,
+						"dtype": "fp16",
+						"alloc": 937,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 515.157,
+						"dtype": "fp32",
+						"alloc": 1065,
+						"reserved": null
+					}
+				},
+				"rtmpose-m-face6": {
+					"task": "pose",
+					"portable": {
+						"ms": 67.691,
+						"dtype": "fp16",
+						"alloc": 966,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 545.605,
+						"dtype": "fp32",
+						"alloc": 1070,
+						"reserved": null
+					}
+				},
+				"rtmpose-m-halpe26": {
+					"task": "pose",
+					"portable": {
+						"ms": 51.101,
+						"dtype": "fp16",
+						"alloc": 939,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 470.034,
+						"dtype": "fp32",
+						"alloc": 872,
+						"reserved": null
+					}
+				},
+				"rtmpose-m-halpe26-384": {
+					"task": "pose",
+					"portable": {
+						"ms": 105.739,
+						"dtype": "fp16",
+						"alloc": 1057,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 670.768,
+						"dtype": "fp32",
+						"alloc": 1493,
+						"reserved": null
+					}
+				},
+				"rtmpose-m-hand5": {
+					"task": "pose",
+					"portable": {
+						"ms": 65.097,
+						"dtype": "fp16",
+						"alloc": 940,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 516.351,
+						"dtype": "fp32",
+						"alloc": 1051,
+						"reserved": null
+					}
+				},
+				"rtmpose-s": {
+					"task": "pose",
+					"portable": {
+						"ms": 30.496,
+						"dtype": "fp16",
+						"alloc": 730,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 179.032,
+						"dtype": "fp32",
+						"alloc": 624,
+						"reserved": null
+					}
+				},
+				"rtmpose-s-face6": {
+					"task": "pose",
+					"portable": {
+						"ms": 39.572,
+						"dtype": "fp16",
+						"alloc": 805,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 210.28,
+						"dtype": "fp32",
+						"alloc": 812,
+						"reserved": null
+					}
+				},
+				"rtmpose-s-halpe26": {
+					"task": "pose",
+					"portable": {
+						"ms": 30.951,
+						"dtype": "fp16",
+						"alloc": 733,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 169.469,
+						"dtype": "fp32",
+						"alloc": 631,
 						"reserved": null
 					}
 				},
@@ -42325,6 +46125,141 @@
 						"reserved": null
 					}
 				},
+				"rtmpose-t-face6": {
+					"task": "pose",
+					"portable": {
+						"ms": 33.135,
+						"dtype": "fp16",
+						"alloc": 798,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 142.758,
+						"dtype": "fp32",
+						"alloc": 639,
+						"reserved": null
+					}
+				},
+				"rtmpose-t-halpe26": {
+					"task": "pose",
+					"portable": {
+						"ms": 25.181,
+						"dtype": "fp16",
+						"alloc": 716,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 114.681,
+						"dtype": "fp32",
+						"alloc": 526,
+						"reserved": null
+					}
+				},
+				"rtmpose-x-halpe26-384": {
+					"task": "pose",
+					"portable": {
+						"ms": 256.806,
+						"dtype": "fp16",
+						"alloc": 1675,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1962.617,
+						"dtype": "fp32",
+						"alloc": 2468,
+						"reserved": null
+					}
+				},
+				"rtmw-l": {
+					"task": "pose",
+					"portable": {
+						"ms": 128.019,
+						"dtype": "fp16",
+						"alloc": 1331,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1287.627,
+						"dtype": "fp32",
+						"alloc": 1647,
+						"reserved": null
+					}
+				},
+				"rtmw-l-384": {
+					"task": "pose",
+					"portable": {
+						"ms": 280.363,
+						"dtype": "fp16",
+						"alloc": 1379,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1883.583,
+						"dtype": "fp32",
+						"alloc": 3094,
+						"reserved": null
+					}
+				},
+				"rtmw-m": {
+					"task": "pose",
+					"portable": {
+						"ms": 87.228,
+						"dtype": "fp16",
+						"alloc": 1037,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 732.917,
+						"dtype": "fp32",
+						"alloc": 1228,
+						"reserved": null
+					}
+				},
+				"rtmw-x": {
+					"task": "pose",
+					"portable": {
+						"ms": 235.783,
+						"dtype": "fp16",
+						"alloc": 1736,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 2020.483,
+						"dtype": "fp32",
+						"alloc": 2322,
+						"reserved": null
+					}
+				},
+				"rtmw-x-384": {
+					"task": "pose",
+					"portable": {
+						"ms": 471.803,
+						"dtype": "fp16",
+						"alloc": 2040,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 2889.599,
+						"dtype": "fp32",
+						"alloc": 3913,
+						"reserved": null
+					}
+				},
+				"vitpose-base": {
+					"task": "pose",
+					"portable": {
+						"ms": 158.283,
+						"dtype": "fp16",
+						"alloc": 831,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 449.875,
+						"dtype": "fp32",
+						"alloc": 1188,
+						"reserved": null
+					}
+				},
 				"vitpose-base-simple": {
 					"task": "pose",
 					"portable": {
@@ -42344,6 +46279,74 @@
 						"reserved": null
 					}
 				},
+				"vitpose-plus-base": {
+					"task": "pose",
+					"portable": {
+						"ms": 158.122,
+						"dtype": "fp16",
+						"alloc": 876,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 446.721,
+						"dtype": "fp32",
+						"alloc": 1235,
+						"reserved": null
+					}
+				},
+				"vitpose-plus-huge": {
+					"task": "pose",
+					"portable": {
+						"ms": 877.179,
+						"dtype": "fp16",
+						"alloc": 3175,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 2548.952,
+						"dtype": "fp32",
+						"alloc": 4299,
+						"reserved": null
+					}
+				},
+				"vitpose-plus-large": {
+					"task": "pose",
+					"portable": {
+						"ms": 451.828,
+						"dtype": "fp16",
+						"alloc": 1775,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 1532.775,
+						"dtype": "fp32",
+						"alloc": 2495,
+						"reserved": null
+					}
+				},
+				"vitpose-plus-small": {
+					"task": "pose",
+					"portable": {
+						"ms": 72.326,
+						"dtype": "fp16",
+						"alloc": 712,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 186.233,
+						"dtype": "fp32",
+						"alloc": 752,
+						"reserved": null
+					}
+				},
 				"yunet-n": {
 					"task": "pose",
 					"portable": {
@@ -42360,6 +46363,21 @@
 						"ms": 48.211,
 						"dtype": "fp32",
 						"alloc": 428,
+						"reserved": null
+					}
+				},
+				"yunet-s": {
+					"task": "pose",
+					"portable": {
+						"ms": 17.737,
+						"dtype": "fp16",
+						"alloc": 703,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 42.563,
+						"dtype": "fp32",
+						"alloc": 427,
 						"reserved": null
 					}
 				},
@@ -42393,12 +46411,72 @@
 						"reserved": null
 					}
 				},
+				"efficientvit-sam-l1": {
+					"task": "promptable_segmentation",
+					"portable": {
+						"ms": 101.475,
+						"dtype": "fp32",
+						"alloc": 1127,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 2404.014,
+						"dtype": "fp32",
+						"alloc": 739,
+						"reserved": null
+					}
+				},
+				"efficientvit-sam-l2": {
+					"task": "promptable_segmentation",
+					"portable": {
+						"ms": 119.517,
+						"dtype": "fp32",
+						"alloc": 1253,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 3072.811,
+						"dtype": "fp32",
+						"alloc": 824,
+						"reserved": null
+					}
+				},
+				"efficientvit-sam-xl0": {
+					"task": "promptable_segmentation",
+					"portable": {
+						"ms": 267.839,
+						"dtype": "fp32",
+						"alloc": 1968,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 3536.948,
+						"dtype": "fp32",
+						"alloc": 1545,
+						"reserved": null
+					}
+				},
+				"efficientvit-sam-xl1": {
+					"task": "promptable_segmentation",
+					"portable": {
+						"ms": 434.551,
+						"dtype": "fp32",
+						"alloc": 2595,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 5899.503,
+						"dtype": "fp32",
+						"alloc": 2380,
+						"reserved": null
+					}
+				},
 				"insid3-vitl16": {
 					"task": "promptable_segmentation",
 					"portable": {
-						"ms": 3211.078,
-						"dtype": "fp32",
-						"alloc": 3003,
+						"ms": 2512.039,
+						"dtype": "fp16",
+						"alloc": 2227,
 						"reserved": null
 					},
 					"cpu": {
@@ -42411,10 +46489,14 @@
 				"mobile-sam": {
 					"task": "promptable_segmentation",
 					"portable": {
-						"ms": 101.641,
-						"dtype": "fp32",
-						"alloc": 947,
+						"ms": 83.059,
+						"dtype": "fp16",
+						"alloc": 807,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 1364.025,
@@ -42438,6 +46520,40 @@
 						"reserved": null
 					}
 				},
+				"sam-hq-vit-h": {
+					"task": "promptable_segmentation",
+					"portable": {
+						"ms": 1900.989,
+						"dtype": "fp16",
+						"alloc": 2602,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 5296.687,
+						"dtype": "fp32",
+						"alloc": 3559,
+						"reserved": null
+					}
+				},
+				"sam-hq-vit-l": {
+					"task": "promptable_segmentation",
+					"portable": {
+						"ms": 1050.785,
+						"dtype": "fp16",
+						"alloc": 1900,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 3346.359,
+						"dtype": "fp32",
+						"alloc": 2278,
+						"reserved": null
+					}
+				},
 				"sam-vit-b": {
 					"task": "promptable_segmentation",
 					"portable": {
@@ -42453,13 +46569,108 @@
 						"reserved": null
 					}
 				},
+				"sam-vit-h": {
+					"task": "promptable_segmentation",
+					"portable": {
+						"ms": 1883.522,
+						"dtype": "fp16",
+						"alloc": 2387,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 5397.174,
+						"dtype": "fp32",
+						"alloc": 3373,
+						"reserved": null
+					}
+				},
+				"sam-vit-l": {
+					"task": "promptable_segmentation",
+					"portable": {
+						"ms": 1009.746,
+						"dtype": "fp16",
+						"alloc": 1644,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 3252.986,
+						"dtype": "fp32",
+						"alloc": 2037,
+						"reserved": null
+					}
+				},
+				"sam2.1-hiera-base-plus": {
+					"task": "promptable_segmentation",
+					"portable": {
+						"ms": 281.098,
+						"dtype": "fp16",
+						"alloc": 1119,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 800.038,
+						"dtype": "fp32",
+						"alloc": 1316,
+						"reserved": null
+					}
+				},
+				"sam2.1-hiera-large": {
+					"task": "promptable_segmentation",
+					"portable": {
+						"ms": 598.007,
+						"dtype": "fp16",
+						"alloc": 1495,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 1768.085,
+						"dtype": "fp32",
+						"alloc": 2078,
+						"reserved": null
+					}
+				},
+				"sam2.1-hiera-small": {
+					"task": "promptable_segmentation",
+					"portable": {
+						"ms": 166.937,
+						"dtype": "fp16",
+						"alloc": 982,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 465.059,
+						"dtype": "fp32",
+						"alloc": 1066,
+						"reserved": null
+					}
+				},
 				"sam2.1-hiera-tiny": {
 					"task": "promptable_segmentation",
 					"portable": {
-						"ms": 184.097,
-						"dtype": "fp32",
-						"alloc": 1174,
+						"ms": 147.011,
+						"dtype": "fp16",
+						"alloc": 973,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 407.21,
@@ -42605,10 +46816,14 @@
 				"gfpgan-v1.4": {
 					"task": "restoration",
 					"portable": {
-						"ms": 318.383,
-						"dtype": "fp32",
-						"alloc": 1673,
+						"ms": 158.965,
+						"dtype": "fp16",
+						"alloc": 1108,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 1229.507,
@@ -42650,21 +46865,42 @@
 				"nafnet-gopro": {
 					"task": "restoration",
 					"portable": {
-						"ms": 648.879,
-						"dtype": "fp32",
-						"alloc": 1745,
+						"ms": 292.556,
+						"dtype": "fp16",
+						"alloc": 1359,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 693.781,
-						"dtype": "fp32",
-						"alloc": 1746,
+						"ms": 292.552,
+						"dtype": "fp16",
+						"alloc": 1359,
 						"reserved": null
 					},
 					"cpu": {
 						"ms": 1212.585,
 						"dtype": "fp32",
 						"alloc": 2038,
+						"reserved": null
+					}
+				},
+				"nafnet-sidd": {
+					"task": "restoration",
+					"portable": {
+						"ms": 231.807,
+						"dtype": "fp16",
+						"alloc": 1395,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 228.366,
+						"dtype": "fp16",
+						"alloc": 1395,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 1410.115,
+						"dtype": "fp32",
+						"alloc": 2345,
 						"reserved": null
 					}
 				},
@@ -42770,15 +47006,15 @@
 				"realplksr-nomoswebphoto-x4": {
 					"task": "restoration",
 					"portable": {
-						"ms": 1990.993,
+						"ms": 1500.294,
 						"dtype": "fp16",
-						"alloc": 953,
+						"alloc": 1215,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 3408.44,
-						"dtype": "fp32",
-						"alloc": 1736,
+						"ms": 1020.164,
+						"dtype": "fp16",
+						"alloc": 1923,
 						"reserved": null
 					},
 					"cpu": {
@@ -42791,10 +47027,14 @@
 				"restormer-deblur": {
 					"task": "restoration",
 					"portable": {
-						"ms": 1467.477,
+						"ms": 600.746,
 						"dtype": "fp16",
-						"alloc": 1317,
+						"alloc": 2046,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 5648.482,
@@ -42806,10 +47046,14 @@
 				"restormer-derain": {
 					"task": "restoration",
 					"portable": {
-						"ms": 2814.942,
+						"ms": 736.502,
 						"dtype": "fp16",
-						"alloc": 2668,
+						"alloc": 2048,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 5483.799,
@@ -42821,10 +47065,14 @@
 				"restormer-sidd": {
 					"task": "restoration",
 					"portable": {
-						"ms": 2426.798,
+						"ms": 665.163,
 						"dtype": "fp16",
-						"alloc": 2672,
+						"alloc": 2136,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 6281.467,
@@ -42968,6 +47216,40 @@
 						"reserved": null
 					}
 				},
+				"swinir-m-x4": {
+					"task": "restoration",
+					"portable": {
+						"ms": 4217.451,
+						"dtype": "fp16",
+						"alloc": 3278,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 34648.165,
+						"dtype": "fp32",
+						"alloc": 11860,
+						"reserved": null
+					}
+				},
+				"swinir-m-x4-real": {
+					"task": "restoration",
+					"portable": {
+						"ms": 4667.944,
+						"dtype": "fp16",
+						"alloc": 2243,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 58515.908,
+						"dtype": "fp32",
+						"alloc": 15182,
+						"reserved": null
+					}
+				},
 				"boq-dinov2": {
 					"task": "retrieval",
 					"portable": {
@@ -43037,15 +47319,15 @@
 				"deeplabv3plus-r101-d8-ade20k": {
 					"task": "segmentation",
 					"portable": {
-						"ms": 443.636,
+						"ms": 337.866,
 						"dtype": "fp16",
-						"alloc": 1618,
+						"alloc": 1395,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 369.799,
+						"ms": 333.049,
 						"dtype": "fp16",
-						"alloc": 1358,
+						"alloc": 1383,
 						"reserved": null
 					},
 					"cpu": {
@@ -43058,9 +47340,9 @@
 				"dinov2-b-linear-ade20k": {
 					"task": "segmentation",
 					"portable": {
-						"ms": 761.064,
+						"ms": 256.208,
 						"dtype": "fp16",
-						"alloc": 1611,
+						"alloc": 1372,
 						"reserved": null
 					},
 					"kernels": {
@@ -43077,9 +47359,9 @@
 				"dinov2-l-linear-ade20k": {
 					"task": "segmentation",
 					"portable": {
-						"ms": 1277.869,
+						"ms": 760.738,
 						"dtype": "fp16",
-						"alloc": 2388,
+						"alloc": 2223,
 						"reserved": null
 					},
 					"kernels": {
@@ -43096,9 +47378,9 @@
 				"dinov2-s-linear-ade20k": {
 					"task": "segmentation",
 					"portable": {
-						"ms": 600.288,
+						"ms": 111.652,
 						"dtype": "fp16",
-						"alloc": 1232,
+						"alloc": 1002,
 						"reserved": null
 					},
 					"kernels": {
@@ -43115,9 +47397,9 @@
 				"eomt-l-dinov2-ade20k": {
 					"task": "segmentation",
 					"portable": {
-						"ms": 582.937,
+						"ms": 574.138,
 						"dtype": "fp16",
-						"alloc": 3663,
+						"alloc": 3661,
 						"reserved": null
 					},
 					"cpu": {
@@ -43145,15 +47427,15 @@
 				"fcn-r101-d8-ade20k": {
 					"task": "segmentation",
 					"portable": {
-						"ms": 359.332,
+						"ms": 353.116,
 						"dtype": "fp16",
-						"alloc": 1568,
+						"alloc": 1357,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 352.064,
+						"ms": 358.279,
 						"dtype": "fp16",
-						"alloc": 1608,
+						"alloc": 1373,
 						"reserved": null
 					},
 					"cpu": {
@@ -43196,10 +47478,14 @@
 				"oneformer-swinl-ade20k": {
 					"task": "segmentation",
 					"portable": {
-						"ms": 1741.368,
-						"dtype": "fp32",
-						"alloc": 6005,
+						"ms": 1441.404,
+						"dtype": "fp16",
+						"alloc": 5416,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 2716.03,
@@ -43262,15 +47548,15 @@
 				"segformer-b0-ade20k": {
 					"task": "segmentation",
 					"portable": {
-						"ms": 78.881,
+						"ms": 57.622,
 						"dtype": "fp16",
-						"alloc": 776,
+						"alloc": 734,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 77.465,
+						"ms": 57.088,
 						"dtype": "fp16",
-						"alloc": 764,
+						"alloc": 725,
 						"reserved": null
 					},
 					"cpu": {
@@ -43304,9 +47590,15 @@
 				"segformer-b5-ade20k": {
 					"task": "segmentation",
 					"portable": {
-						"ms": 357.153,
+						"ms": 269.936,
 						"dtype": "fp16",
-						"alloc": 1382,
+						"alloc": 1283,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 270.395,
+						"dtype": "fp16",
+						"alloc": 1282,
 						"reserved": null
 					},
 					"cpu": {
@@ -43334,9 +47626,15 @@
 				"segnext-mscan-b-ade20k": {
 					"task": "segmentation",
 					"portable": {
-						"ms": 263.688,
+						"ms": 119.053,
 						"dtype": "fp16",
-						"alloc": 894,
+						"alloc": 947,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 118.919,
+						"dtype": "fp16",
+						"alloc": 940,
 						"reserved": null
 					},
 					"cpu": {
@@ -43349,9 +47647,15 @@
 				"segnext-mscan-l-ade20k": {
 					"task": "segmentation",
 					"portable": {
-						"ms": 424.073,
+						"ms": 180.805,
 						"dtype": "fp16",
-						"alloc": 974,
+						"alloc": 1140,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 186.436,
+						"dtype": "fp16",
+						"alloc": 1145,
 						"reserved": null
 					},
 					"cpu": {
@@ -43364,15 +47668,15 @@
 				"segnext-mscan-s-ade20k": {
 					"task": "segmentation",
 					"portable": {
-						"ms": 152.704,
+						"ms": 81.385,
 						"dtype": "fp16",
 						"alloc": 828,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 84.867,
+						"ms": 81.641,
 						"dtype": "fp16",
-						"alloc": 820,
+						"alloc": 830,
 						"reserved": null
 					},
 					"cpu": {
@@ -43385,15 +47689,15 @@
 				"segnext-mscan-t-ade20k": {
 					"task": "segmentation",
 					"portable": {
-						"ms": 117.437,
+						"ms": 69.684,
 						"dtype": "fp16",
-						"alloc": 769,
+						"alloc": 745,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 67.718,
+						"ms": 69.864,
 						"dtype": "fp16",
-						"alloc": 754,
+						"alloc": 746,
 						"reserved": null
 					},
 					"cpu": {
@@ -43403,18 +47707,52 @@
 						"reserved": null
 					}
 				},
+				"aanet-plus-sceneflow": {
+					"task": "stereo",
+					"portable": {
+						"ms": 686.835,
+						"dtype": "fp16",
+						"alloc": 2259,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 8037.963,
+						"dtype": "fp32",
+						"alloc": 10580,
+						"reserved": null
+					}
+				},
 				"aanet-sceneflow": {
 					"task": "stereo",
 					"portable": {
-						"ms": 1695.186,
+						"ms": 492.231,
 						"dtype": "fp16",
-						"alloc": 2131,
+						"alloc": 1362,
 						"reserved": null
 					},
 					"cpu": {
 						"ms": 3577.237,
 						"dtype": "fp32",
 						"alloc": 4962,
+						"reserved": null
+					}
+				},
+				"bridgedepth-rvc-pretrain": {
+					"task": "stereo",
+					"portable": {
+						"ms": 3178.645,
+						"dtype": "fp16",
+						"alloc": 2555,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 29443.396,
+						"dtype": "fp32",
+						"alloc": 9083,
 						"reserved": null
 					}
 				},
@@ -43461,6 +47799,21 @@
 						"why": "worker killed under memory pressure (16 GB unified memory, CPU fp32)"
 					}
 				},
+				"cas-gwcnet-c-sceneflow": {
+					"task": "stereo",
+					"portable": {
+						"ms": 2934.198,
+						"dtype": "fp16",
+						"alloc": 3733,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 94076.398,
+						"dtype": "fp32",
+						"alloc": 24409,
+						"reserved": null
+					}
+				},
 				"cas-gwcnet-gc-sceneflow": {
 					"task": "stereo",
 					"portable": {
@@ -43483,9 +47836,9 @@
 				"cfnet-sceneflow": {
 					"task": "stereo",
 					"portable": {
-						"ms": 5354.645,
-						"dtype": "fp32",
-						"alloc": 4405,
+						"ms": 3177.68,
+						"dtype": "fp16",
+						"alloc": 3669,
 						"reserved": null
 					},
 					"kernels": {
@@ -43502,9 +47855,9 @@
 				"coex-sceneflow": {
 					"task": "stereo",
 					"portable": {
-						"ms": 608.328,
+						"ms": 214.605,
 						"dtype": "fp16",
-						"alloc": 3187,
+						"alloc": 947,
 						"reserved": null
 					},
 					"cpu": {
@@ -43550,12 +47903,31 @@
 						"reserved": null
 					}
 				},
+				"dlnr-middlebury": {
+					"task": "stereo",
+					"portable": {
+						"ms": 1711.483,
+						"dtype": "fp16",
+						"alloc": 2841,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 68465.904,
+						"dtype": "fp32",
+						"alloc": 11381,
+						"reserved": null
+					}
+				},
 				"dlnr-sceneflow": {
 					"task": "stereo",
 					"portable": {
-						"ms": 3761.796,
+						"ms": 1661.79,
 						"dtype": "fp16",
-						"alloc": 3937,
+						"alloc": 2844,
 						"reserved": null
 					},
 					"kernels": {
@@ -43572,9 +47944,9 @@
 				"fast-acvnet-generalization": {
 					"task": "stereo",
 					"portable": {
-						"ms": 486.985,
-						"dtype": "fp32",
-						"alloc": 1877,
+						"ms": 475.406,
+						"dtype": "fp16",
+						"alloc": 1918,
 						"reserved": null
 					},
 					"kernels": {
@@ -43585,6 +47957,158 @@
 						"ms": 7246.456,
 						"dtype": "fp32",
 						"alloc": 10666,
+						"reserved": null
+					}
+				},
+				"fast-acvnet-kitti12": {
+					"task": "stereo",
+					"portable": {
+						"ms": 456.868,
+						"dtype": "fp16",
+						"alloc": 1808,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 5329.98,
+						"dtype": "fp32",
+						"alloc": 10686,
+						"reserved": null
+					}
+				},
+				"fast-acvnet-kitti15": {
+					"task": "stereo",
+					"portable": {
+						"ms": 455.183,
+						"dtype": "fp16",
+						"alloc": 1831,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 5173.95,
+						"dtype": "fp32",
+						"alloc": 11275,
+						"reserved": null
+					}
+				},
+				"fast-acvnet-plus-generalization": {
+					"task": "stereo",
+					"portable": {
+						"ms": 541.333,
+						"dtype": "fp16",
+						"alloc": 1812,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 5702.051,
+						"dtype": "fp32",
+						"alloc": 11855,
+						"reserved": null
+					}
+				},
+				"fast-acvnet-plus-kitti12": {
+					"task": "stereo",
+					"portable": {
+						"ms": 564.139,
+						"dtype": "fp16",
+						"alloc": 1814,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 5190.671,
+						"dtype": "fp32",
+						"alloc": 11590,
+						"reserved": null
+					}
+				},
+				"fast-acvnet-plus-kitti15": {
+					"task": "stereo",
+					"portable": {
+						"ms": 561.875,
+						"dtype": "fp16",
+						"alloc": 1810,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 3116.661,
+						"dtype": "fp32",
+						"alloc": 11129,
+						"reserved": null
+					}
+				},
+				"fast-acvnet-plus-sceneflow": {
+					"task": "stereo",
+					"portable": {
+						"ms": 539.955,
+						"dtype": "fp16",
+						"alloc": 1813,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 3430.365,
+						"dtype": "fp32",
+						"alloc": 11535,
+						"reserved": null
+					}
+				},
+				"fast-acvnet-sceneflow": {
+					"task": "stereo",
+					"portable": {
+						"ms": 458.94,
+						"dtype": "fp16",
+						"alloc": 1934,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 5299.865,
+						"dtype": "fp32",
+						"alloc": 10924,
+						"reserved": null
+					}
+				},
+				"fast-foundationstereo": {
+					"task": "stereo",
+					"portable": {
+						"ms": 2875.217,
+						"dtype": "fp16",
+						"alloc": 2829,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 256189.563,
+						"dtype": "fp32",
+						"alloc": 17052,
 						"reserved": null
 					}
 				},
@@ -43624,6 +48148,53 @@
 						"reserved": null
 					}
 				},
+				"great-igev-eth3d": {
+					"task": "stereo",
+					"portable": {
+						"ms": 7612.847,
+						"dtype": "fp16",
+						"alloc": 5336,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"status": "failed",
+						"why": "over the 30 min worker budget while swapping (16 GB unified memory, CPU fp32)"
+					}
+				},
+				"great-igev-kitti": {
+					"task": "stereo",
+					"portable": {
+						"ms": 7587.708,
+						"dtype": "fp16",
+						"alloc": 5294,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"status": "oom",
+						"why": "worker killed under memory pressure (16 GB unified memory, CPU fp32)"
+					}
+				},
+				"great-igev-middlebury": {
+					"task": "stereo",
+					"portable": {
+						"ms": 14680.412,
+						"dtype": "fp16",
+						"alloc": 5607,
+						"reserved": null
+					},
+					"cpu": {
+						"status": "oom",
+						"why": "worker killed under memory pressure (16 GB unified memory, CPU fp32)"
+					}
+				},
 				"great-igev-sceneflow": {
 					"task": "stereo",
 					"portable": {
@@ -43636,6 +48207,21 @@
 						"ms": 380765.918,
 						"dtype": "fp32",
 						"alloc": 19901,
+						"reserved": null
+					}
+				},
+				"gwcnet-g-sceneflow": {
+					"task": "stereo",
+					"portable": {
+						"ms": 2450.072,
+						"dtype": "fp16",
+						"alloc": 2169,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 172931.473,
+						"dtype": "fp32",
+						"alloc": 20569,
 						"reserved": null
 					}
 				},
@@ -43661,9 +48247,9 @@
 				"hitnet-eth3d": {
 					"task": "stereo",
 					"portable": {
-						"ms": 572.266,
+						"ms": 288.643,
 						"dtype": "fp16",
-						"alloc": 1697,
+						"alloc": 1157,
 						"reserved": null
 					},
 					"kernels": {
@@ -43674,6 +48260,109 @@
 						"ms": 1374.9,
 						"dtype": "fp32",
 						"alloc": 6413,
+						"reserved": null
+					}
+				},
+				"hitnet-middlebury-d400": {
+					"task": "stereo",
+					"portable": {
+						"ms": 686.186,
+						"dtype": "fp16",
+						"alloc": 1891,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 9103.754,
+						"dtype": "fp32",
+						"alloc": 10655,
+						"reserved": null
+					}
+				},
+				"igev-plusplus-eth3d": {
+					"task": "stereo",
+					"portable": {
+						"ms": 9127.904,
+						"dtype": "fp16",
+						"alloc": 2749,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 5478.128,
+						"dtype": "fp16",
+						"alloc": 2863,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 46064.232,
+						"dtype": "fp32",
+						"alloc": 10642,
+						"reserved": null
+					}
+				},
+				"igev-plusplus-kitti12": {
+					"task": "stereo",
+					"portable": {
+						"ms": 8567.922,
+						"dtype": "fp16",
+						"alloc": 2754,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 5296.619,
+						"dtype": "fp16",
+						"alloc": 2873,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 48240.96,
+						"dtype": "fp32",
+						"alloc": 11661,
+						"reserved": null
+					}
+				},
+				"igev-plusplus-kitti15": {
+					"task": "stereo",
+					"portable": {
+						"ms": 8456.288,
+						"dtype": "fp16",
+						"alloc": 2749,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 5268.239,
+						"dtype": "fp16",
+						"alloc": 2894,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 46612.79,
+						"dtype": "fp32",
+						"alloc": 11268,
+						"reserved": null
+					}
+				},
+				"igev-plusplus-middlebury": {
+					"task": "stereo",
+					"portable": {
+						"ms": 7451.4,
+						"dtype": "fp16",
+						"alloc": 2749,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 5289.78,
+						"dtype": "fp16",
+						"alloc": 2872,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 54870.547,
+						"dtype": "fp32",
+						"alloc": 10984,
 						"reserved": null
 					}
 				},
@@ -43698,12 +48387,88 @@
 						"reserved": null
 					}
 				},
+				"igev-stereo-eth3d": {
+					"task": "stereo",
+					"portable": {
+						"ms": 3627.853,
+						"dtype": "fp16",
+						"alloc": 3428,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 38144.753,
+						"dtype": "fp32",
+						"alloc": 10457,
+						"reserved": null
+					}
+				},
+				"igev-stereo-kitti12": {
+					"task": "stereo",
+					"portable": {
+						"ms": 3653.726,
+						"dtype": "fp16",
+						"alloc": 3414,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 41367.361,
+						"dtype": "fp32",
+						"alloc": 10495,
+						"reserved": null
+					}
+				},
+				"igev-stereo-kitti15": {
+					"task": "stereo",
+					"portable": {
+						"ms": 3673.991,
+						"dtype": "fp16",
+						"alloc": 3419,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 49352.861,
+						"dtype": "fp32",
+						"alloc": 10192,
+						"reserved": null
+					}
+				},
+				"igev-stereo-middlebury": {
+					"task": "stereo",
+					"portable": {
+						"ms": 3648.608,
+						"dtype": "fp16",
+						"alloc": 3439,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 106311.554,
+						"dtype": "fp32",
+						"alloc": 10432,
+						"reserved": null
+					}
+				},
 				"igev-stereo-sceneflow": {
 					"task": "stereo",
 					"portable": {
-						"ms": 3951.016,
+						"ms": 3597.994,
 						"dtype": "fp16",
-						"alloc": 3367,
+						"alloc": 3421,
 						"reserved": null
 					},
 					"kernels": {
@@ -43714,6 +48479,51 @@
 						"ms": 29175.437,
 						"dtype": "fp32",
 						"alloc": 11505,
+						"reserved": null
+					}
+				},
+				"las2-h": {
+					"task": "stereo",
+					"portable": {
+						"ms": 536.689,
+						"dtype": "fp16",
+						"alloc": 1347,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 6325.499,
+						"dtype": "fp32",
+						"alloc": 4562,
+						"reserved": null
+					}
+				},
+				"las2-l": {
+					"task": "stereo",
+					"portable": {
+						"ms": 354.98,
+						"dtype": "fp16",
+						"alloc": 1103,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 3711.807,
+						"dtype": "fp32",
+						"alloc": 3348,
+						"reserved": null
+					}
+				},
+				"las2-m": {
+					"task": "stereo",
+					"portable": {
+						"ms": 190.081,
+						"dtype": "fp16",
+						"alloc": 1061,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 2529.849,
+						"dtype": "fp32",
+						"alloc": 2977,
 						"reserved": null
 					}
 				},
@@ -43766,12 +48576,31 @@
 						"reserved": null
 					}
 				},
+				"monster-mix-all": {
+					"task": "stereo",
+					"portable": {
+						"ms": 10081.696,
+						"dtype": "fp16",
+						"alloc": 2915,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 119371.449,
+						"dtype": "fp32",
+						"alloc": 11477,
+						"reserved": null
+					}
+				},
 				"monster-plusplus-mix-all": {
 					"task": "stereo",
 					"portable": {
-						"ms": 10966.041,
+						"ms": 10646.649,
 						"dtype": "fp16",
-						"alloc": 3294,
+						"alloc": 3033,
 						"reserved": null
 					},
 					"kernels": {
@@ -43788,9 +48617,9 @@
 				"monster-sceneflow": {
 					"task": "stereo",
 					"portable": {
-						"ms": 10410.834,
+						"ms": 10064.114,
 						"dtype": "fp16",
-						"alloc": 3295,
+						"alloc": 2941,
 						"reserved": null
 					},
 					"kernels": {
@@ -43842,12 +48671,39 @@
 						"reserved": null
 					}
 				},
+				"raft-stereo-eth3d": {
+					"task": "stereo",
+					"portable": {
+						"ms": 3238.676,
+						"dtype": "fp16",
+						"alloc": 3296,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 2360.779,
+						"dtype": "fp16",
+						"alloc": 3875,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 50277.325,
+						"dtype": "fp32",
+						"alloc": 9555,
+						"reserved": null
+					}
+				},
 				"raft-stereo-middlebury": {
 					"task": "stereo",
 					"portable": {
-						"ms": 5704.428,
+						"ms": 3248.784,
 						"dtype": "fp16",
-						"alloc": 4315,
+						"alloc": 3286,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 2370.193,
+						"dtype": "fp16",
+						"alloc": 3898,
 						"reserved": null
 					},
 					"cpu": {
@@ -43860,15 +48716,15 @@
 				"raft-stereo-sceneflow": {
 					"task": "stereo",
 					"portable": {
-						"ms": 4162.538,
+						"ms": 3249.868,
 						"dtype": "fp16",
-						"alloc": 3867,
+						"alloc": 3284,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 2797.982,
+						"ms": 2361.254,
 						"dtype": "fp16",
-						"alloc": 4613,
+						"alloc": 3874,
 						"reserved": null
 					},
 					"cpu": {
@@ -43881,21 +48737,51 @@
 				"rt-monster-plusplus-mix-all": {
 					"task": "stereo",
 					"portable": {
-						"ms": 666.355,
+						"ms": 605.099,
 						"dtype": "fp16",
-						"alloc": 2055,
+						"alloc": 1453,
 						"reserved": null
 					},
 					"kernels": {
-						"ms": 580.117,
+						"ms": 510.848,
 						"dtype": "fp16",
-						"alloc": 2124,
+						"alloc": 1591,
 						"reserved": null
 					},
 					"cpu": {
 						"ms": 3348.053,
 						"dtype": "fp32",
 						"alloc": 7101,
+						"reserved": null
+					}
+				},
+				"s2m2-l": {
+					"task": "stereo",
+					"portable": {
+						"ms": 5463.854,
+						"dtype": "fp16",
+						"alloc": 5135,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 32400.688,
+						"dtype": "fp32",
+						"alloc": 12003,
+						"reserved": null
+					}
+				},
+				"s2m2-m": {
+					"task": "stereo",
+					"portable": {
+						"ms": 4085.119,
+						"dtype": "fp16",
+						"alloc": 3490,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 16978.866,
+						"dtype": "fp32",
+						"alloc": 12185,
 						"reserved": null
 					}
 				},
@@ -43918,6 +48804,147 @@
 						"reserved": null
 					}
 				},
+				"s2m2-xl": {
+					"task": "stereo",
+					"portable": {
+						"ms": 10263.538,
+						"dtype": "fp16",
+						"alloc": 8376,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 118421.385,
+						"dtype": "fp32",
+						"alloc": 16191,
+						"reserved": null
+					}
+				},
+				"selective-igev-eth3d-finetune": {
+					"task": "stereo",
+					"portable": {
+						"ms": 6535.107,
+						"dtype": "fp16",
+						"alloc": 1798,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 5217.842,
+						"dtype": "fp16",
+						"alloc": 2522,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 43888.477,
+						"dtype": "fp32",
+						"alloc": 12004,
+						"reserved": null
+					}
+				},
+				"selective-igev-eth3d-train": {
+					"task": "stereo",
+					"portable": {
+						"ms": 6464.741,
+						"dtype": "fp16",
+						"alloc": 1782,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 5353.469,
+						"dtype": "fp16",
+						"alloc": 2710,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 41757.549,
+						"dtype": "fp32",
+						"alloc": 12053,
+						"reserved": null
+					}
+				},
+				"selective-igev-kitti12": {
+					"task": "stereo",
+					"portable": {
+						"ms": 6357.794,
+						"dtype": "fp16",
+						"alloc": 1786,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 5422.274,
+						"dtype": "fp16",
+						"alloc": 2711,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 43754.765,
+						"dtype": "fp32",
+						"alloc": 12084,
+						"reserved": null
+					}
+				},
+				"selective-igev-kitti15": {
+					"task": "stereo",
+					"portable": {
+						"ms": 6467.169,
+						"dtype": "fp16",
+						"alloc": 1786,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 5237.957,
+						"dtype": "fp16",
+						"alloc": 2531,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 42892.023,
+						"dtype": "fp32",
+						"alloc": 12729,
+						"reserved": null
+					}
+				},
+				"selective-igev-middlebury-finetune": {
+					"task": "stereo",
+					"portable": {
+						"ms": 6343.448,
+						"dtype": "fp16",
+						"alloc": 1781,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 5222.238,
+						"dtype": "fp16",
+						"alloc": 2717,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 43401.626,
+						"dtype": "fp32",
+						"alloc": 11907,
+						"reserved": null
+					}
+				},
+				"selective-igev-middlebury-train": {
+					"task": "stereo",
+					"portable": {
+						"ms": 6449.678,
+						"dtype": "fp16",
+						"alloc": 1787,
+						"reserved": null
+					},
+					"kernels": {
+						"ms": 5266.428,
+						"dtype": "fp16",
+						"alloc": 2523,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 42607.643,
+						"dtype": "fp32",
+						"alloc": 11911,
+						"reserved": null
+					}
+				},
 				"selective-igev-sceneflow": {
 					"task": "stereo",
 					"portable": {
@@ -43936,6 +48963,21 @@
 						"ms": 37675.091,
 						"dtype": "fp32",
 						"alloc": 13243,
+						"reserved": null
+					}
+				},
+				"waft-stereo-b": {
+					"task": "stereo",
+					"portable": {
+						"ms": 5039.514,
+						"dtype": "fp16",
+						"alloc": 2731,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 28101.715,
+						"dtype": "fp32",
+						"alloc": 11828,
 						"reserved": null
 					}
 				},
@@ -43961,9 +49003,9 @@
 				"alltracker": {
 					"task": "tracking",
 					"portable": {
-						"ms": 5397.173,
-						"dtype": "fp32",
-						"alloc": 2597,
+						"ms": 2287.995,
+						"dtype": "fp16",
+						"alloc": 2232,
 						"reserved": null
 					},
 					"cpu": {
@@ -43973,30 +49015,60 @@
 						"reserved": null
 					}
 				},
+				"alltracker-tiny": {
+					"task": "tracking",
+					"portable": {
+						"ms": 2174.344,
+						"dtype": "fp16",
+						"alloc": 2245,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 32680.756,
+						"dtype": "fp32",
+						"alloc": 5124,
+						"reserved": null
+					}
+				},
+				"bootstapir": {
+					"task": "tracking",
+					"portable": {
+						"ms": 1881.303,
+						"dtype": "fp32",
+						"alloc": 2497,
+						"reserved": null
+					},
+					"cpu": {
+						"ms": 195486.758,
+						"dtype": "fp32",
+						"alloc": 1988,
+						"reserved": null
+					}
+				},
 				"cotracker3-offline": {
 					"task": "tracking",
 					"portable": {
-						"ms": 3577.453,
-						"dtype": "fp32",
-						"alloc": 3438,
+						"ms": 1455.442,
+						"dtype": "fp16",
+						"alloc": 3219,
 						"reserved": null
 					}
 				},
 				"cotracker3-online": {
 					"task": "tracking",
 					"portable": {
-						"ms": 2233.099,
-						"dtype": "fp32",
-						"alloc": 2747,
+						"ms": 1491.218,
+						"dtype": "fp16",
+						"alloc": 2453,
 						"reserved": null
 					}
 				},
 				"locotrack-b": {
 					"task": "tracking",
 					"portable": {
-						"ms": 1481.88,
-						"dtype": "fp32",
-						"alloc": 1738,
+						"ms": 1112.534,
+						"dtype": "fp16",
+						"alloc": 1597,
 						"reserved": null
 					},
 					"cpu": {
@@ -44009,9 +49081,9 @@
 				"locotrack-s": {
 					"task": "tracking",
 					"portable": {
-						"ms": 1208.558,
-						"dtype": "fp32",
-						"alloc": 1653,
+						"ms": 960.793,
+						"dtype": "fp16",
+						"alloc": 1575,
 						"reserved": null
 					},
 					"cpu": {
@@ -44039,9 +49111,9 @@
 				"tapnext": {
 					"task": "tracking",
 					"portable": {
-						"ms": 4034.34,
-						"dtype": "fp32",
-						"alloc": 2443,
+						"ms": 3724.207,
+						"dtype": "fp16",
+						"alloc": 2420,
 						"reserved": null
 					},
 					"cpu": {
@@ -44054,19 +49126,42 @@
 				"tapnext-pp": {
 					"task": "tracking",
 					"portable": {
-						"ms": 4035.989,
+						"ms": 3745.934,
+						"dtype": "fp16",
+						"alloc": 1677,
+						"reserved": null
+					}
+				},
+				"track-on-r": {
+					"task": "tracking",
+					"portable": {
+						"ms": 8822.209,
+						"dtype": "fp16",
+						"alloc": 3089,
+						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+					},
+					"cpu": {
+						"ms": 23399.476,
 						"dtype": "fp32",
-						"alloc": 2025,
+						"alloc": 3755,
 						"reserved": null
 					}
 				},
 				"track-on2": {
 					"task": "tracking",
 					"portable": {
-						"ms": 7718.233,
+						"ms": 8826.556,
 						"dtype": "fp16",
-						"alloc": 3207,
+						"alloc": 3090,
 						"reserved": null
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 23598.554,
@@ -59829,6 +64924,60 @@
 			"weights": "Apache-2.0",
 			"training": [
 				"totalsegmentator-ct"
+			]
+		},
+		"totalsegmentator-total-6mm@1": {
+			"task": "volume",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"totalsegmentator-ct"
+			]
+		},
+		"totalsegmentator-v3-total@1": {
+			"task": "volume",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"totalsegmentator-ct-v3"
+			]
+		},
+		"totalsegmentator-v3-total-3mm@1": {
+			"task": "volume",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"totalsegmentator-ct-v3"
+			]
+		},
+		"totalsegmentator-v3-total-6mm@1": {
+			"task": "volume",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"totalsegmentator-ct-v3"
+			]
+		},
+		"totalsegmentator-v3-total-small@1": {
+			"task": "volume",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"totalsegmentator-ct-v3"
+			]
+		},
+		"totalsegmentator-v3-total-small-3mm@1": {
+			"task": "volume",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"totalsegmentator-ct-v3"
 			]
 		}
 	}

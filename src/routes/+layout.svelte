@@ -4,7 +4,7 @@
 	import { afterNavigate, beforeNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import { LINKS, SITE_URL } from '#lib/site.ts';
-	import { CURRENT, VERSION_OPTIONS, versionBase } from '#lib/version.ts';
+	import { CURRENT, LATEST, VERSION_OPTIONS, versionBase } from '#lib/version.ts';
 
 	let { children } = $props();
 	// Smooth scrolling (app.css) is for jumps within a page: a new page starts at its top (or its saved position)
@@ -18,8 +18,8 @@
 	// The page's path without the version prefix (/models/x), the same in every version.
 	const path = $derived(page.url.pathname.slice(base.length) || '/');
 	const canonical = $derived(SITE_URL + versionBase(CURRENT) + (path === '/' ? '/' : path));
-	// Only the current state is indexed; older releases are for people.
-	const indexed = CURRENT === 'next';
+	// Only the latest release is indexed; older releases and the development state are for people.
+	const indexed = CURRENT === LATEST;
 	// The header marks the part a page belongs to: the models (table and cards), or the docs (guides, tasks, devices).
 	const section = $derived(
 		path === '/models' || path.startsWith('/models/')
@@ -76,9 +76,10 @@
 </header>
 {#if !indexed && VERSION_OPTIONS.length > 1}
 	<p class="notice">
-		You are looking at an older release, {CURRENT}.
-		<!-- A button, not a link: the current version lives outside this build's base path, which prerendering rejects. -->
-		<button type="button" onclick={() => switchTo('next')}>Go to the current version</button>
+		{#if CURRENT === 'next'}You are looking at the development state of fastforks: results that are not in a release yet.{:else}You
+			are looking at an older release, {CURRENT}.{/if}
+		<!-- A button, not a link: the latest release lives outside this build's base path, which prerendering rejects. -->
+		<button type="button" onclick={() => LATEST && switchTo(LATEST)}>Go to the latest release{LATEST ? ` (${LATEST})` : ''}</button>
 	</p>
 {/if}
 

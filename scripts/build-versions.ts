@@ -1,4 +1,5 @@
-// Builds every site version into dist/: the current state (next) at the root, each frozen release under /v/<tag>.
+// Builds every site version into dist/: the latest release at the root, older releases under /v/<tag>, the current
+// development state under /next.
 //
 //   pnpm build:versions            # all versions
 //   pnpm build:versions v0.2.0     # only this release (+ next)
@@ -23,17 +24,18 @@ const releases = existsSync('snapshots')
 			.map((d) => d.name)
 			.sort(newestFirst)
 	: [];
+const latest = releases[0] ?? null;
 const versionsFile = resolve('src/lib/versions.json');
 const previous = readFileSync(versionsFile, 'utf8');
-writeFileSync(versionsFile, JSON.stringify({ versions: releases }) + '\n');
+writeFileSync(versionsFile, JSON.stringify({ latest, versions: releases }) + '\n');
 
 const dist = resolve('dist');
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist, { recursive: true });
 
 const builds = [
-	...releases.map((v) => ({ version: v, data: `./snapshots/${v}`, base: `/v/${v}` })),
-	{ version: 'next', data: './src/lib/data', base: '' }
+	...releases.map((v) => ({ version: v, data: `./snapshots/${v}`, base: v === latest ? '' : `/v/${v}` })),
+	{ version: 'next', data: './src/lib/data', base: '/next' }
 ].filter((b) => !only.length || only.includes(b.version) || b.version === 'next');
 try {
 	for (const b of builds) {
