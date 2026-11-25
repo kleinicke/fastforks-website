@@ -358,6 +358,7 @@ type Cell =
 type SurveyRow = {
 	note?: string;
 	ref: string;
+	input?: string | null;
 	task: string;
 	mode: string;
 	dtype: string;
@@ -378,8 +379,8 @@ let section: Record<string, string | boolean> | null = null;
 for (const line of readFileSync(resolve(repo, 'docs/data/devices.toml'), 'utf8').split('\n')) {
 	const h = line.match(/^\[([\w-]+)\]\s*$/);
 	if (h) toml[h[1]] = section = {};
-	const kv = line.match(/^(\w+)\s*=\s*(?:"([^"]*)"|(true|false))\s*(#.*)?$/);
-	if (kv && section) section[kv[1]] = kv[2] ?? kv[3] === 'true';
+	const kv = line.match(/^(\w+)\s*=\s*(?:"((?:[^"\\]|\\.)*)"|(true|false))\s*(#.*)?$/);
+	if (kv && section) section[kv[1]] = kv[2] !== undefined ? kv[2].replace(/\\(.)/g, '$1') : kv[3] === 'true';
 }
 const modelIds = new Set(tasks.flatMap((t) => t.models.map((m) => m.id)));
 // Survey rows use full timm ids (`alexnet.tv_in1k`), the overview the bare architecture (`alexnet`).
@@ -421,6 +422,38 @@ function survey(slug: string): { rows: SurveyRow[]; times: Times } {
 			};
 	}
 	return { rows, times };
+}
+
+// The cards list each survey row of other devices; the same rows' load and first-call times (loading the weights, the
+// first call: kernel loading, shader compilation) are added from the survey files, matched by model, input and time.
+{
+	const speed = new Map<string, SurveyRow[]>();
+	for (const f of readdirSync(cardsDir).filter((f) => f.endsWith('.json') && f !== 'index.json')) {
+		const path = resolve(cardsDir, f);
+		const card = JSON.parse(readFileSync(path, 'utf8')) as {
+			variants: {
+				id: string;
+				devices?: {
+					slug: string;
+					rows: { input: string | null; ms: number | null; load_s?: number | null; first_call_s?: number | null }[];
+				}[];
+			}[];
+		};
+		let changed = false;
+		for (const v of card.variants)
+			for (const d of v.devices ?? []) {
+				if (!speed.has(d.slug)) speed.set(d.slug, survey(d.slug).rows);
+				const mine = speed.get(d.slug)!.filter((r) => r.ref === v.id);
+				for (const row of d.rows) {
+					const r = mine.find((r) => r.ms === row.ms && (r.input ?? null) === row.input);
+					if (!r) continue;
+					row.load_s = r.load_s ?? null;
+					row.first_call_s = r.first_call_s ?? null;
+					changed = true;
+				}
+			}
+		if (changed) writeFileSync(path, JSON.stringify(card) + '\n');
+	}
 }
 
 // `hidden = true`: measured and kept in the repo, but not published (the docs give it no page either).

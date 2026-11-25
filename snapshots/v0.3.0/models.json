@@ -42639,7 +42639,7 @@
 			"name": "Apple M1 Pro 16 GB (MLX)",
 			"backend": "mlx",
 			"memory": "16 GB unified",
-			"details": "",
+			"details": "16-core GPU; the families with an MLX port (device=\"mlx\")",
 			"software": "macOS 27, mlx 0.32.4, torch 2.14",
 			"reference": false,
 			"page": "/devices/apple-m1-pro-mlx-16gb",

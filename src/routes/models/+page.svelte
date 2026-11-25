@@ -94,11 +94,6 @@
 	// The reference GPU also has the authors' code, torch.compile and TensorRT: on by default (`more=0` turns them off).
 	let extra = $state(true);
 	const more = $derived(device.reference && extra);
-	// A survey device can also show what the first use costs: loading the weights and the first call (kernel loading,
-	// shader compilation), per mode. Off by default to keep the table narrow.
-	let startup = $state(false);
-	const showStartup = $derived(!device.reference && startup);
-	const secs = (v: number | null | undefined) => (v === null || v === undefined ? '–' : v >= 100 ? v.toFixed(0) : v.toFixed(1));
 	// A survey device where the authors' code was also run (Apple silicon): its original column, always shown.
 	const surveyOriginal = $derived(!device.reference && all.some((r) => r.original_ms !== null));
 
@@ -112,7 +107,6 @@
 		if (v === 'compare' || v === 'models') setView(v);
 		if (q.get('more') === '0') extra = false;
 		if (q.get('upcoming') === '1') upcoming = true;
-		if (q.get('startup') === '1') startup = true;
 	});
 
 	function setParam(key: string, value: string | null) {
@@ -152,10 +146,6 @@
 		if (!on && !COMMON.has(sortKey)) sortKey = 'rank';
 	}
 
-	function setStartup(on: boolean) {
-		startup = on;
-		setParam('startup', on ? '1' : null);
-	}
 	function setUpcoming(on: boolean) {
 		upcoming = on;
 		setParam('upcoming', on ? '1' : null);
@@ -230,17 +220,16 @@
 			? ['original', 'portable', 'compile', 'tensorrt', 'kernels']
 			: surveyOriginal
 				? ['original', 'portable', 'kernels', ...(device.cpu ? (['cpu'] as const) : [])]
-				: ['portable', 'kernels']
+				: ['portable', 'kernels', ...(device.cpu ? (['cpu'] as const) : [])]
 	);
 	const memModes: MemMode[] = $derived(more || surveyOriginal ? ['original', 'portable', 'kernels'] : ['portable', 'kernels']);
-	const startModes = $derived(memModes);
 	/** The speed-up columns. */
 	const gains: Gain[] = $derived(
 		more
 			? ['original', 'portable']
 			: surveyOriginal
 				? ['original', 'portable', ...(device.cpu ? (['cpu'] as const) : [])]
-				: ['portable']
+				: ['portable', ...(device.cpu ? (['cpu'] as const) : [])]
 	);
 	const LABEL: Record<Mode, string> = {
 		original: 'Original',
@@ -377,11 +366,6 @@
 							<input type="checkbox" checked={extra} onchange={(e) => setExtra(e.currentTarget.checked)} />
 							Extra columns: original code, torch.compile, TensorRT
 						</label>
-					{:else}
-						<label class="toggle">
-							<input type="checkbox" checked={startup} onchange={(e) => setStartup(e.currentTarget.checked)} />
-							Load and first-call times
-						</label>
 					{/if}
 					<span class="count" aria-live="polite">{rows.length} shown</span>
 				{/if}
@@ -414,7 +398,6 @@
 							<th scope="colgroup" colspan={modes.length} class="grp">Time (ms)</th>
 							<th scope="colgroup" colspan={gains.length} class="grp">{surveyOriginal ? 'Speed-up vs' : 'Kernels speed-up vs'}</th>
 							<th scope="colgroup" colspan={memModes.length} class="grp">{memTitle}</th>
-							{#if showStartup}<th scope="colgroup" colspan={startModes.length} class="grp" title="Seconds: loading the weights / the first call">Load / first call (s)</th>{/if}
 							<th scope="col" rowspan="2">Licence (code / weights)</th>
 						</tr>
 						<tr>
@@ -430,7 +413,6 @@
 							{#each modes as m, i (m)}{@render sortable(`${m}_ms`, label(m), true, i === 0)}{/each}
 							{#each gains as m, i (m)}{@render sortable(`gain_${m}`, label(m), true, i === 0)}{/each}
 							{#each memModes as m, i (m)}{@render sortable(`mem_${m}`, label(m), true, i === 0)}{/each}
-							{#if showStartup}{#each startModes as m, i (m)}<th scope="col" class="num" class:first={i === 0}>{label(m)}</th>{/each}{/if}
 						</tr>
 					</thead>
 					<tbody>
@@ -481,12 +463,6 @@
 										{r[`mem_${m}`] ?? '–'}
 									</td>
 								{/each}
-								{#if showStartup}
-									{#each startModes as m, i (m)}
-										{@const st = r.start?.[m]}
-										<td class="num" class:first={i === 0} class:muted={!st}>{st ? `${secs(st.load_s)} / ${secs(st.first_call_s)}` : '–'}</td>
-									{/each}
-								{/if}
 								<td class="lic">
 									<span class="badge" class:yes={r.commercial === 'yes'}
 										>{r.commercial === 'yes' ? 'commercial' : 'non-commercial'}</span
@@ -495,7 +471,7 @@
 								</td>
 							</tr>
 						{:else}
-							<tr><td colspan={(task === 'all' ? 3 : 2) + modes.length + gains.length + memModes.length + (showStartup ? startModes.length : 0)} class="empty"
+							<tr><td colspan={(task === 'all' ? 3 : 2) + modes.length + gains.length + memModes.length} class="empty"
 								><EmptyRows hidden={hiddenUpcoming} onshow={() => setUpcoming(true)} /></td
 							></tr>
 						{/each}
@@ -577,9 +553,8 @@
 		text-transform: uppercase;
 	}
 	.head :global(.vendors) {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 0.75rem 1.5rem;
+		display: grid;
+		gap: 0.75rem;
 	}
 	.head :global(.vname) {
 		margin: 0 0 0.35rem;

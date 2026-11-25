@@ -79,6 +79,8 @@ export type DeviceRow = {
 	golden: string | null;
 	input: string | null;
 	ms: number | null;
+	load_s?: number | null;
+	first_call_s?: number | null;
 	memory_kind: string;
 	alloc?: number | null;
 	reserved?: number | null;

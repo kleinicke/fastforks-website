@@ -239,8 +239,8 @@ export const DEVICES = data.devices as Device[];
 
 /** Who makes the device and where fastforks runs on it (a new vendor, e.g. AMD, is one more entry). */
 export const VENDORS = [
-	{ id: 'apple', name: 'Apple silicon', os: 'macOS', backends: ['mps', 'mlx'] },
-	{ id: 'nvidia', name: 'NVIDIA', os: 'Linux and Windows', backends: ['cuda'] }
+	{ id: 'nvidia', name: 'NVIDIA', os: 'Linux and Windows', backends: ['cuda'] },
+	{ id: 'apple', name: 'Apple silicon', os: 'macOS', backends: ['mps', 'mlx'] }
 ] as const;
 export const vendorOf = (d: Device) => VENDORS.find((v) => (v.backends as readonly string[]).includes(d.backend));
 export const REFERENCE = DEVICES.find((d) => d.reference)!;
