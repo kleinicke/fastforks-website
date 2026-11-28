@@ -11,6 +11,7 @@
 	import CardLicence from '#lib/components/card/CardLicence.svelte';
 	import CardExample from '#lib/components/card/CardExample.svelte';
 	import CardPose from '#lib/components/card/CardPose.svelte';
+	import { quickstart, runOptions } from '#lib/usage.ts';
 	import { KERNEL_LIBS, REFERENCE, TASK_META } from '#lib/site.ts';
 	import { METRIC_LABEL, RELEASE, dt, fasterOriginal, fmt, mib, ms, newestVersion } from '#lib/cards.ts';
 
@@ -78,6 +79,8 @@
 	const lean = $derived(
 		card.install.extras.length ? `pip install "fastforks-core[${card.install.extras.join(',')}]"` : 'pip install fastforks-core'
 	);
+	const qs = $derived(quickstart(card, meta?.pkg ?? card.task, variant.id));
+	const runRows = $derived(runOptions(card, meta?.pkg ?? card.task, variant.id));
 	const first = $derived(card.outputs.find((o) => !o.extra)?.name ?? 'backend');
 	const others = $derived(card.outputs.filter((o) => o.name !== first).map((o) => o.name));
 
@@ -245,17 +248,18 @@
 	{/if}
 	<p class="after">Lean install with only what this model needs: <code>{lean}</code></p>
 	<pre class="code"><code
-			><span class="k">from</span> fastforks <span class="k">import</span> {meta?.pkg}
-
-model = {meta?.pkg}.load(<span class="s">"{variant.id}"</span>)  <span class="c"># kernels on a supported GPU, else portable PyTorch</span>
-result = {meta?.call.replace(/…/g, '...')}
-result.{first}{#if others.length}  <span class="c"># also: {others.join(', ')}</span>{/if}
-result.backend  <span class="c"># what ran: mode, device, dtype, kernels</span>{#if pose}
-
+			>{#each qs as l, i (i)}{l.code}{#if l.comment}  <span class="c"># {l.comment}</span>{/if}
+{/each}{#if pose}
 points1, points2 = result.matches(5000)  <span class="c"># matched pixels, sampled where the model is certain</span>
 pose = {meta?.pkg}.estimate_pose(points1, points2, K1, K2)  <span class="c"># relative pose on the GPU (RANSAC); K = intrinsics [3, 3]</span>
 pose.R, pose.t, pose.inliers  <span class="c"># rotation, unit translation, inlier mask</span>{/if}</code
 		></pre>
+	<details class="runopts">
+		<summary>Other ways to run it</summary>
+		<ul>
+			{#each runRows as r (r.label)}<li><b>{r.label}:</b> <code>{r.code}</code></li>{/each}
+		</ul>
+	</details>
 	{#if nc}
 		<p class="after">
 			The weights are non-commercial: fastforks downloads them only with <code>FASTFORKS_NONCOMMERCIAL=1</code> set.
@@ -702,5 +706,17 @@ pose.R, pose.t, pose.inliers  <span class="c"># rotation, unit translation, inli
 		.facts {
 			grid-template-columns: 1fr;
 		}
+	}
+	.runopts {
+		margin: 0.6rem 0 0;
+		font-size: 0.9rem;
+	}
+	.runopts summary {
+		cursor: pointer;
+		color: var(--muted);
+	}
+	.runopts ul {
+		margin: 0.4rem 0 0;
+		padding-left: 1.2rem;
 	}
 </style>

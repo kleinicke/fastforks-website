@@ -95,6 +95,9 @@
 	let extra = $state(true);
 	const more = $derived(device.reference && extra);
 	// A survey device where the authors' code was also run (Apple silicon): its original column, always shown.
+	/** The word for a mode without a time: why it has none, in one word. */
+	const failLabel = (why: string | null) =>
+		/unavailable/i.test(why ?? '') ? 'unavailable' : /^(oom|cuda out of memory)/i.test(why ?? '') ? 'OOM' : 'fails';
 	const surveyOriginal = $derived(!device.reference && all.some((r) => r.original_ms !== null));
 
 	onMount(() => {
@@ -417,7 +420,7 @@
 					</thead>
 					<tbody>
 						{#snippet ext(x: Extra, what: string)}
-							{#if !x}–{:else if x.ms === null}{#if x.fails?.startsWith('planned')}planned<span class="sub why">{x.fails.slice(8)}</span>{:else}fails<span class="sub why">{x.fails}</span>{/if}{:else}{fmtMs(
+							{#if !x}–{:else if x.ms === null}{#if x.fails?.startsWith('planned')}planned<span class="sub why">{x.fails.slice(8)}</span>{:else}{failLabel(x.fails)}<span class="sub why">{x.fails}</span>{/if}{:else}{fmtMs(
 									x.ms
 								)}<span class="sub">+ {prep(x.prep_s)} {what}</span>{#if x.part}<span class="sub">{x.part} only</span>{/if}{/if}
 						{/snippet}

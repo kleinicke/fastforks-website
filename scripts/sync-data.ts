@@ -238,7 +238,10 @@ for (const line of md) {
 			accuracy: task.accuracy_metric ? col((h) => h === task!.accuracy_metric) : null,
 			accuracy_metric: null,
 			original_ms: origMs,
-			original_size: orig.match(/\(([^)]+)\)/)?.[1] ?? null,
+			// The size this model's row was measured at: the original's, else the one the kernels cell names (a model whose
+			// original did not run, or that has a fixed own size such as nnfoundation-vit at 192x192).
+			original_size:
+				orig.match(/\(([^)]+)\)/)?.[1] ?? col((h) => h.startsWith('kernels time')).match(/\(([^)]+)\)/)?.[1] ?? null,
 			original_note: orig.startsWith('OOM') ? 'OOM' : null,
 			portable_ms: num(col((h) => h.startsWith('portable time'))),
 			kernels_ms: num(col((h) => h.startsWith('kernels time'))),
@@ -272,6 +275,8 @@ for (const line of md) {
 		if (cell.startsWith('fails: ')) return { ms: null, fails: cell.slice(7), part: null, prep_s: null };
 		// "planned for 0.2.1": the mode is gated in this release, there is no time (the version number is not one).
 		if (cell.startsWith('planned')) return { ms: null, fails: cell, part: null, prep_s: null };
+		// Text without a time ("public API unavailable", "OOM"): shown as the status it is, not as a missing number.
+		if (num(cell) === null) return { ms: null, fails: cell, part: null, prep_s: null };
 		return { ms: num(cell), fails: null, part: cell.match(/\(([^)]+) only\)/)?.[1] ?? null, prep_s: num(prep) };
 	};
 	// One block row per (model, input). Only the row at the overview's own input counts: the other columns are
@@ -287,6 +292,53 @@ for (const line of md) {
 		m.compile = extra(c[iC], c[iCs]);
 		m.tensorrt = extra(c[iT], c[iTs]);
 	}
+}
+
+// The overview's original column can show a dash although the model's card holds the authors' run at the very input
+// the row is measured at (the docs' overview misses it for models with an own native size). Take it from the card:
+// the faster of its fp32 and half-precision run, as the overview defines it, and the speed-up against it.
+{
+	const variants = new Map<
+		string,
+		{
+			id: string;
+			speed: {
+				inputs: {
+					input: string;
+					modes: Record<
+						string,
+						{ ms?: number | null; peak_alloc_mb?: number | null; peak_reserved_mb?: number | null }
+					>;
+				}[];
+			} | null;
+		}
+	>();
+	for (const f of readdirSync(cardsDir).filter((f) => f.endsWith('.json') && f !== 'index.json'))
+		for (const v of JSON.parse(readFileSync(resolve(cardsDir, f), 'utf8')).variants) variants.set(v.id, v);
+	const filled: string[] = [];
+	for (const t of tasks)
+		for (const m of t.models) {
+			if (m.original_ms !== null || m.original_note) continue;
+			const v = variants.get(m.id) ?? [...variants.values()].find((x) => x.id.split('.')[0] === m.id);
+			const size = m.original_size ?? t.input;
+			const row = v?.speed?.inputs.find((i) => i.input === size);
+			const runs = Object.entries(row?.modes ?? {}).filter(
+				([k, r]) => k.startsWith('original') && typeof r.ms === 'number'
+			);
+			if (!runs.length) continue;
+			const [, best] = runs.reduce((a, b) => (b[1].ms! < a[1].ms! ? b : a));
+			m.original_ms = Math.round(best.ms! * 10) / 10;
+			m.original_size = size;
+			if (best.peak_alloc_mb != null)
+				m.mem.original = { alloc: best.peak_alloc_mb, reserved: best.peak_reserved_mb ?? null };
+			if (m.kernels_ms !== null || m.portable_ms !== null) {
+				const fast = m.kernels_ms ?? m.portable_ms!;
+				m.speedup = Math.round((m.original_ms / fast) * 10) / 10;
+				m.speedup_vs = 'original';
+			}
+			filled.push(m.id);
+		}
+	if (filled.length) console.log(`${filled.length} original times taken from the cards: ${filled.join(', ')}`);
 }
 
 // Accuracy of the other tasks: the overview has a column only for depth and stereo, the model pages have every
