@@ -82,13 +82,15 @@
 						"ms": 23.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 22.4
+						"prep_s": 22.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 10.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 86.9
+						"prep_s": 86.9,
+						"input": null
 					}
 				},
 				{
@@ -125,13 +127,15 @@
 						"ms": 28.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 24
+						"prep_s": 24,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 13.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 98.3
+						"prep_s": 98.3,
+						"input": null
 					}
 				},
 				{
@@ -168,13 +172,15 @@
 						"ms": 27.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 39.1
+						"prep_s": 39.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 31.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 136
+						"prep_s": 136,
+						"input": null
 					}
 				},
 				{
@@ -211,13 +217,15 @@
 						"ms": 29.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 22.4
+						"prep_s": 22.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 20.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 56.6
+						"prep_s": 56.6,
+						"input": null
 					}
 				},
 				{
@@ -254,13 +262,15 @@
 						"ms": 46.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 30.5
+						"prep_s": 30.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 23.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 97.5
+						"prep_s": 97.5,
+						"input": null
 					}
 				},
 				{
@@ -297,13 +307,15 @@
 						"ms": 36.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 41.8
+						"prep_s": 41.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 36.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 71.3
+						"prep_s": 71.3,
+						"input": null
 					}
 				},
 				{
@@ -340,13 +352,15 @@
 						"ms": 36.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 42.2
+						"prep_s": 42.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 36.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 70.3
+						"prep_s": 70.3,
+						"input": null
 					}
 				},
 				{
@@ -383,13 +397,15 @@
 						"ms": 36.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 42
+						"prep_s": 42,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 36.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 68.7
+						"prep_s": 68.7,
+						"input": null
 					}
 				},
 				{
@@ -426,13 +442,15 @@
 						"ms": 36.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 41.9
+						"prep_s": 41.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 36.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 68.4
+						"prep_s": 68.4,
+						"input": null
 					}
 				},
 				{
@@ -469,13 +487,15 @@
 						"ms": 41.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 40.6
+						"prep_s": 40.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 40.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 72.8
+						"prep_s": 72.8,
+						"input": null
 					}
 				},
 				{
@@ -512,13 +532,15 @@
 						"ms": 42,
 						"fails": null,
 						"part": null,
-						"prep_s": 40.9
+						"prep_s": 40.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 40.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 74.1
+						"prep_s": 74.1,
+						"input": null
 					}
 				},
 				{
@@ -555,13 +577,15 @@
 						"ms": 42.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 39.5
+						"prep_s": 39.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 40.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 73.9
+						"prep_s": 73.9,
+						"input": null
 					}
 				},
 				{
@@ -598,13 +622,15 @@
 						"ms": 42.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 41.9
+						"prep_s": 41.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 40.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 71.9
+						"prep_s": 71.9,
+						"input": null
 					}
 				},
 				{
@@ -641,13 +667,15 @@
 						"ms": 71.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 55.4
+						"prep_s": 55.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 74.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 166
+						"prep_s": 166,
+						"input": null
 					}
 				},
 				{
@@ -684,13 +712,15 @@
 						"ms": 75,
 						"fails": null,
 						"part": null,
-						"prep_s": 37.5
+						"prep_s": 37.5,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 17.5,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 100,
+						"input": "375x1242"
 					}
 				},
 				{
@@ -727,13 +757,15 @@
 						"ms": 143,
 						"fails": null,
 						"part": null,
-						"prep_s": 89.3
+						"prep_s": 89.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 202,
 						"fails": null,
 						"part": null,
-						"prep_s": 145
+						"prep_s": 145,
+						"input": null
 					}
 				},
 				{
@@ -770,13 +802,15 @@
 						"ms": 77,
 						"fails": null,
 						"part": null,
-						"prep_s": 69.4
+						"prep_s": 69.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 44.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 150
+						"prep_s": 150,
+						"input": null
 					}
 				},
 				{
@@ -813,13 +847,15 @@
 						"ms": 91.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 79.9
+						"prep_s": 79.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 91.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 211
+						"prep_s": 211,
+						"input": null
 					}
 				},
 				{
@@ -856,13 +892,15 @@
 						"ms": 186,
 						"fails": null,
 						"part": null,
-						"prep_s": 95.9
+						"prep_s": 95.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 137,
 						"fails": null,
 						"part": null,
-						"prep_s": 363
+						"prep_s": 363,
+						"input": null
 					}
 				},
 				{
@@ -899,13 +937,15 @@
 						"ms": 339,
 						"fails": null,
 						"part": null,
-						"prep_s": 75.4
+						"prep_s": 75.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 451,
 						"fails": null,
 						"part": null,
-						"prep_s": 240
+						"prep_s": 240,
+						"input": null
 					}
 				},
 				{
@@ -942,13 +982,15 @@
 						"ms": 339,
 						"fails": null,
 						"part": null,
-						"prep_s": 78.4
+						"prep_s": 78.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 156,
 						"fails": null,
 						"part": null,
-						"prep_s": 157
+						"prep_s": 157,
+						"input": null
 					}
 				},
 				{
@@ -985,13 +1027,15 @@
 						"ms": 161,
 						"fails": null,
 						"part": null,
-						"prep_s": 84.8
+						"prep_s": 84.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 184,
 						"fails": null,
 						"part": null,
-						"prep_s": 142
+						"prep_s": 142,
+						"input": null
 					}
 				},
 				{
@@ -1028,13 +1072,15 @@
 						"ms": 301,
 						"fails": null,
 						"part": null,
-						"prep_s": 69
+						"prep_s": 69,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 241,
 						"fails": null,
 						"part": null,
-						"prep_s": 161
+						"prep_s": 161,
+						"input": null
 					}
 				},
 				{
@@ -1071,13 +1117,15 @@
 						"ms": 303,
 						"fails": null,
 						"part": null,
-						"prep_s": 67.9
+						"prep_s": 67.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 241,
 						"fails": null,
 						"part": null,
-						"prep_s": 156
+						"prep_s": 156,
+						"input": null
 					}
 				},
 				{
@@ -1114,13 +1162,15 @@
 						"ms": 249,
 						"fails": null,
 						"part": null,
-						"prep_s": 53
+						"prep_s": 53,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 171,
 						"fails": null,
 						"part": null,
-						"prep_s": 139
+						"prep_s": 139,
+						"input": null
 					}
 				},
 				{
@@ -1157,13 +1207,15 @@
 						"ms": 295,
 						"fails": null,
 						"part": null,
-						"prep_s": 61.7
+						"prep_s": 61.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": null,
 						"fails": "public API unavailable",
 						"part": null,
-						"prep_s": null
+						"prep_s": null,
+						"input": null
 					}
 				},
 				{
@@ -1200,13 +1252,15 @@
 						"ms": 398,
 						"fails": null,
 						"part": null,
-						"prep_s": 120
+						"prep_s": 120,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 298,
 						"fails": null,
 						"part": null,
-						"prep_s": 224
+						"prep_s": 224,
+						"input": null
 					}
 				},
 				{
@@ -1243,13 +1297,15 @@
 						"ms": 440,
 						"fails": null,
 						"part": null,
-						"prep_s": 60
+						"prep_s": 60,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 669,
 						"fails": null,
 						"part": null,
-						"prep_s": 88.9
+						"prep_s": 88.9,
+						"input": null
 					}
 				},
 				{
@@ -1286,13 +1342,15 @@
 						"ms": 417,
 						"fails": null,
 						"part": null,
-						"prep_s": 52.6
+						"prep_s": 52.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 275,
 						"fails": null,
 						"part": null,
-						"prep_s": 66
+						"prep_s": 66,
+						"input": null
 					}
 				},
 				{
@@ -1329,13 +1387,15 @@
 						"ms": 420,
 						"fails": null,
 						"part": null,
-						"prep_s": 126
+						"prep_s": 126,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 285,
 						"fails": null,
 						"part": null,
-						"prep_s": 305
+						"prep_s": 305,
+						"input": null
 					}
 				},
 				{
@@ -1372,13 +1432,15 @@
 						"ms": 420,
 						"fails": null,
 						"part": null,
-						"prep_s": 83.8
+						"prep_s": 83.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 669,
 						"fails": null,
 						"part": null,
-						"prep_s": 117
+						"prep_s": 117,
+						"input": null
 					}
 				},
 				{
@@ -1415,13 +1477,15 @@
 						"ms": 507,
 						"fails": null,
 						"part": null,
-						"prep_s": 100
+						"prep_s": 100,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 333,
 						"fails": null,
 						"part": null,
-						"prep_s": 132
+						"prep_s": 132,
+						"input": null
 					}
 				},
 				{
@@ -1458,13 +1522,15 @@
 						"ms": 506,
 						"fails": null,
 						"part": null,
-						"prep_s": 100
+						"prep_s": 100,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 334,
 						"fails": null,
 						"part": null,
-						"prep_s": 132
+						"prep_s": 132,
+						"input": null
 					}
 				},
 				{
@@ -1501,13 +1567,15 @@
 						"ms": 506,
 						"fails": null,
 						"part": null,
-						"prep_s": 99.9
+						"prep_s": 99.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 333,
 						"fails": null,
 						"part": null,
-						"prep_s": 132
+						"prep_s": 132,
+						"input": null
 					}
 				},
 				{
@@ -1544,13 +1612,15 @@
 						"ms": 357,
 						"fails": null,
 						"part": null,
-						"prep_s": 95.1
+						"prep_s": 95.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 170,
 						"fails": null,
 						"part": null,
-						"prep_s": 152
+						"prep_s": 152,
+						"input": null
 					}
 				},
 				{
@@ -1587,13 +1657,15 @@
 						"ms": 527,
 						"fails": null,
 						"part": null,
-						"prep_s": 111
+						"prep_s": 111,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 339,
 						"fails": null,
 						"part": null,
-						"prep_s": 213
+						"prep_s": 213,
+						"input": null
 					}
 				},
 				{
@@ -1630,13 +1702,15 @@
 						"ms": 527,
 						"fails": null,
 						"part": null,
-						"prep_s": 112
+						"prep_s": 112,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 340,
 						"fails": null,
 						"part": null,
-						"prep_s": 215
+						"prep_s": 215,
+						"input": null
 					}
 				},
 				{
@@ -1673,13 +1747,15 @@
 						"ms": 527,
 						"fails": null,
 						"part": null,
-						"prep_s": 110
+						"prep_s": 110,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 340,
 						"fails": null,
 						"part": null,
-						"prep_s": 214
+						"prep_s": 214,
+						"input": null
 					}
 				},
 				{
@@ -1716,13 +1792,15 @@
 						"ms": 527,
 						"fails": null,
 						"part": null,
-						"prep_s": 110
+						"prep_s": 110,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 338,
 						"fails": null,
 						"part": null,
-						"prep_s": 214
+						"prep_s": 214,
+						"input": null
 					}
 				},
 				{
@@ -1759,13 +1837,15 @@
 						"ms": 527,
 						"fails": null,
 						"part": null,
-						"prep_s": 111
+						"prep_s": 111,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 340,
 						"fails": null,
 						"part": null,
-						"prep_s": 216
+						"prep_s": 216,
+						"input": null
 					}
 				},
 				{
@@ -1802,13 +1882,15 @@
 						"ms": 691,
 						"fails": null,
 						"part": null,
-						"prep_s": 127
+						"prep_s": 127,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 462,
 						"fails": null,
 						"part": null,
-						"prep_s": 260
+						"prep_s": 260,
+						"input": null
 					}
 				},
 				{
@@ -1845,13 +1927,15 @@
 						"ms": 691,
 						"fails": null,
 						"part": null,
-						"prep_s": 125
+						"prep_s": 125,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 462,
 						"fails": null,
 						"part": null,
-						"prep_s": 255
+						"prep_s": 255,
+						"input": null
 					}
 				},
 				{
@@ -1888,13 +1972,15 @@
 						"ms": 691,
 						"fails": null,
 						"part": null,
-						"prep_s": 127
+						"prep_s": 127,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 462,
 						"fails": null,
 						"part": null,
-						"prep_s": 256
+						"prep_s": 256,
+						"input": null
 					}
 				},
 				{
@@ -1931,13 +2017,15 @@
 						"ms": 692,
 						"fails": null,
 						"part": null,
-						"prep_s": 127
+						"prep_s": 127,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 462,
 						"fails": null,
 						"part": null,
-						"prep_s": 258
+						"prep_s": 258,
+						"input": null
 					}
 				},
 				{
@@ -1974,13 +2062,15 @@
 						"ms": 692,
 						"fails": null,
 						"part": null,
-						"prep_s": 128
+						"prep_s": 128,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 462,
 						"fails": null,
 						"part": null,
-						"prep_s": 256
+						"prep_s": 256,
+						"input": null
 					}
 				},
 				{
@@ -2017,13 +2107,15 @@
 						"ms": 692,
 						"fails": null,
 						"part": null,
-						"prep_s": 127
+						"prep_s": 127,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 463,
 						"fails": null,
 						"part": null,
-						"prep_s": 255
+						"prep_s": 255,
+						"input": null
 					}
 				},
 				{
@@ -2060,13 +2152,15 @@
 						"ms": 325,
 						"fails": null,
 						"part": null,
-						"prep_s": 111
+						"prep_s": 111,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 284,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 54.1,
+						"input": "375x1242"
 					}
 				},
 				{
@@ -2103,13 +2197,15 @@
 						"ms": 691,
 						"fails": null,
 						"part": null,
-						"prep_s": 126
+						"prep_s": 126,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 461,
 						"fails": null,
 						"part": null,
-						"prep_s": 256
+						"prep_s": 256,
+						"input": null
 					}
 				},
 				{
@@ -2146,13 +2242,15 @@
 						"ms": 337,
 						"fails": null,
 						"part": null,
-						"prep_s": 118
+						"prep_s": 118,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 284,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 50,
+						"input": "375x1242"
 					}
 				},
 				{
@@ -2189,13 +2287,15 @@
 						"ms": 383,
 						"fails": null,
 						"part": null,
-						"prep_s": 63.7
+						"prep_s": 63.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": null,
 						"fails": "public API unavailable",
 						"part": null,
-						"prep_s": null
+						"prep_s": null,
+						"input": null
 					}
 				},
 				{
@@ -2232,13 +2332,15 @@
 						"ms": 650,
 						"fails": null,
 						"part": null,
-						"prep_s": 144
+						"prep_s": 144,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 497,
 						"fails": null,
 						"part": null,
-						"prep_s": 374
+						"prep_s": 374,
+						"input": null
 					}
 				},
 				{
@@ -2275,13 +2377,15 @@
 						"ms": 571,
 						"fails": null,
 						"part": null,
-						"prep_s": 104
+						"prep_s": 104,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 1209,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 107,
+						"input": "384x1248"
 					}
 				},
 				{
@@ -2318,13 +2422,15 @@
 						"ms": 716,
 						"fails": null,
 						"part": null,
-						"prep_s": 159
+						"prep_s": 159,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 494,
 						"fails": null,
 						"part": null,
-						"prep_s": 425
+						"prep_s": 425,
+						"input": null
 					}
 				},
 				{
@@ -2361,13 +2467,15 @@
 						"ms": 718,
 						"fails": null,
 						"part": null,
-						"prep_s": 157
+						"prep_s": 157,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 494,
 						"fails": null,
 						"part": null,
-						"prep_s": 436
+						"prep_s": 436,
+						"input": null
 					}
 				},
 				{
@@ -2404,13 +2512,15 @@
 						"ms": 718,
 						"fails": null,
 						"part": null,
-						"prep_s": 158
+						"prep_s": 158,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 495,
 						"fails": null,
 						"part": null,
-						"prep_s": 426
+						"prep_s": 426,
+						"input": null
 					}
 				},
 				{
@@ -2447,13 +2557,15 @@
 						"ms": 718,
 						"fails": null,
 						"part": null,
-						"prep_s": 159
+						"prep_s": 159,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 494,
 						"fails": null,
 						"part": null,
-						"prep_s": 425
+						"prep_s": 425,
+						"input": null
 					}
 				},
 				{
@@ -2490,13 +2602,15 @@
 						"ms": 718,
 						"fails": null,
 						"part": null,
-						"prep_s": 158
+						"prep_s": 158,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 494,
 						"fails": null,
 						"part": null,
-						"prep_s": 422
+						"prep_s": 422,
+						"input": null
 					}
 				},
 				{
@@ -2533,13 +2647,15 @@
 						"ms": 830,
 						"fails": null,
 						"part": null,
-						"prep_s": 225
+						"prep_s": 225,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 942,
 						"fails": null,
 						"part": null,
-						"prep_s": 687
+						"prep_s": 687,
+						"input": null
 					}
 				},
 				{
@@ -2576,13 +2692,15 @@
 						"ms": 830,
 						"fails": null,
 						"part": null,
-						"prep_s": 224
+						"prep_s": 224,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 944,
 						"fails": null,
 						"part": null,
-						"prep_s": 675
+						"prep_s": 675,
+						"input": null
 					}
 				},
 				{
@@ -2619,13 +2737,15 @@
 						"ms": 829,
 						"fails": null,
 						"part": null,
-						"prep_s": 224
+						"prep_s": 224,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 940,
 						"fails": null,
 						"part": null,
-						"prep_s": 685
+						"prep_s": 685,
+						"input": null
 					}
 				},
 				{
@@ -2662,13 +2782,15 @@
 						"ms": 713,
 						"fails": null,
 						"part": null,
-						"prep_s": 148
+						"prep_s": 148,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 437,
 						"fails": null,
 						"part": null,
-						"prep_s": 361
+						"prep_s": 361,
+						"input": null
 					}
 				},
 				{
@@ -2705,13 +2827,15 @@
 						"ms": 735,
 						"fails": null,
 						"part": null,
-						"prep_s": 154
+						"prep_s": 154,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 447,
 						"fails": null,
 						"part": null,
-						"prep_s": 371
+						"prep_s": 371,
+						"input": null
 					}
 				},
 				{
@@ -2745,13 +2869,15 @@
 						"ms": 1676,
 						"fails": null,
 						"part": null,
-						"prep_s": 326
+						"prep_s": 326,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "AttributeError: 'NoneType' object has no attribute 'get_tens",
+						"ms": 3697,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 13.1,
+						"input": "375x1242"
 					}
 				},
 				{
@@ -2788,13 +2914,15 @@
 						"ms": 1002,
 						"fails": null,
 						"part": null,
-						"prep_s": 122
+						"prep_s": 122,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 1151,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 168,
+						"input": "375x1242"
 					}
 				},
 				{
@@ -2831,13 +2959,15 @@
 						"ms": 1096,
 						"fails": null,
 						"part": null,
-						"prep_s": 103
+						"prep_s": 103,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 671,
 						"fails": null,
 						"part": null,
-						"prep_s": 384
+						"prep_s": 384,
+						"input": null
 					}
 				},
 				{
@@ -2874,13 +3004,15 @@
 						"ms": 1098,
 						"fails": null,
 						"part": null,
-						"prep_s": 105
+						"prep_s": 105,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 674,
 						"fails": null,
 						"part": null,
-						"prep_s": 391
+						"prep_s": 391,
+						"input": null
 					}
 				},
 				{
@@ -2917,13 +3049,15 @@
 						"ms": 1126,
 						"fails": null,
 						"part": null,
-						"prep_s": 109
+						"prep_s": 109,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 697,
 						"fails": null,
 						"part": null,
-						"prep_s": 416
+						"prep_s": 416,
+						"input": null
 					}
 				},
 				{
@@ -2960,13 +3094,15 @@
 						"ms": 1298,
 						"fails": null,
 						"part": null,
-						"prep_s": 153
+						"prep_s": 153,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 753,
 						"fails": null,
 						"part": null,
-						"prep_s": 408
+						"prep_s": 408,
+						"input": null
 					}
 				},
 				{
@@ -3003,13 +3139,15 @@
 						"ms": 2044,
 						"fails": null,
 						"part": null,
-						"prep_s": 212
+						"prep_s": 212,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1196,
 						"fails": null,
 						"part": null,
-						"prep_s": 545
+						"prep_s": 545,
+						"input": null
 					}
 				},
 				{
@@ -3046,13 +3184,15 @@
 						"ms": 2773,
 						"fails": null,
 						"part": null,
-						"prep_s": 626
+						"prep_s": 626,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2229,
 						"fails": null,
 						"part": null,
-						"prep_s": 444
+						"prep_s": 444,
+						"input": null
 					}
 				},
 				{
@@ -3089,13 +3229,15 @@
 						"ms": 2501,
 						"fails": null,
 						"part": null,
-						"prep_s": 226
+						"prep_s": 226,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1513,
 						"fails": null,
 						"part": null,
-						"prep_s": 611
+						"prep_s": 611,
+						"input": null
 					}
 				}
 			]
@@ -3172,13 +3314,15 @@
 						"ms": 6.65,
 						"fails": null,
 						"part": null,
-						"prep_s": 15.7
+						"prep_s": 15.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.46,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.9
+						"prep_s": 29.9,
+						"input": null
 					}
 				},
 				{
@@ -3215,13 +3359,15 @@
 						"ms": 6.67,
 						"fails": null,
 						"part": null,
-						"prep_s": 15.9
+						"prep_s": 15.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.46,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.9
+						"prep_s": 29.9,
+						"input": null
 					}
 				},
 				{
@@ -3258,13 +3404,15 @@
 						"ms": 6.68,
 						"fails": null,
 						"part": null,
-						"prep_s": 15.8
+						"prep_s": 15.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.47,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.9
+						"prep_s": 29.9,
+						"input": null
 					}
 				},
 				{
@@ -3301,13 +3449,15 @@
 						"ms": 6.67,
 						"fails": null,
 						"part": null,
-						"prep_s": 15.8
+						"prep_s": 15.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.47,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.8
+						"prep_s": 29.8,
+						"input": null
 					}
 				},
 				{
@@ -3344,13 +3494,15 @@
 						"ms": 9.88,
 						"fails": null,
 						"part": null,
-						"prep_s": 26.4
+						"prep_s": 26.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 6.72,
 						"fails": null,
 						"part": null,
-						"prep_s": 59
+						"prep_s": 59,
+						"input": null
 					}
 				},
 				{
@@ -3387,13 +3539,15 @@
 						"ms": 17,
 						"fails": null,
 						"part": null,
-						"prep_s": 14.2
+						"prep_s": 14.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 10.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 32.7
+						"prep_s": 32.7,
+						"input": null
 					}
 				},
 				{
@@ -3430,13 +3584,15 @@
 						"ms": 17,
 						"fails": null,
 						"part": null,
-						"prep_s": 16.2
+						"prep_s": 16.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 10.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 33
+						"prep_s": 33,
+						"input": null
 					}
 				},
 				{
@@ -3473,13 +3629,15 @@
 						"ms": 17,
 						"fails": null,
 						"part": null,
-						"prep_s": 16
+						"prep_s": 16,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 10.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 32
+						"prep_s": 32,
+						"input": null
 					}
 				},
 				{
@@ -3516,13 +3674,15 @@
 						"ms": 17,
 						"fails": null,
 						"part": null,
-						"prep_s": 15.9
+						"prep_s": 15.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 10.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 32
+						"prep_s": 32,
+						"input": null
 					}
 				},
 				{
@@ -3552,8 +3712,20 @@
 					"speedup_vs": "portable",
 					"year": 2024,
 					"peak_mib": 236,
-					"compile": null,
-					"tensorrt": null
+					"compile": {
+						"ms": 16.3,
+						"fails": null,
+						"part": null,
+						"prep_s": 14.7,
+						"input": "756x1008"
+					},
+					"tensorrt": {
+						"ms": 10.5,
+						"fails": null,
+						"part": null,
+						"prep_s": 46.6,
+						"input": "756x1008"
+					}
 				},
 				{
 					"id": "da3mono-large",
@@ -3589,13 +3761,15 @@
 						"ms": 21.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 25
+						"prep_s": 25,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 14.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 52.3
+						"prep_s": 52.3,
+						"input": null
 					}
 				},
 				{
@@ -3632,13 +3806,15 @@
 						"ms": 21.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 26.6
+						"prep_s": 26.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 14.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 58.2
+						"prep_s": 58.2,
+						"input": null
 					}
 				},
 				{
@@ -3675,13 +3851,15 @@
 						"ms": 24.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 97
+						"prep_s": 97,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 15.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 64.4
+						"prep_s": 64.4,
+						"input": null
 					}
 				},
 				{
@@ -3718,13 +3896,15 @@
 						"ms": 26.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 45.4
+						"prep_s": 45.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 13.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 62.6
+						"prep_s": 62.6,
+						"input": null
 					}
 				},
 				{
@@ -3761,13 +3941,15 @@
 						"ms": 23.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.6
+						"prep_s": 33.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 15.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 86.5
+						"prep_s": 86.5,
+						"input": null
 					}
 				},
 				{
@@ -3804,13 +3986,15 @@
 						"ms": 51.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 20.6
+						"prep_s": 20.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 32.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 43.5
+						"prep_s": 43.5,
+						"input": null
 					}
 				},
 				{
@@ -3847,13 +4031,15 @@
 						"ms": 51.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 20.2
+						"prep_s": 20.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 32.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 43.5
+						"prep_s": 43.5,
+						"input": null
 					}
 				},
 				{
@@ -3890,13 +4076,15 @@
 						"ms": 51.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 20.1
+						"prep_s": 20.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 32.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 42.5
+						"prep_s": 42.5,
+						"input": null
 					}
 				},
 				{
@@ -3933,13 +4121,15 @@
 						"ms": 51.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 20.1
+						"prep_s": 20.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 32.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 43.4
+						"prep_s": 43.4,
+						"input": null
 					}
 				},
 				{
@@ -3976,13 +4166,15 @@
 						"ms": 43.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 124
+						"prep_s": 124,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 24.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 131
+						"prep_s": 131,
+						"input": null
 					}
 				},
 				{
@@ -4019,13 +4211,15 @@
 						"ms": 60.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 133
+						"prep_s": 133,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 35.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 127
+						"prep_s": 127,
+						"input": null
 					}
 				},
 				{
@@ -4062,13 +4256,15 @@
 						"ms": 63.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.9
+						"prep_s": 33.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 40.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 79
+						"prep_s": 79,
+						"input": null
 					}
 				},
 				{
@@ -4105,13 +4301,15 @@
 						"ms": 64.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 47.2
+						"prep_s": 47.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 37.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 84.1
+						"prep_s": 84.1,
+						"input": null
 					}
 				},
 				{
@@ -4148,13 +4346,15 @@
 						"ms": 85.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 60
+						"prep_s": 60,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 51.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 154
+						"prep_s": 154,
+						"input": null
 					}
 				},
 				{
@@ -4191,13 +4391,15 @@
 						"ms": 76,
 						"fails": null,
 						"part": null,
-						"prep_s": 57.3
+						"prep_s": 57.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 49.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 150
+						"prep_s": 150,
+						"input": null
 					}
 				},
 				{
@@ -4227,8 +4429,20 @@
 					"speedup_vs": "portable",
 					"year": 2024,
 					"peak_mib": 1056,
-					"compile": null,
-					"tensorrt": null
+					"compile": {
+						"ms": 117,
+						"fails": null,
+						"part": null,
+						"prep_s": 21.2,
+						"input": "756x1008"
+					},
+					"tensorrt": {
+						"ms": 75.3,
+						"fails": null,
+						"part": null,
+						"prep_s": 52.5,
+						"input": "756x1008"
+					}
 				},
 				{
 					"id": "unik3d-vitl",
@@ -4264,13 +4478,15 @@
 						"ms": 94.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 32.8
+						"prep_s": 32.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 58,
 						"fails": null,
 						"part": null,
-						"prep_s": 105
+						"prep_s": 105,
+						"input": null
 					}
 				},
 				{
@@ -4307,13 +4523,15 @@
 						"ms": 96.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 31.1
+						"prep_s": 31.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 64.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 119
+						"prep_s": 119,
+						"input": null
 					}
 				},
 				{
@@ -4350,13 +4568,15 @@
 						"ms": 58.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 32.6
+						"prep_s": 32.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 52.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 53.5
+						"prep_s": 53.5,
+						"input": null
 					}
 				},
 				{
@@ -4386,8 +4606,20 @@
 					"speedup_vs": "portable",
 					"year": 2025,
 					"peak_mib": 1242,
-					"compile": null,
-					"tensorrt": null
+					"compile": {
+						"ms": 1314,
+						"fails": null,
+						"part": null,
+						"prep_s": 82.7,
+						"input": "88x1080x1920"
+					},
+					"tensorrt": {
+						"ms": 60.3,
+						"fails": null,
+						"part": null,
+						"prep_s": 103,
+						"input": "480x640"
+					}
 				},
 				{
 					"id": "video-depth-anything-metric-s",
@@ -4416,8 +4648,20 @@
 					"speedup_vs": "portable",
 					"year": 2025,
 					"peak_mib": 1242,
-					"compile": null,
-					"tensorrt": null
+					"compile": {
+						"ms": 101,
+						"fails": null,
+						"part": null,
+						"prep_s": 32.5,
+						"input": "480x640"
+					},
+					"tensorrt": {
+						"ms": 60.2,
+						"fails": null,
+						"part": null,
+						"prep_s": 82.1,
+						"input": "480x640"
+					}
 				},
 				{
 					"id": "moge-2-vitl-normal",
@@ -4453,13 +4697,15 @@
 						"ms": 124,
 						"fails": null,
 						"part": null,
-						"prep_s": 152
+						"prep_s": 152,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 75.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 173
+						"prep_s": 173,
+						"input": null
 					}
 				},
 				{
@@ -4496,13 +4742,15 @@
 						"ms": 71.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 93.8
+						"prep_s": 93.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 73.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 138
+						"prep_s": 138,
+						"input": null
 					}
 				},
 				{
@@ -4539,13 +4787,15 @@
 						"ms": 149,
 						"fails": null,
 						"part": null,
-						"prep_s": 54.7
+						"prep_s": 54.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 91.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 96.6
+						"prep_s": 96.6,
+						"input": null
 					}
 				},
 				{
@@ -4582,13 +4832,15 @@
 						"ms": 311,
 						"fails": null,
 						"part": null,
-						"prep_s": 136
+						"prep_s": 136,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 1069,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": null,
+						"input": "480x640"
 					}
 				},
 				{
@@ -4625,13 +4877,15 @@
 						"ms": 252,
 						"fails": null,
 						"part": null,
-						"prep_s": 32.4
+						"prep_s": 32.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 188,
 						"fails": null,
 						"part": null,
-						"prep_s": 67.3
+						"prep_s": 67.3,
+						"input": null
 					}
 				},
 				{
@@ -4668,13 +4922,15 @@
 						"ms": 251,
 						"fails": null,
 						"part": null,
-						"prep_s": 28
+						"prep_s": 28,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 188,
 						"fails": null,
 						"part": null,
-						"prep_s": 65.5
+						"prep_s": 65.5,
+						"input": null
 					}
 				},
 				{
@@ -4711,13 +4967,15 @@
 						"ms": 222,
 						"fails": null,
 						"part": null,
-						"prep_s": 63.9
+						"prep_s": 63.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 107,
 						"fails": null,
 						"part": null,
-						"prep_s": 183
+						"prep_s": 183,
+						"input": null
 					}
 				},
 				{
@@ -4754,13 +5012,15 @@
 						"ms": 222,
 						"fails": null,
 						"part": null,
-						"prep_s": 63.4
+						"prep_s": 63.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 107,
 						"fails": null,
 						"part": null,
-						"prep_s": 183
+						"prep_s": 183,
+						"input": null
 					}
 				},
 				{
@@ -4797,13 +5057,15 @@
 						"ms": 223,
 						"fails": null,
 						"part": null,
-						"prep_s": 64.5
+						"prep_s": 64.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 109,
 						"fails": null,
 						"part": null,
-						"prep_s": 182
+						"prep_s": 182,
+						"input": null
 					}
 				},
 				{
@@ -4840,13 +5102,15 @@
 						"ms": 238,
 						"fails": null,
 						"part": null,
-						"prep_s": 76.3
+						"prep_s": 76.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 118,
 						"fails": null,
 						"part": null,
-						"prep_s": 198
+						"prep_s": 198,
+						"input": null
 					}
 				},
 				{
@@ -4883,13 +5147,15 @@
 						"ms": 342,
 						"fails": null,
 						"part": null,
-						"prep_s": 127
+						"prep_s": 127,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 172,
 						"fails": null,
 						"part": null,
-						"prep_s": 285
+						"prep_s": 285,
+						"input": null
 					}
 				},
 				{
@@ -4926,13 +5192,15 @@
 						"ms": 488,
 						"fails": null,
 						"part": null,
-						"prep_s": 39.2
+						"prep_s": 39.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 299,
 						"fails": null,
 						"part": null,
-						"prep_s": 163
+						"prep_s": 163,
+						"input": null
 					}
 				},
 				{
@@ -4969,13 +5237,15 @@
 						"ms": 411,
 						"fails": null,
 						"part": null,
-						"prep_s": 137
+						"prep_s": 137,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 253,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 52,
+						"input": "480x640"
 					}
 				},
 				{
@@ -5009,13 +5279,15 @@
 						"ms": 3947,
 						"fails": null,
 						"part": null,
-						"prep_s": 102
+						"prep_s": 102,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "ONNX export: conversion failed",
+						"ms": 353,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": null,
+						"input": "480x640"
 					}
 				},
 				{
@@ -5049,13 +5321,15 @@
 						"ms": 4599,
 						"fails": null,
 						"part": null,
-						"prep_s": 141
+						"prep_s": 141,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 1156,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 137,
+						"input": "480x640"
 					}
 				}
 			]
@@ -5114,13 +5388,15 @@
 						"ms": 1.13,
 						"fails": null,
 						"part": null,
-						"prep_s": 4.49
+						"prep_s": 4.49,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.214,
 						"fails": null,
 						"part": null,
-						"prep_s": 9.1
+						"prep_s": 9.1,
+						"input": null
 					}
 				},
 				{
@@ -5157,13 +5433,15 @@
 						"ms": 1.21,
 						"fails": null,
 						"part": null,
-						"prep_s": 4.59
+						"prep_s": 4.59,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.176,
 						"fails": null,
 						"part": null,
-						"prep_s": 14.1
+						"prep_s": 14.1,
+						"input": null
 					}
 				},
 				{
@@ -5200,13 +5478,15 @@
 						"ms": 1.82,
 						"fails": null,
 						"part": null,
-						"prep_s": 6.56
+						"prep_s": 6.56,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.261,
 						"fails": null,
 						"part": null,
-						"prep_s": 16.3
+						"prep_s": 16.3,
+						"input": null
 					}
 				},
 				{
@@ -5243,13 +5523,15 @@
 						"ms": 1.04,
 						"fails": null,
 						"part": null,
-						"prep_s": 4.31
+						"prep_s": 4.31,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.22,
 						"fails": null,
 						"part": null,
-						"prep_s": 14
+						"prep_s": 14,
+						"input": null
 					}
 				},
 				{
@@ -5286,13 +5568,15 @@
 						"ms": 2.19,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.2
+						"prep_s": 10.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.393,
 						"fails": null,
 						"part": null,
-						"prep_s": 36.5
+						"prep_s": 36.5,
+						"input": null
 					}
 				},
 				{
@@ -5329,13 +5613,15 @@
 						"ms": 1.78,
 						"fails": null,
 						"part": null,
-						"prep_s": 6.74
+						"prep_s": 6.74,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.334,
 						"fails": null,
 						"part": null,
-						"prep_s": 21.2
+						"prep_s": 21.2,
+						"input": null
 					}
 				},
 				{
@@ -5372,13 +5658,15 @@
 						"ms": 1.96,
 						"fails": null,
 						"part": null,
-						"prep_s": 5.71
+						"prep_s": 5.71,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.622,
 						"fails": null,
 						"part": null,
-						"prep_s": 24.7
+						"prep_s": 24.7,
+						"input": null
 					}
 				},
 				{
@@ -5415,13 +5703,15 @@
 						"ms": 1.84,
 						"fails": null,
 						"part": null,
-						"prep_s": 7.07
+						"prep_s": 7.07,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.307,
 						"fails": null,
 						"part": null,
-						"prep_s": 20.1
+						"prep_s": 20.1,
+						"input": null
 					}
 				},
 				{
@@ -5458,13 +5748,15 @@
 						"ms": 0.824,
 						"fails": null,
 						"part": null,
-						"prep_s": 4.33
+						"prep_s": 4.33,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.401,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.4
+						"prep_s": 13.4,
+						"input": null
 					}
 				},
 				{
@@ -5501,13 +5793,15 @@
 						"ms": 2.48,
 						"fails": null,
 						"part": null,
-						"prep_s": 6.98
+						"prep_s": 6.98,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.345,
 						"fails": null,
 						"part": null,
-						"prep_s": 19.6
+						"prep_s": 19.6,
+						"input": null
 					}
 				},
 				{
@@ -5544,13 +5838,15 @@
 						"ms": 2.41,
 						"fails": null,
 						"part": null,
-						"prep_s": 6.23
+						"prep_s": 6.23,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.774,
 						"fails": null,
 						"part": null,
-						"prep_s": 24.4
+						"prep_s": 24.4,
+						"input": null
 					}
 				},
 				{
@@ -5587,13 +5883,15 @@
 						"ms": 1.69,
 						"fails": null,
 						"part": null,
-						"prep_s": 9.1
+						"prep_s": 9.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.335,
 						"fails": null,
 						"part": null,
-						"prep_s": 35.4
+						"prep_s": 35.4,
+						"input": null
 					}
 				},
 				{
@@ -5630,13 +5928,15 @@
 						"ms": 2.55,
 						"fails": null,
 						"part": null,
-						"prep_s": 6.81
+						"prep_s": 6.81,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.368,
 						"fails": null,
 						"part": null,
-						"prep_s": 30.8
+						"prep_s": 30.8,
+						"input": null
 					}
 				},
 				{
@@ -5673,13 +5973,15 @@
 						"ms": 2.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 6.03
+						"prep_s": 6.03,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.878,
 						"fails": null,
 						"part": null,
-						"prep_s": 27.5
+						"prep_s": 27.5,
+						"input": null
 					}
 				},
 				{
@@ -5716,13 +6018,15 @@
 						"ms": 6.07,
 						"fails": null,
 						"part": null,
-						"prep_s": 7.57
+						"prep_s": 7.57,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.478,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.4
+						"prep_s": 33.4,
+						"input": null
 					}
 				},
 				{
@@ -5759,13 +6063,15 @@
 						"ms": 2.33,
 						"fails": null,
 						"part": null,
-						"prep_s": 7.65
+						"prep_s": 7.65,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.383,
 						"fails": null,
 						"part": null,
-						"prep_s": 23.4
+						"prep_s": 23.4,
+						"input": null
 					}
 				},
 				{
@@ -5802,13 +6108,15 @@
 						"ms": 6.12,
 						"fails": null,
 						"part": null,
-						"prep_s": 7.72
+						"prep_s": 7.72,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.47,
 						"fails": null,
 						"part": null,
-						"prep_s": 33
+						"prep_s": 33,
+						"input": null
 					}
 				},
 				{
@@ -5845,13 +6153,15 @@
 						"ms": 3.34,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.11
+						"prep_s": 8.11,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.489,
 						"fails": null,
 						"part": null,
-						"prep_s": 30.5
+						"prep_s": 30.5,
+						"input": null
 					}
 				},
 				{
@@ -5888,13 +6198,15 @@
 						"ms": 2.88,
 						"fails": null,
 						"part": null,
-						"prep_s": 9.12
+						"prep_s": 9.12,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.536,
 						"fails": null,
 						"part": null,
-						"prep_s": 25.8
+						"prep_s": 25.8,
+						"input": null
 					}
 				},
 				{
@@ -5931,13 +6243,15 @@
 						"ms": 3.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.62
+						"prep_s": 8.62,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.509,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.7
+						"prep_s": 33.7,
+						"input": null
 					}
 				},
 				{
@@ -5974,13 +6288,15 @@
 						"ms": 2.32,
 						"fails": null,
 						"part": null,
-						"prep_s": 7.39
+						"prep_s": 7.39,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.431,
 						"fails": null,
 						"part": null,
-						"prep_s": 39.7
+						"prep_s": 39.7,
+						"input": null
 					}
 				},
 				{
@@ -6017,13 +6333,15 @@
 						"ms": 3.21,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.29
+						"prep_s": 8.29,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.477,
 						"fails": null,
 						"part": null,
-						"prep_s": 40.2
+						"prep_s": 40.2,
+						"input": null
 					}
 				},
 				{
@@ -6060,13 +6378,15 @@
 						"ms": 3.33,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.2
+						"prep_s": 8.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.503,
 						"fails": null,
 						"part": null,
-						"prep_s": 35.2
+						"prep_s": 35.2,
+						"input": null
 					}
 				},
 				{
@@ -6103,13 +6423,15 @@
 						"ms": 1.98,
 						"fails": null,
 						"part": null,
-						"prep_s": 7.73
+						"prep_s": 7.73,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.329,
 						"fails": null,
 						"part": null,
-						"prep_s": 16.9
+						"prep_s": 16.9,
+						"input": null
 					}
 				},
 				{
@@ -6146,13 +6468,15 @@
 						"ms": 3.11,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.2
+						"prep_s": 10.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.51,
 						"fails": null,
 						"part": null,
-						"prep_s": 23.3
+						"prep_s": 23.3,
+						"input": null
 					}
 				},
 				{
@@ -6189,13 +6513,15 @@
 						"ms": 2.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.31
+						"prep_s": 8.31,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.466,
 						"fails": null,
 						"part": null,
-						"prep_s": 24
+						"prep_s": 24,
+						"input": null
 					}
 				},
 				{
@@ -6232,13 +6558,15 @@
 						"ms": 2.92,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.8
+						"prep_s": 13.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.514,
 						"fails": null,
 						"part": null,
-						"prep_s": 54
+						"prep_s": 54,
+						"input": null
 					}
 				},
 				{
@@ -6275,13 +6603,15 @@
 						"ms": 2.66,
 						"fails": null,
 						"part": null,
-						"prep_s": 7.84
+						"prep_s": 7.84,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.463,
 						"fails": null,
 						"part": null,
-						"prep_s": 19.8
+						"prep_s": 19.8,
+						"input": null
 					}
 				},
 				{
@@ -6318,13 +6648,15 @@
 						"ms": 2.55,
 						"fails": null,
 						"part": null,
-						"prep_s": 7.99
+						"prep_s": 7.99,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.436,
 						"fails": null,
 						"part": null,
-						"prep_s": 24.6
+						"prep_s": 24.6,
+						"input": null
 					}
 				},
 				{
@@ -6361,13 +6693,15 @@
 						"ms": 3.37,
 						"fails": null,
 						"part": null,
-						"prep_s": 6.84
+						"prep_s": 6.84,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.18,
 						"fails": null,
 						"part": null,
-						"prep_s": 28
+						"prep_s": 28,
+						"input": null
 					}
 				},
 				{
@@ -6404,13 +6738,15 @@
 						"ms": 2.92,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.4
+						"prep_s": 13.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.513,
 						"fails": null,
 						"part": null,
-						"prep_s": 60.7
+						"prep_s": 60.7,
+						"input": null
 					}
 				},
 				{
@@ -6447,13 +6783,15 @@
 						"ms": 3.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.1
+						"prep_s": 10.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.533,
 						"fails": null,
 						"part": null,
-						"prep_s": 24
+						"prep_s": 24,
+						"input": null
 					}
 				},
 				{
@@ -6490,13 +6828,15 @@
 						"ms": 3.64,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.9
+						"prep_s": 10.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.575,
 						"fails": null,
 						"part": null,
-						"prep_s": 24.6
+						"prep_s": 24.6,
+						"input": null
 					}
 				},
 				{
@@ -6533,13 +6873,15 @@
 						"ms": 6.91,
 						"fails": null,
 						"part": null,
-						"prep_s": 11
+						"prep_s": 11,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.79,
 						"fails": null,
 						"part": null,
-						"prep_s": 35.3
+						"prep_s": 35.3,
+						"input": null
 					}
 				},
 				{
@@ -6576,13 +6918,15 @@
 						"ms": 2.08,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.09
+						"prep_s": 8.09,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.687,
 						"fails": null,
 						"part": null,
-						"prep_s": 28.3
+						"prep_s": 28.3,
+						"input": null
 					}
 				},
 				{
@@ -6619,13 +6963,15 @@
 						"ms": 2.09,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.22
+						"prep_s": 8.22,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.682,
 						"fails": null,
 						"part": null,
-						"prep_s": 27.4
+						"prep_s": 27.4,
+						"input": null
 					}
 				},
 				{
@@ -6662,13 +7008,15 @@
 						"ms": 3.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 15.5
+						"prep_s": 15.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.03,
 						"fails": null,
 						"part": null,
-						"prep_s": 53.8
+						"prep_s": 53.8,
+						"input": null
 					}
 				},
 				{
@@ -6705,13 +7053,15 @@
 						"ms": 4.89,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.2
+						"prep_s": 10.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.766,
 						"fails": null,
 						"part": null,
-						"prep_s": 38.9
+						"prep_s": 38.9,
+						"input": null
 					}
 				},
 				{
@@ -6748,13 +7098,15 @@
 						"ms": 2.95,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.8
+						"prep_s": 12.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.714,
 						"fails": null,
 						"part": null,
-						"prep_s": 50.3
+						"prep_s": 50.3,
+						"input": null
 					}
 				},
 				{
@@ -6791,13 +7143,15 @@
 						"ms": 4.93,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.1
+						"prep_s": 10.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.76,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.8
+						"prep_s": 33.8,
+						"input": null
 					}
 				},
 				{
@@ -6834,13 +7188,15 @@
 						"ms": 3.34,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.3
+						"prep_s": 11.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.55,
 						"fails": null,
 						"part": null,
-						"prep_s": 36.3
+						"prep_s": 36.3,
+						"input": null
 					}
 				},
 				{
@@ -6877,13 +7233,15 @@
 						"ms": 2.57,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.8
+						"prep_s": 11.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.75,
 						"fails": null,
 						"part": null,
-						"prep_s": 39.4
+						"prep_s": 39.4,
+						"input": null
 					}
 				},
 				{
@@ -6920,13 +7278,15 @@
 						"ms": 4.13,
 						"fails": null,
 						"part": null,
-						"prep_s": 9.97
+						"prep_s": 9.97,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.758,
 						"fails": null,
 						"part": null,
-						"prep_s": 23.8
+						"prep_s": 23.8,
+						"input": null
 					}
 				},
 				{
@@ -6963,13 +7323,15 @@
 						"ms": 5.49,
 						"fails": null,
 						"part": null,
-						"prep_s": 20.4
+						"prep_s": 20.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.686,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.6
+						"prep_s": 33.6,
+						"input": null
 					}
 				},
 				{
@@ -7006,13 +7368,15 @@
 						"ms": 3.03,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.61
+						"prep_s": 8.61,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.685,
 						"fails": null,
 						"part": null,
-						"prep_s": 22.4
+						"prep_s": 22.4,
+						"input": null
 					}
 				},
 				{
@@ -7049,13 +7413,15 @@
 						"ms": 3.91,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.7
+						"prep_s": 12.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.632,
 						"fails": null,
 						"part": null,
-						"prep_s": 41.2
+						"prep_s": 41.2,
+						"input": null
 					}
 				},
 				{
@@ -7092,13 +7458,15 @@
 						"ms": 3.97,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.44
+						"prep_s": 8.44,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.818,
 						"fails": null,
 						"part": null,
-						"prep_s": 54.5
+						"prep_s": 54.5,
+						"input": null
 					}
 				},
 				{
@@ -7135,13 +7503,15 @@
 						"ms": 1.86,
 						"fails": null,
 						"part": null,
-						"prep_s": 4.08
+						"prep_s": 4.08,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.17,
 						"fails": null,
 						"part": null,
-						"prep_s": 15.9
+						"prep_s": 15.9,
+						"input": null
 					}
 				},
 				{
@@ -7178,13 +7548,15 @@
 						"ms": 2.05,
 						"fails": null,
 						"part": null,
-						"prep_s": 7.9
+						"prep_s": 7.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.97,
 						"fails": null,
 						"part": null,
-						"prep_s": 28.2
+						"prep_s": 28.2,
+						"input": null
 					}
 				},
 				{
@@ -7221,13 +7593,15 @@
 						"ms": 2.02,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.29
+						"prep_s": 8.29,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.12,
 						"fails": null,
 						"part": null,
-						"prep_s": 27.4
+						"prep_s": 27.4,
+						"input": null
 					}
 				},
 				{
@@ -7264,13 +7638,15 @@
 						"ms": 4.71,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.9
+						"prep_s": 13.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.709,
 						"fails": null,
 						"part": null,
-						"prep_s": 31.8
+						"prep_s": 31.8,
+						"input": null
 					}
 				},
 				{
@@ -7307,13 +7683,15 @@
 						"ms": 6.51,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.9
+						"prep_s": 11.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.03,
 						"fails": null,
 						"part": null,
-						"prep_s": 41.2
+						"prep_s": 41.2,
+						"input": null
 					}
 				},
 				{
@@ -7350,13 +7728,15 @@
 						"ms": 2.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 7.26
+						"prep_s": 7.26,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.14,
 						"fails": null,
 						"part": null,
-						"prep_s": 28.6
+						"prep_s": 28.6,
+						"input": null
 					}
 				},
 				{
@@ -7393,13 +7773,15 @@
 						"ms": 2.09,
 						"fails": null,
 						"part": null,
-						"prep_s": 7.27
+						"prep_s": 7.27,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.12,
 						"fails": null,
 						"part": null,
-						"prep_s": 28.3
+						"prep_s": 28.3,
+						"input": null
 					}
 				},
 				{
@@ -7436,13 +7818,15 @@
 						"ms": 6.49,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.8
+						"prep_s": 11.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.03,
 						"fails": null,
 						"part": null,
-						"prep_s": 40.8
+						"prep_s": 40.8,
+						"input": null
 					}
 				},
 				{
@@ -7479,13 +7863,15 @@
 						"ms": 3.59,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.1
+						"prep_s": 12.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.849,
 						"fails": null,
 						"part": null,
-						"prep_s": 38.2
+						"prep_s": 38.2,
+						"input": null
 					}
 				},
 				{
@@ -7522,13 +7908,15 @@
 						"ms": 9.89,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.9
+						"prep_s": 13.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.868,
 						"fails": null,
 						"part": null,
-						"prep_s": 37.1
+						"prep_s": 37.1,
+						"input": null
 					}
 				},
 				{
@@ -7565,13 +7953,15 @@
 						"ms": 4.11,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.3
+						"prep_s": 11.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.658,
 						"fails": null,
 						"part": null,
-						"prep_s": 26.3
+						"prep_s": 26.3,
+						"input": null
 					}
 				},
 				{
@@ -7608,13 +7998,15 @@
 						"ms": 2.79,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.9
+						"prep_s": 11.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.31,
 						"fails": null,
 						"part": null,
-						"prep_s": 65.7
+						"prep_s": 65.7,
+						"input": null
 					}
 				},
 				{
@@ -7651,13 +8043,15 @@
 						"ms": 3.47,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.6
+						"prep_s": 10.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.16,
 						"fails": null,
 						"part": null,
-						"prep_s": 30.5
+						"prep_s": 30.5,
+						"input": null
 					}
 				},
 				{
@@ -7694,13 +8088,15 @@
 						"ms": 3.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.5
+						"prep_s": 10.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.17,
 						"fails": null,
 						"part": null,
-						"prep_s": 30.9
+						"prep_s": 30.9,
+						"input": null
 					}
 				},
 				{
@@ -7737,13 +8133,15 @@
 						"ms": 4.55,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.82
+						"prep_s": 8.82,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.09,
 						"fails": null,
 						"part": null,
-						"prep_s": 22.7
+						"prep_s": 22.7,
+						"input": null
 					}
 				},
 				{
@@ -7780,13 +8178,15 @@
 						"ms": 5.42,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.01
+						"prep_s": 8.01,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.78,
 						"fails": null,
 						"part": null,
-						"prep_s": 28.1
+						"prep_s": 28.1,
+						"input": null
 					}
 				},
 				{
@@ -7823,13 +8223,15 @@
 						"ms": 5.54,
 						"fails": null,
 						"part": null,
-						"prep_s": 21.8
+						"prep_s": 21.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.92,
 						"fails": null,
 						"part": null,
-						"prep_s": 66.4
+						"prep_s": 66.4,
+						"input": null
 					}
 				},
 				{
@@ -7866,13 +8268,15 @@
 						"ms": 5.39,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.1
+						"prep_s": 12.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.35,
 						"fails": null,
 						"part": null,
-						"prep_s": 32
+						"prep_s": 32,
+						"input": null
 					}
 				},
 				{
@@ -7909,13 +8313,15 @@
 						"ms": 3.37,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.9
+						"prep_s": 10.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.45,
 						"fails": null,
 						"part": null,
-						"prep_s": 32.5
+						"prep_s": 32.5,
+						"input": null
 					}
 				},
 				{
@@ -7952,13 +8358,15 @@
 						"ms": 3.37,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.4
+						"prep_s": 11.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.45,
 						"fails": null,
 						"part": null,
-						"prep_s": 31.3
+						"prep_s": 31.3,
+						"input": null
 					}
 				},
 				{
@@ -7995,13 +8403,15 @@
 						"ms": 5.39,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.8
+						"prep_s": 13.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.63,
 						"fails": null,
 						"part": null,
-						"prep_s": 34.9
+						"prep_s": 34.9,
+						"input": null
 					}
 				},
 				{
@@ -8038,13 +8448,15 @@
 						"ms": 3.69,
 						"fails": null,
 						"part": null,
-						"prep_s": 14.4
+						"prep_s": 14.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 40
+						"prep_s": 40,
+						"input": null
 					}
 				},
 				{
@@ -8081,13 +8493,15 @@
 						"ms": 5.48,
 						"fails": null,
 						"part": null,
-						"prep_s": 21.8
+						"prep_s": 21.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.28,
 						"fails": null,
 						"part": null,
-						"prep_s": 71.1
+						"prep_s": 71.1,
+						"input": null
 					}
 				},
 				{
@@ -8124,13 +8538,15 @@
 						"ms": 5.44,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.2
+						"prep_s": 11.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.42,
 						"fails": null,
 						"part": null,
-						"prep_s": 26.9
+						"prep_s": 26.9,
+						"input": null
 					}
 				},
 				{
@@ -8167,13 +8583,15 @@
 						"ms": 4.19,
 						"fails": null,
 						"part": null,
-						"prep_s": 26.9
+						"prep_s": 26.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.48,
 						"fails": null,
 						"part": null,
-						"prep_s": 64.2
+						"prep_s": 64.2,
+						"input": null
 					}
 				},
 				{
@@ -8210,13 +8628,15 @@
 						"ms": 5.55,
 						"fails": null,
 						"part": null,
-						"prep_s": 16.4
+						"prep_s": 16.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.919,
 						"fails": null,
 						"part": null,
-						"prep_s": 38.9
+						"prep_s": 38.9,
+						"input": null
 					}
 				},
 				{
@@ -8253,13 +8673,15 @@
 						"ms": 3.72,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.9
+						"prep_s": 12.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.864,
 						"fails": null,
 						"part": null,
-						"prep_s": 52
+						"prep_s": 52,
+						"input": null
 					}
 				},
 				{
@@ -8296,13 +8718,15 @@
 						"ms": 3.94,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.3
+						"prep_s": 13.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.952,
 						"fails": null,
 						"part": null,
-						"prep_s": 49.9
+						"prep_s": 49.9,
+						"input": null
 					}
 				},
 				{
@@ -8339,13 +8763,15 @@
 						"ms": 3.36,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.7
+						"prep_s": 10.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.68,
 						"fails": null,
 						"part": null,
-						"prep_s": 31.8
+						"prep_s": 31.8,
+						"input": null
 					}
 				},
 				{
@@ -8382,13 +8808,15 @@
 						"ms": 5.58,
 						"fails": null,
 						"part": null,
-						"prep_s": 16.2
+						"prep_s": 16.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.38,
 						"fails": null,
 						"part": null,
-						"prep_s": 42
+						"prep_s": 42,
+						"input": null
 					}
 				},
 				{
@@ -8425,13 +8853,15 @@
 						"ms": 3.85,
 						"fails": null,
 						"part": null,
-						"prep_s": 14.4
+						"prep_s": 14.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.13,
 						"fails": null,
 						"part": null,
-						"prep_s": 35.1
+						"prep_s": 35.1,
+						"input": null
 					}
 				},
 				{
@@ -8468,13 +8898,15 @@
 						"ms": 6.63,
 						"fails": null,
 						"part": null,
-						"prep_s": 17.9
+						"prep_s": 17.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.55,
 						"fails": null,
 						"part": null,
-						"prep_s": 42.6
+						"prep_s": 42.6,
+						"input": null
 					}
 				},
 				{
@@ -8511,13 +8943,15 @@
 						"ms": 6.54,
 						"fails": null,
 						"part": null,
-						"prep_s": 18.6
+						"prep_s": 18.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.47,
 						"fails": null,
 						"part": null,
-						"prep_s": 43.8
+						"prep_s": 43.8,
+						"input": null
 					}
 				},
 				{
@@ -8554,13 +8988,15 @@
 						"ms": 3.41,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.8
+						"prep_s": 10.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.31,
 						"fails": null,
 						"part": null,
-						"prep_s": 31.2
+						"prep_s": 31.2,
+						"input": null
 					}
 				},
 				{
@@ -8597,13 +9033,15 @@
 						"ms": 7.32,
 						"fails": null,
 						"part": null,
-						"prep_s": 20.7
+						"prep_s": 20.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 45.1
+						"prep_s": 45.1,
+						"input": null
 					}
 				},
 				{
@@ -8640,13 +9078,15 @@
 						"ms": 3.14,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.9
+						"prep_s": 11.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.13,
 						"fails": null,
 						"part": null,
-						"prep_s": 79.3
+						"prep_s": 79.3,
+						"input": null
 					}
 				},
 				{
@@ -8683,13 +9123,15 @@
 						"ms": 3.44,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.8
+						"prep_s": 10.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 35
+						"prep_s": 35,
+						"input": null
 					}
 				},
 				{
@@ -8726,13 +9168,15 @@
 						"ms": 3.45,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.8
+						"prep_s": 10.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.9
+						"prep_s": 33.9,
+						"input": null
 					}
 				},
 				{
@@ -8769,13 +9213,15 @@
 						"ms": 6.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 17.8
+						"prep_s": 17.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.49,
 						"fails": null,
 						"part": null,
-						"prep_s": 65.3
+						"prep_s": 65.3,
+						"input": null
 					}
 				},
 				{
@@ -8812,13 +9258,15 @@
 						"ms": 5.53,
 						"fails": null,
 						"part": null,
-						"prep_s": 16.2
+						"prep_s": 16.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.73,
 						"fails": null,
 						"part": null,
-						"prep_s": 36
+						"prep_s": 36,
+						"input": null
 					}
 				},
 				{
@@ -8855,13 +9303,15 @@
 						"ms": 5.33,
 						"fails": null,
 						"part": null,
-						"prep_s": 9.55
+						"prep_s": 9.55,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.32,
 						"fails": null,
 						"part": null,
-						"prep_s": 18.8
+						"prep_s": 18.8,
+						"input": null
 					}
 				},
 				{
@@ -8898,13 +9348,15 @@
 						"ms": 7.28,
 						"fails": null,
 						"part": null,
-						"prep_s": 19.5
+						"prep_s": 19.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 62.5
+						"prep_s": 62.5,
+						"input": null
 					}
 				},
 				{
@@ -8941,13 +9393,15 @@
 						"ms": 6.52,
 						"fails": null,
 						"part": null,
-						"prep_s": 18.4
+						"prep_s": 18.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.87,
 						"fails": null,
 						"part": null,
-						"prep_s": 41
+						"prep_s": 41,
+						"input": null
 					}
 				},
 				{
@@ -8984,13 +9438,15 @@
 						"ms": 6.34,
 						"fails": null,
 						"part": null,
-						"prep_s": 18.4
+						"prep_s": 18.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.92,
 						"fails": null,
 						"part": null,
-						"prep_s": 45.9
+						"prep_s": 45.9,
+						"input": null
 					}
 				},
 				{
@@ -9027,13 +9483,15 @@
 						"ms": 4.45,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.2
+						"prep_s": 12.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 39.7
+						"prep_s": 39.7,
+						"input": null
 					}
 				},
 				{
@@ -9070,13 +9528,15 @@
 						"ms": 5.09,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.1
+						"prep_s": 12.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.22,
 						"fails": null,
 						"part": null,
-						"prep_s": 38.2
+						"prep_s": 38.2,
+						"input": null
 					}
 				},
 				{
@@ -9113,13 +9573,15 @@
 						"ms": 6.94,
 						"fails": null,
 						"part": null,
-						"prep_s": 17.8
+						"prep_s": 17.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.74,
 						"fails": null,
 						"part": null,
-						"prep_s": 63.8
+						"prep_s": 63.8,
+						"input": null
 					}
 				},
 				{
@@ -9156,13 +9618,15 @@
 						"ms": 5.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.7
+						"prep_s": 10.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.23,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.4
+						"prep_s": 33.4,
+						"input": null
 					}
 				},
 				{
@@ -9199,13 +9663,15 @@
 						"ms": 7.47,
 						"fails": null,
 						"part": null,
-						"prep_s": 19.7
+						"prep_s": 19.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.08,
 						"fails": null,
 						"part": null,
-						"prep_s": 63.9
+						"prep_s": 63.9,
+						"input": null
 					}
 				},
 				{
@@ -9242,13 +9708,15 @@
 						"ms": 13.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.5
+						"prep_s": 13.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 11.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 36.2
+						"prep_s": 36.2,
+						"input": null
 					}
 				},
 				{
@@ -9285,13 +9753,15 @@
 						"ms": 6.92,
 						"fails": null,
 						"part": null,
-						"prep_s": 18.6
+						"prep_s": 18.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.69,
 						"fails": null,
 						"part": null,
-						"prep_s": 42.3
+						"prep_s": 42.3,
+						"input": null
 					}
 				},
 				{
@@ -9328,13 +9798,15 @@
 						"ms": 13.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 14.2
+						"prep_s": 14.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 11.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 60.7
+						"prep_s": 60.7,
+						"input": null
 					}
 				},
 				{
@@ -9371,13 +9843,15 @@
 						"ms": 15.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 22.4
+						"prep_s": 22.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 12.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 39.5
+						"prep_s": 39.5,
+						"input": null
 					}
 				},
 				{
@@ -9414,13 +9888,15 @@
 						"ms": 14.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 21
+						"prep_s": 21,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 12.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 43.5
+						"prep_s": 43.5,
+						"input": null
 					}
 				}
 			]
@@ -9479,13 +9955,15 @@
 						"ms": 1.34,
 						"fails": null,
 						"part": null,
-						"prep_s": 5.79
+						"prep_s": 5.79,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.678,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.9
+						"prep_s": 12.9,
+						"input": null
 					}
 				},
 				{
@@ -9522,13 +10000,15 @@
 						"ms": 9.27,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.3
+						"prep_s": 12.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 5.51,
 						"fails": null,
 						"part": null,
-						"prep_s": 60.9
+						"prep_s": 60.9,
+						"input": null
 					}
 				},
 				{
@@ -9565,13 +10045,15 @@
 						"ms": 4.38,
 						"fails": null,
 						"part": null,
-						"prep_s": 17.6
+						"prep_s": 17.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.68,
 						"fails": null,
 						"part": null,
-						"prep_s": 63.1
+						"prep_s": 63.1,
+						"input": null
 					}
 				},
 				{
@@ -9608,13 +10090,15 @@
 						"ms": 24.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 17.2
+						"prep_s": 17.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 18,
 						"fails": null,
 						"part": null,
-						"prep_s": 56.6
+						"prep_s": 56.6,
+						"input": null
 					}
 				},
 				{
@@ -9651,13 +10135,15 @@
 						"ms": 16.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 19.1
+						"prep_s": 19.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 16,
 						"fails": null,
 						"part": null,
-						"prep_s": 59.6
+						"prep_s": 59.6,
+						"input": null
 					}
 				},
 				{
@@ -9694,13 +10180,15 @@
 						"ms": 14.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 34.5
+						"prep_s": 34.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 6.33,
 						"fails": null,
 						"part": null,
-						"prep_s": 84.7
+						"prep_s": 84.7,
+						"input": null
 					}
 				},
 				{
@@ -9737,13 +10225,15 @@
 						"ms": 23.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 35.7
+						"prep_s": 35.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 20.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.6
+						"prep_s": 29.6,
+						"input": null
 					}
 				},
 				{
@@ -9780,13 +10270,15 @@
 						"ms": 20.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.6
+						"prep_s": 10.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 40.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 36.2
+						"prep_s": 36.2,
+						"input": null
 					}
 				},
 				{
@@ -9823,13 +10315,15 @@
 						"ms": 40.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 24.1
+						"prep_s": 24.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 23.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 66.3
+						"prep_s": 66.3,
+						"input": null
 					}
 				},
 				{
@@ -9866,13 +10360,15 @@
 						"ms": 35.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.53
+						"prep_s": 8.53,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 27.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 22.2
+						"prep_s": 22.2,
+						"input": null
 					}
 				},
 				{
@@ -9909,13 +10405,15 @@
 						"ms": 44.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.9
+						"prep_s": 10.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 30.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 23.3
+						"prep_s": 23.3,
+						"input": null
 					}
 				},
 				{
@@ -9952,13 +10450,15 @@
 						"ms": 35.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.8
+						"prep_s": 10.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 49.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 40.6
+						"prep_s": 40.6,
+						"input": null
 					}
 				},
 				{
@@ -9995,13 +10495,15 @@
 						"ms": 42.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 9.6
+						"prep_s": 9.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 30.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 25.7
+						"prep_s": 25.7,
+						"input": null
 					}
 				},
 				{
@@ -10038,13 +10540,15 @@
 						"ms": 63.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 34.9
+						"prep_s": 34.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 32.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 82.2
+						"prep_s": 82.2,
+						"input": null
 					}
 				},
 				{
@@ -10081,13 +10585,15 @@
 						"ms": 41.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 11
+						"prep_s": 11,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 29.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 44.1
+						"prep_s": 44.1,
+						"input": null
 					}
 				},
 				{
@@ -10124,13 +10630,15 @@
 						"ms": 31.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.8
+						"prep_s": 33.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 22.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 83.9
+						"prep_s": 83.9,
+						"input": null
 					}
 				},
 				{
@@ -10167,13 +10675,15 @@
 						"ms": 49.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 16.5
+						"prep_s": 16.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 54.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 52.9
+						"prep_s": 52.9,
+						"input": null
 					}
 				},
 				{
@@ -10210,13 +10720,15 @@
 						"ms": 50,
 						"fails": null,
 						"part": null,
-						"prep_s": 22.1
+						"prep_s": 22.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 61.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 57.5
+						"prep_s": 57.5,
+						"input": null
 					}
 				},
 				{
@@ -10253,13 +10765,15 @@
 						"ms": 84.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 15.5
+						"prep_s": 15.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 82.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 43.8
+						"prep_s": 43.8,
+						"input": null
 					}
 				},
 				{
@@ -10296,13 +10810,15 @@
 						"ms": 94.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 101
+						"prep_s": 101,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 55.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 129
+						"prep_s": 129,
+						"input": null
 					}
 				},
 				{
@@ -10339,13 +10855,15 @@
 						"ms": 118,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.5
+						"prep_s": 12.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 156,
 						"fails": null,
 						"part": null,
-						"prep_s": 52.9
+						"prep_s": 52.9,
+						"input": null
 					}
 				},
 				{
@@ -10382,13 +10900,15 @@
 						"ms": 182,
 						"fails": null,
 						"part": null,
-						"prep_s": 85.8
+						"prep_s": 85.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 83.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 140
+						"prep_s": 140,
+						"input": null
 					}
 				},
 				{
@@ -10425,13 +10945,15 @@
 						"ms": 263,
 						"fails": null,
 						"part": null,
-						"prep_s": 18.8
+						"prep_s": 18.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 244,
 						"fails": null,
 						"part": null,
-						"prep_s": 84.9
+						"prep_s": 84.9,
+						"input": null
 					}
 				}
 			]
@@ -10508,13 +11030,15 @@
 						"ms": 5.73,
 						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": null,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.87,
 						"fails": null,
 						"part": null,
-						"prep_s": 26.1
+						"prep_s": 26.1,
+						"input": null
 					}
 				},
 				{
@@ -10551,13 +11075,15 @@
 						"ms": 6.18,
 						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": null,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.08,
 						"fails": null,
 						"part": null,
-						"prep_s": 34.7
+						"prep_s": 34.7,
+						"input": null
 					}
 				},
 				{
@@ -10594,13 +11120,15 @@
 						"ms": 9.09,
 						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": null,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.07,
 						"fails": null,
 						"part": null,
-						"prep_s": 36
+						"prep_s": 36,
+						"input": null
 					}
 				},
 				{
@@ -10637,13 +11165,15 @@
 						"ms": 13.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.9
+						"prep_s": 33.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 6.66,
 						"fails": null,
 						"part": null,
-						"prep_s": 32.3
+						"prep_s": 32.3,
+						"input": null
 					}
 				},
 				{
@@ -10680,13 +11210,15 @@
 						"ms": 13.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.8
+						"prep_s": 33.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 6.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 34.4
+						"prep_s": 34.4,
+						"input": null
 					}
 				},
 				{
@@ -10723,13 +11255,15 @@
 						"ms": 17.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 76.6
+						"prep_s": 76.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 6.99,
 						"fails": null,
 						"part": null,
-						"prep_s": 138
+						"prep_s": 138,
+						"input": null
 					}
 				},
 				{
@@ -10766,13 +11300,15 @@
 						"ms": 50.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 75.1
+						"prep_s": 75.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 49,
 						"fails": null,
 						"part": null,
-						"prep_s": 156
+						"prep_s": 156,
+						"input": null
 					}
 				},
 				{
@@ -10809,13 +11345,15 @@
 						"ms": 81.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 31.5
+						"prep_s": 31.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 54.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 51.3
+						"prep_s": 51.3,
+						"input": null
 					}
 				},
 				{
@@ -10852,13 +11390,15 @@
 						"ms": 103,
 						"fails": null,
 						"part": null,
-						"prep_s": 70.8
+						"prep_s": 70.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 58.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 140
+						"prep_s": 140,
+						"input": null
 					}
 				},
 				{
@@ -10895,13 +11435,15 @@
 						"ms": 85.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 70.8
+						"prep_s": 70.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 51.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 133
+						"prep_s": 133,
+						"input": null
 					}
 				},
 				{
@@ -10938,13 +11480,15 @@
 						"ms": 110,
 						"fails": null,
 						"part": null,
-						"prep_s": 82.9
+						"prep_s": 82.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 88.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 219
+						"prep_s": 219,
+						"input": null
 					}
 				},
 				{
@@ -10981,13 +11525,15 @@
 						"ms": 138,
 						"fails": null,
 						"part": null,
-						"prep_s": 93.8
+						"prep_s": 93.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 87.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 201
+						"prep_s": 201,
+						"input": null
 					}
 				},
 				{
@@ -11024,13 +11570,15 @@
 						"ms": 157,
 						"fails": null,
 						"part": null,
-						"prep_s": 32.6
+						"prep_s": 32.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 108,
 						"fails": null,
 						"part": null,
-						"prep_s": 48.8
+						"prep_s": 48.8,
+						"input": null
 					}
 				},
 				{
@@ -11067,13 +11615,15 @@
 						"ms": 635,
 						"fails": null,
 						"part": null,
-						"prep_s": 35.9
+						"prep_s": 35.9,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "BackendUnavailableError: matanyone@1 (portable) has no expor",
+						"ms": 1476,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 15.8,
+						"input": "100x288x512"
 					}
 				}
 			]
@@ -11128,8 +11678,20 @@
 					"speedup_vs": "original",
 					"year": 2023,
 					"peak_mib": 122,
-					"compile": null,
-					"tensorrt": null
+					"compile": {
+						"ms": 1.1,
+						"fails": null,
+						"part": null,
+						"prep_s": 9.06,
+						"input": "1024x1024"
+					},
+					"tensorrt": {
+						"ms": 0.799,
+						"fails": null,
+						"part": null,
+						"prep_s": 12.5,
+						"input": "1024x1024"
+					}
 				},
 				{
 					"id": "lineart-anime",
@@ -11161,8 +11723,20 @@
 					"speedup_vs": "original",
 					"year": 2016,
 					"peak_mib": 217,
-					"compile": null,
-					"tensorrt": null
+					"compile": {
+						"ms": 2.8,
+						"fails": null,
+						"part": null,
+						"prep_s": 10.3,
+						"input": "1024x1024"
+					},
+					"tensorrt": {
+						"ms": 1.54,
+						"fails": null,
+						"part": null,
+						"prep_s": 13.4,
+						"input": "1024x1024"
+					}
 				},
 				{
 					"id": "mlsd",
@@ -11194,8 +11768,20 @@
 					"speedup_vs": "original",
 					"year": 2021,
 					"peak_mib": 127,
-					"compile": null,
-					"tensorrt": null
+					"compile": {
+						"ms": 4.61,
+						"fails": null,
+						"part": null,
+						"prep_s": 11.4,
+						"input": "1024x1024"
+					},
+					"tensorrt": {
+						"ms": 5.75,
+						"fails": null,
+						"part": null,
+						"prep_s": null,
+						"input": "1024x1024"
+					}
 				},
 				{
 					"id": "hed",
@@ -11227,8 +11813,20 @@
 					"speedup_vs": "original",
 					"year": 2015,
 					"peak_mib": 193,
-					"compile": null,
-					"tensorrt": null
+					"compile": {
+						"ms": 4.81,
+						"fails": null,
+						"part": null,
+						"prep_s": 9.37,
+						"input": "1024x1024"
+					},
+					"tensorrt": {
+						"ms": 2.57,
+						"fails": null,
+						"part": null,
+						"prep_s": 11.6,
+						"input": "1024x1024"
+					}
 				},
 				{
 					"id": "pidinet",
@@ -11260,8 +11858,20 @@
 					"speedup_vs": "original",
 					"year": 2021,
 					"peak_mib": 328,
-					"compile": null,
-					"tensorrt": null
+					"compile": {
+						"ms": 5.66,
+						"fails": null,
+						"part": null,
+						"prep_s": 12.4,
+						"input": "1024x1024"
+					},
+					"tensorrt": {
+						"ms": 4.5,
+						"fails": null,
+						"part": null,
+						"prep_s": 20.4,
+						"input": "1024x1024"
+					}
 				},
 				{
 					"id": "lineart-coarse",
@@ -11293,8 +11903,20 @@
 					"speedup_vs": "original",
 					"year": 2022,
 					"peak_mib": 217,
-					"compile": null,
-					"tensorrt": null
+					"compile": {
+						"ms": 6.49,
+						"fails": null,
+						"part": null,
+						"prep_s": 9.66,
+						"input": "1024x1024"
+					},
+					"tensorrt": {
+						"ms": 4.8,
+						"fails": null,
+						"part": null,
+						"prep_s": 10.5,
+						"input": "1024x1024"
+					}
 				},
 				{
 					"id": "lineart",
@@ -11326,8 +11948,20 @@
 					"speedup_vs": "original",
 					"year": 2022,
 					"peak_mib": 217,
-					"compile": null,
-					"tensorrt": null
+					"compile": {
+						"ms": 6.49,
+						"fails": null,
+						"part": null,
+						"prep_s": 9.92,
+						"input": "1024x1024"
+					},
+					"tensorrt": {
+						"ms": 4.8,
+						"fails": null,
+						"part": null,
+						"prep_s": 10.3,
+						"input": "1024x1024"
+					}
 				},
 				{
 					"id": "anyline",
@@ -11359,8 +11993,20 @@
 					"speedup_vs": "original",
 					"year": 2023,
 					"peak_mib": 648,
-					"compile": null,
-					"tensorrt": null
+					"compile": {
+						"ms": 11.6,
+						"fails": null,
+						"part": null,
+						"prep_s": 40,
+						"input": "1024x1024"
+					},
+					"tensorrt": {
+						"ms": 12.9,
+						"fails": null,
+						"part": null,
+						"prep_s": 29.6,
+						"input": "1024x1024"
+					}
 				}
 			]
 		},
@@ -11418,13 +12064,15 @@
 						"ms": 3.19,
 						"fails": null,
 						"part": null,
-						"prep_s": 9.92
+						"prep_s": 9.92,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.75,
 						"fails": null,
 						"part": "segmentation network on a normalized 352x352 image and precomputed text embedding",
-						"prep_s": 39.9
+						"prep_s": 39.9,
+						"input": null
 					}
 				},
 				{
@@ -11461,13 +12109,15 @@
 						"ms": 6.44,
 						"fails": null,
 						"part": null,
-						"prep_s": 25.2
+						"prep_s": 25.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 5.56,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 19.9
+						"prep_s": 19.9,
+						"input": null
 					}
 				},
 				{
@@ -11504,13 +12154,15 @@
 						"ms": 11.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 24.8
+						"prep_s": 24.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 7.3,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 22
+						"prep_s": 22,
+						"input": null
 					}
 				},
 				{
@@ -11547,13 +12199,15 @@
 						"ms": 10.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 26.1
+						"prep_s": 26.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 9.65,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 24.1
+						"prep_s": 24.1,
+						"input": null
 					}
 				},
 				{
@@ -11590,13 +12244,15 @@
 						"ms": 6.22,
 						"fails": null,
 						"part": null,
-						"prep_s": 25.5
+						"prep_s": 25.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.99,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 60.9
+						"prep_s": 60.9,
+						"input": null
 					}
 				},
 				{
@@ -11633,13 +12289,15 @@
 						"ms": 14.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 24
+						"prep_s": 24,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 22.7,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 29.8
+						"prep_s": 29.8,
+						"input": null
 					}
 				},
 				{
@@ -11676,13 +12334,15 @@
 						"ms": 14.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.4
+						"prep_s": 13.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 8.56,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 34.1
+						"prep_s": 34.1,
+						"input": null
 					}
 				},
 				{
@@ -11719,13 +12379,15 @@
 						"ms": 22.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 26.7
+						"prep_s": 26.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 38.4,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 36.6
+						"prep_s": 36.6,
+						"input": null
 					}
 				},
 				{
@@ -11762,13 +12424,15 @@
 						"ms": 14.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 24.5
+						"prep_s": 24.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 9.93,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 40.2
+						"prep_s": 40.2,
+						"input": null
 					}
 				},
 				{
@@ -11805,13 +12469,15 @@
 						"ms": 26.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 28.3
+						"prep_s": 28.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 16.7,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 43.7
+						"prep_s": 43.7,
+						"input": null
 					}
 				},
 				{
@@ -11848,13 +12514,15 @@
 						"ms": 39.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 32.8
+						"prep_s": 32.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 28,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 39
+						"prep_s": 39,
+						"input": null
 					}
 				},
 				{
@@ -11891,13 +12559,15 @@
 						"ms": 40.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 14.5
+						"prep_s": 14.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 27.3,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 36.4
+						"prep_s": 36.4,
+						"input": null
 					}
 				},
 				{
@@ -11934,13 +12604,15 @@
 						"ms": 59.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 38.9
+						"prep_s": 38.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 38.1,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 55.3
+						"prep_s": 55.3,
+						"input": null
 					}
 				},
 				{
@@ -11977,13 +12649,15 @@
 						"ms": 97,
 						"fails": null,
 						"part": null,
-						"prep_s": 32.9
+						"prep_s": 32.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 68.3,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 53.3
+						"prep_s": 53.3,
+						"input": null
 					}
 				},
 				{
@@ -12020,13 +12694,15 @@
 						"ms": 97.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 32.9
+						"prep_s": 32.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 67.5,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 53.4
+						"prep_s": 53.4,
+						"input": null
 					}
 				},
 				{
@@ -12063,13 +12739,15 @@
 						"ms": 167,
 						"fails": null,
 						"part": null,
-						"prep_s": 66.6
+						"prep_s": 66.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 89.5,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 54.2
+						"prep_s": 54.2,
+						"input": null
 					}
 				},
 				{
@@ -12106,13 +12784,15 @@
 						"ms": 188,
 						"fails": null,
 						"part": null,
-						"prep_s": 42.6
+						"prep_s": 42.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 124,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 69.7
+						"prep_s": 69.7,
+						"input": null
 					}
 				},
 				{
@@ -12149,13 +12829,15 @@
 						"ms": 187,
 						"fails": null,
 						"part": null,
-						"prep_s": 42.3
+						"prep_s": 42.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 125,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 69.1
+						"prep_s": 69.1,
+						"input": null
 					}
 				},
 				{
@@ -12192,13 +12874,15 @@
 						"ms": 235,
 						"fails": null,
 						"part": null,
-						"prep_s": 17.2
+						"prep_s": 17.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 64.1,
 						"fails": null,
 						"part": "image encoder",
-						"prep_s": 42.1
+						"prep_s": 42.1,
+						"input": null
 					}
 				}
 			]
@@ -12257,13 +12941,15 @@
 						"ms": 2.87,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.1
+						"prep_s": 13.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.561,
 						"fails": null,
 						"part": null,
-						"prep_s": 23.7
+						"prep_s": 23.7,
+						"input": null
 					}
 				},
 				{
@@ -12300,13 +12986,15 @@
 						"ms": 4.23,
 						"fails": null,
 						"part": null,
-						"prep_s": 16.3
+						"prep_s": 16.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.769,
 						"fails": null,
 						"part": null,
-						"prep_s": 22.6
+						"prep_s": 22.6,
+						"input": null
 					}
 				},
 				{
@@ -12343,13 +13031,15 @@
 						"ms": 2.98,
 						"fails": null,
 						"part": null,
-						"prep_s": 21.6
+						"prep_s": 21.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.999,
 						"fails": null,
 						"part": null,
-						"prep_s": 60.3
+						"prep_s": 60.3,
+						"input": null
 					}
 				},
 				{
@@ -12386,13 +13076,15 @@
 						"ms": 4.58,
 						"fails": null,
 						"part": null,
-						"prep_s": 25.8
+						"prep_s": 25.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.15,
 						"fails": null,
 						"part": null,
-						"prep_s": 60.1
+						"prep_s": 60.1,
+						"input": null
 					}
 				},
 				{
@@ -12429,13 +13121,15 @@
 						"ms": 2.95,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.7
+						"prep_s": 12.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.02,
 						"fails": null,
 						"part": null,
-						"prep_s": 17.2
+						"prep_s": 17.2,
+						"input": null
 					}
 				},
 				{
@@ -12472,13 +13166,15 @@
 						"ms": 5.44,
 						"fails": null,
 						"part": null,
-						"prep_s": 28
+						"prep_s": 28,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 65.6
+						"prep_s": 65.6,
+						"input": null
 					}
 				},
 				{
@@ -12515,13 +13211,15 @@
 						"ms": 3.43,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.7
+						"prep_s": 13.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.962,
 						"fails": null,
 						"part": null,
-						"prep_s": 19.3
+						"prep_s": 19.3,
+						"input": null
 					}
 				},
 				{
@@ -12558,13 +13256,15 @@
 						"ms": 5.43,
 						"fails": null,
 						"part": null,
-						"prep_s": 26.7
+						"prep_s": 26.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.08,
 						"fails": null,
 						"part": null,
-						"prep_s": 64.4
+						"prep_s": 64.4,
+						"input": null
 					}
 				},
 				{
@@ -12601,13 +13301,15 @@
 						"ms": 3.56,
 						"fails": null,
 						"part": null,
-						"prep_s": 14.3
+						"prep_s": 14.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.19,
 						"fails": null,
 						"part": null,
-						"prep_s": 20.1
+						"prep_s": 20.1,
+						"input": null
 					}
 				},
 				{
@@ -12644,13 +13346,15 @@
 						"ms": 3.63,
 						"fails": null,
 						"part": null,
-						"prep_s": 23
+						"prep_s": 23,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.36,
 						"fails": null,
 						"part": null,
-						"prep_s": 63.1
+						"prep_s": 63.1,
+						"input": null
 					}
 				},
 				{
@@ -12687,13 +13391,15 @@
 						"ms": 4.56,
 						"fails": null,
 						"part": null,
-						"prep_s": 24.4
+						"prep_s": 24.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.83,
 						"fails": null,
 						"part": null,
-						"prep_s": 52.5
+						"prep_s": 52.5,
+						"input": null
 					}
 				},
 				{
@@ -12730,13 +13436,15 @@
 						"ms": 3.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.4
+						"prep_s": 13.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.03,
 						"fails": null,
 						"part": null,
-						"prep_s": 20.1
+						"prep_s": 20.1,
+						"input": null
 					}
 				},
 				{
@@ -12773,13 +13481,15 @@
 						"ms": 6.59,
 						"fails": null,
 						"part": null,
-						"prep_s": 31.2
+						"prep_s": 31.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.52,
 						"fails": null,
 						"part": null,
-						"prep_s": 54
+						"prep_s": 54,
+						"input": null
 					}
 				},
 				{
@@ -12816,13 +13526,15 @@
 						"ms": 5.63,
 						"fails": null,
 						"part": null,
-						"prep_s": 31.3
+						"prep_s": 31.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.68,
 						"fails": null,
 						"part": null,
-						"prep_s": 57.5
+						"prep_s": 57.5,
+						"input": null
 					}
 				},
 				{
@@ -12859,13 +13571,15 @@
 						"ms": 5.63,
 						"fails": null,
 						"part": null,
-						"prep_s": 31.2
+						"prep_s": 31.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.65,
 						"fails": null,
 						"part": null,
-						"prep_s": 51.4
+						"prep_s": 51.4,
+						"input": null
 					}
 				},
 				{
@@ -12902,13 +13616,15 @@
 						"ms": 3.74,
 						"fails": null,
 						"part": null,
-						"prep_s": 22.4
+						"prep_s": 22.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 63.3
+						"prep_s": 63.3,
+						"input": null
 					}
 				},
 				{
@@ -12945,13 +13661,15 @@
 						"ms": 4.92,
 						"fails": null,
 						"part": null,
-						"prep_s": 27.8
+						"prep_s": 27.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 55.3
+						"prep_s": 55.3,
+						"input": null
 					}
 				},
 				{
@@ -12988,13 +13706,15 @@
 						"ms": 4.44,
 						"fails": null,
 						"part": null,
-						"prep_s": 15.5
+						"prep_s": 15.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.38,
 						"fails": null,
 						"part": null,
-						"prep_s": 24.8
+						"prep_s": 24.8,
+						"input": null
 					}
 				},
 				{
@@ -13031,13 +13751,15 @@
 						"ms": 4.22,
 						"fails": null,
 						"part": null,
-						"prep_s": 37
+						"prep_s": 37,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.81,
 						"fails": null,
 						"part": null,
-						"prep_s": 42.2
+						"prep_s": 42.2,
+						"input": null
 					}
 				},
 				{
@@ -13074,13 +13796,15 @@
 						"ms": 4.78,
 						"fails": null,
 						"part": null,
-						"prep_s": 15.7
+						"prep_s": 15.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.39,
 						"fails": null,
 						"part": null,
-						"prep_s": 22.4
+						"prep_s": 22.4,
+						"input": null
 					}
 				},
 				{
@@ -13117,13 +13841,15 @@
 						"ms": 6.55,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.8
+						"prep_s": 29.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2,
 						"fails": null,
 						"part": null,
-						"prep_s": 63.6
+						"prep_s": 63.6,
+						"input": null
 					}
 				},
 				{
@@ -13160,13 +13886,15 @@
 						"ms": 6.15,
 						"fails": null,
 						"part": null,
-						"prep_s": 15.3
+						"prep_s": 15.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 21.2
+						"prep_s": 21.2,
+						"input": null
 					}
 				},
 				{
@@ -13203,13 +13931,15 @@
 						"ms": 6.79,
 						"fails": null,
 						"part": null,
-						"prep_s": 36.4
+						"prep_s": 36.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.49,
 						"fails": null,
 						"part": null,
-						"prep_s": 54.6
+						"prep_s": 54.6,
+						"input": null
 					}
 				},
 				{
@@ -13246,13 +13976,15 @@
 						"ms": 6.73,
 						"fails": null,
 						"part": null,
-						"prep_s": 39.1
+						"prep_s": 39.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.54,
 						"fails": null,
 						"part": null,
-						"prep_s": 58.2
+						"prep_s": 58.2,
+						"input": null
 					}
 				},
 				{
@@ -13289,13 +14021,15 @@
 						"ms": 5.35,
 						"fails": null,
 						"part": null,
-						"prep_s": 31.5
+						"prep_s": 31.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.42,
 						"fails": null,
 						"part": null,
-						"prep_s": 43.7
+						"prep_s": 43.7,
+						"input": null
 					}
 				},
 				{
@@ -13332,13 +14066,15 @@
 						"ms": 5.32,
 						"fails": null,
 						"part": null,
-						"prep_s": 28.7
+						"prep_s": 28.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.87,
 						"fails": null,
 						"part": null,
-						"prep_s": 65.7
+						"prep_s": 65.7,
+						"input": null
 					}
 				},
 				{
@@ -13375,13 +14111,15 @@
 						"ms": 6.86,
 						"fails": null,
 						"part": null,
-						"prep_s": 32.1
+						"prep_s": 32.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 72.4
+						"prep_s": 72.4,
+						"input": null
 					}
 				},
 				{
@@ -13418,13 +14156,15 @@
 						"ms": 5.82,
 						"fails": null,
 						"part": null,
-						"prep_s": 28.3
+						"prep_s": 28.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.62,
 						"fails": null,
 						"part": null,
-						"prep_s": 44.2
+						"prep_s": 44.2,
+						"input": null
 					}
 				},
 				{
@@ -13461,13 +14201,15 @@
 						"ms": 10.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 17.2
+						"prep_s": 17.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.59,
 						"fails": null,
 						"part": null,
-						"prep_s": 25
+						"prep_s": 25,
+						"input": null
 					}
 				},
 				{
@@ -13504,13 +14246,15 @@
 						"ms": 5.62,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.6
+						"prep_s": 29.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.45,
 						"fails": null,
 						"part": null,
-						"prep_s": 56
+						"prep_s": 56,
+						"input": null
 					}
 				},
 				{
@@ -13547,13 +14291,15 @@
 						"ms": 7.99,
 						"fails": null,
 						"part": null,
-						"prep_s": 49.8
+						"prep_s": 49.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.39,
 						"fails": null,
 						"part": null,
-						"prep_s": 58.1
+						"prep_s": 58.1,
+						"input": null
 					}
 				},
 				{
@@ -13590,13 +14336,15 @@
 						"ms": 7.91,
 						"fails": null,
 						"part": null,
-						"prep_s": 45.7
+						"prep_s": 45.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.19,
 						"fails": null,
 						"part": null,
-						"prep_s": 58.7
+						"prep_s": 58.7,
+						"input": null
 					}
 				},
 				{
@@ -13633,13 +14381,15 @@
 						"ms": 7.29,
 						"fails": null,
 						"part": null,
-						"prep_s": 41.6
+						"prep_s": 41.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.32,
 						"fails": null,
 						"part": null,
-						"prep_s": 48.3
+						"prep_s": 48.3,
+						"input": null
 					}
 				},
 				{
@@ -13676,13 +14426,15 @@
 						"ms": 7.08,
 						"fails": null,
 						"part": null,
-						"prep_s": 31.5
+						"prep_s": 31.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 68.5
+						"prep_s": 68.5,
+						"input": null
 					}
 				},
 				{
@@ -13719,13 +14471,15 @@
 						"ms": 11.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 15.8
+						"prep_s": 15.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 5.28,
 						"fails": null,
 						"part": null,
-						"prep_s": 24.1
+						"prep_s": 24.1,
+						"input": null
 					}
 				},
 				{
@@ -13762,13 +14516,15 @@
 						"ms": 11.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 18.6
+						"prep_s": 18.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 6.17,
 						"fails": null,
 						"part": null,
-						"prep_s": 27.8
+						"prep_s": 27.8,
+						"input": null
 					}
 				},
 				{
@@ -13805,13 +14561,15 @@
 						"ms": 10.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 44.2
+						"prep_s": 44.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 5.23,
 						"fails": null,
 						"part": null,
-						"prep_s": 54.6
+						"prep_s": 54.6,
+						"input": null
 					}
 				},
 				{
@@ -13848,13 +14606,15 @@
 						"ms": 10.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 30.5
+						"prep_s": 30.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 6.58,
 						"fails": null,
 						"part": null,
-						"prep_s": 57.5
+						"prep_s": 57.5,
+						"input": null
 					}
 				},
 				{
@@ -13891,13 +14651,15 @@
 						"ms": 11,
 						"fails": null,
 						"part": null,
-						"prep_s": 48.8
+						"prep_s": 48.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 5.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 66.5
+						"prep_s": 66.5,
+						"input": null
 					}
 				},
 				{
@@ -13934,13 +14696,15 @@
 						"ms": 11,
 						"fails": null,
 						"part": null,
-						"prep_s": 47.7
+						"prep_s": 47.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 5.64,
 						"fails": null,
 						"part": null,
-						"prep_s": 107
+						"prep_s": 107,
+						"input": null
 					}
 				},
 				{
@@ -13977,13 +14741,15 @@
 						"ms": 9.27,
 						"fails": null,
 						"part": null,
-						"prep_s": 21.7
+						"prep_s": 21.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.4
+						"prep_s": 33.4,
+						"input": null
 					}
 				},
 				{
@@ -14020,13 +14786,15 @@
 						"ms": 10.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 35.3
+						"prep_s": 35.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 5.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 92.5
+						"prep_s": 92.5,
+						"input": null
 					}
 				},
 				{
@@ -14063,13 +14831,15 @@
 						"ms": 14.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 17.7
+						"prep_s": 17.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 6.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 35
+						"prep_s": 35,
+						"input": null
 					}
 				},
 				{
@@ -14106,13 +14876,15 @@
 						"ms": 16.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 44.6
+						"prep_s": 44.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 8.62,
 						"fails": null,
 						"part": null,
-						"prep_s": 69.2
+						"prep_s": 69.2,
+						"input": null
 					}
 				},
 				{
@@ -14149,13 +14921,15 @@
 						"ms": 18.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 26
+						"prep_s": 26,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 5.35,
 						"fails": null,
 						"part": "backbone + FPN",
-						"prep_s": 15.6
+						"prep_s": 15.6,
+						"input": null
 					}
 				},
 				{
@@ -14192,13 +14966,15 @@
 						"ms": 21.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.3
+						"prep_s": 29.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 5.34,
 						"fails": null,
 						"part": "backbone + FPN",
-						"prep_s": 18.3
+						"prep_s": 18.3,
+						"input": null
 					}
 				},
 				{
@@ -14235,13 +15011,15 @@
 						"ms": 28.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.6
+						"prep_s": 10.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 18.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 25.9
+						"prep_s": 25.9,
+						"input": null
 					}
 				},
 				{
@@ -14278,13 +15056,15 @@
 						"ms": 111,
 						"fails": null,
 						"part": null,
-						"prep_s": 72.5
+						"prep_s": 72.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 116,
 						"fails": null,
 						"part": null,
-						"prep_s": 104
+						"prep_s": 104,
+						"input": null
 					}
 				},
 				{
@@ -14321,13 +15101,15 @@
 						"ms": 111,
 						"fails": null,
 						"part": null,
-						"prep_s": 71.2
+						"prep_s": 71.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 116,
 						"fails": null,
 						"part": null,
-						"prep_s": 104
+						"prep_s": 104,
+						"input": null
 					}
 				},
 				{
@@ -14364,13 +15146,15 @@
 						"ms": 131,
 						"fails": null,
 						"part": null,
-						"prep_s": 98.4
+						"prep_s": 98.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 159,
 						"fails": null,
 						"part": null,
-						"prep_s": 130
+						"prep_s": 130,
+						"input": null
 					}
 				},
 				{
@@ -14407,13 +15191,15 @@
 						"ms": 132,
 						"fails": null,
 						"part": null,
-						"prep_s": 105
+						"prep_s": 105,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 158,
 						"fails": null,
 						"part": null,
-						"prep_s": 125
+						"prep_s": 125,
+						"input": null
 					}
 				},
 				{
@@ -14450,13 +15236,15 @@
 						"ms": 141,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.4
+						"prep_s": 12.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 95.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.8
+						"prep_s": 33.8,
+						"input": null
 					}
 				}
 			]
@@ -14515,13 +15303,15 @@
 						"ms": 1.54,
 						"fails": null,
 						"part": null,
-						"prep_s": 18
+						"prep_s": 18,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.67,
 						"fails": null,
 						"part": null,
-						"prep_s": 102
+						"prep_s": 102,
+						"input": null
 					}
 				},
 				{
@@ -14558,13 +15348,15 @@
 						"ms": 8.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 19.9
+						"prep_s": 19.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.67,
 						"fails": null,
 						"part": null,
-						"prep_s": 114
+						"prep_s": 114,
+						"input": null
 					}
 				},
 				{
@@ -14601,13 +15393,15 @@
 						"ms": 115,
 						"fails": null,
 						"part": null,
-						"prep_s": 75
+						"prep_s": 75,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.68,
 						"fails": null,
 						"part": null,
-						"prep_s": 156
+						"prep_s": 156,
+						"input": null
 					}
 				},
 				{
@@ -14644,13 +15438,15 @@
 						"ms": 277,
 						"fails": null,
 						"part": null,
-						"prep_s": 105
+						"prep_s": 105,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 25.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 40.6
+						"prep_s": 40.6,
+						"input": null
 					}
 				}
 			]
@@ -14709,13 +15505,15 @@
 						"ms": 1.65,
 						"fails": null,
 						"part": null,
-						"prep_s": 7.92
+						"prep_s": 7.92,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.68,
 						"fails": null,
 						"part": "network",
-						"prep_s": 13.4
+						"prep_s": 13.4,
+						"input": null
 					}
 				},
 				{
@@ -14752,13 +15550,15 @@
 						"ms": 1.79,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.4
+						"prep_s": 8.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.794,
 						"fails": null,
 						"part": "network",
-						"prep_s": 12.1
+						"prep_s": 12.1,
+						"input": null
 					}
 				},
 				{
@@ -14795,13 +15595,15 @@
 						"ms": 4.07,
 						"fails": null,
 						"part": null,
-						"prep_s": 16.4
+						"prep_s": 16.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.866,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 15.9
+						"prep_s": 15.9,
+						"input": null
 					}
 				},
 				{
@@ -14838,13 +15640,15 @@
 						"ms": 3.63,
 						"fails": null,
 						"part": null,
-						"prep_s": 17.4
+						"prep_s": 17.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.94,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 16.1
+						"prep_s": 16.1,
+						"input": null
 					}
 				},
 				{
@@ -14881,13 +15685,15 @@
 						"ms": 2.16,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.87
+						"prep_s": 8.87,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.982,
 						"fails": null,
 						"part": "network",
-						"prep_s": 53.5
+						"prep_s": 53.5,
+						"input": null
 					}
 				},
 				{
@@ -14924,13 +15730,15 @@
 						"ms": 1.94,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.5
+						"prep_s": 13.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.871,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 17.2
+						"prep_s": 17.2,
+						"input": null
 					}
 				},
 				{
@@ -14967,13 +15775,15 @@
 						"ms": 6.68,
 						"fails": null,
 						"part": null,
-						"prep_s": 20.7
+						"prep_s": 20.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.886,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 36.8
+						"prep_s": 36.8,
+						"input": null
 					}
 				},
 				{
@@ -15010,13 +15820,15 @@
 						"ms": 2.11,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.7
+						"prep_s": 11.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.07,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 16.6
+						"prep_s": 16.6,
+						"input": null
 					}
 				},
 				{
@@ -15053,13 +15865,15 @@
 						"ms": 2.07,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.5
+						"prep_s": 11.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.06,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 16.5
+						"prep_s": 16.5,
+						"input": null
 					}
 				},
 				{
@@ -15096,13 +15910,15 @@
 						"ms": 2.27,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.8
+						"prep_s": 11.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.17,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 16.7
+						"prep_s": 16.7,
+						"input": null
 					}
 				},
 				{
@@ -15139,13 +15955,15 @@
 						"ms": 2.23,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.5
+						"prep_s": 11.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.04,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": null
+						"prep_s": null,
+						"input": null
 					}
 				},
 				{
@@ -15182,13 +16000,15 @@
 						"ms": 2.69,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.9
+						"prep_s": 11.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.28,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 16.9
+						"prep_s": 16.9,
+						"input": null
 					}
 				},
 				{
@@ -15225,13 +16045,15 @@
 						"ms": 6.74,
 						"fails": null,
 						"part": null,
-						"prep_s": 21.1
+						"prep_s": 21.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.21,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 36.7
+						"prep_s": 36.7,
+						"input": null
 					}
 				},
 				{
@@ -15268,13 +16090,15 @@
 						"ms": 3.42,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.7
+						"prep_s": 12.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.02,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 17.8
+						"prep_s": 17.8,
+						"input": null
 					}
 				},
 				{
@@ -15311,13 +16135,15 @@
 						"ms": 3.44,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.9
+						"prep_s": 12.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.02,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 18
+						"prep_s": 18,
+						"input": null
 					}
 				},
 				{
@@ -15354,13 +16180,15 @@
 						"ms": 3.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.9
+						"prep_s": 12.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.13,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 18.9
+						"prep_s": 18.9,
+						"input": null
 					}
 				},
 				{
@@ -15397,13 +16225,15 @@
 						"ms": 4.54,
 						"fails": null,
 						"part": null,
-						"prep_s": 13
+						"prep_s": 13,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.57,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 18.2
+						"prep_s": 18.2,
+						"input": null
 					}
 				},
 				{
@@ -15440,13 +16270,15 @@
 						"ms": 4.51,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.9
+						"prep_s": 12.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.58,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 18.3
+						"prep_s": 18.3,
+						"input": null
 					}
 				},
 				{
@@ -15483,13 +16315,15 @@
 						"ms": 5.34,
 						"fails": null,
 						"part": null,
-						"prep_s": 14.3
+						"prep_s": 14.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.2,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 19.6
+						"prep_s": 19.6,
+						"input": null
 					}
 				},
 				{
@@ -15526,13 +16360,15 @@
 						"ms": 5.32,
 						"fails": null,
 						"part": null,
-						"prep_s": 14.2
+						"prep_s": 14.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.2,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 19.4
+						"prep_s": 19.4,
+						"input": null
 					}
 				},
 				{
@@ -15569,13 +16405,15 @@
 						"ms": 4.79,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.8
+						"prep_s": 12.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.67,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 18.4
+						"prep_s": 18.4,
+						"input": null
 					}
 				},
 				{
@@ -15612,13 +16450,15 @@
 						"ms": 7.54,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.6
+						"prep_s": 10.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.39,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 37.5
+						"prep_s": 37.5,
+						"input": null
 					}
 				},
 				{
@@ -15655,13 +16495,15 @@
 						"ms": 5.75,
 						"fails": null,
 						"part": null,
-						"prep_s": 14.8
+						"prep_s": 14.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.33,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 20
+						"prep_s": 20,
+						"input": null
 					}
 				},
 				{
@@ -15698,13 +16540,15 @@
 						"ms": 4.99,
 						"fails": null,
 						"part": null,
-						"prep_s": 18
+						"prep_s": 18,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.03,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 39.4
+						"prep_s": 39.4,
+						"input": null
 					}
 				},
 				{
@@ -15741,13 +16585,15 @@
 						"ms": 6.23,
 						"fails": null,
 						"part": null,
-						"prep_s": 18.7
+						"prep_s": 18.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.34,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 23.1
+						"prep_s": 23.1,
+						"input": null
 					}
 				},
 				{
@@ -15784,13 +16630,15 @@
 						"ms": 7.07,
 						"fails": null,
 						"part": null,
-						"prep_s": 18.9
+						"prep_s": 18.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.9,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 39.6
+						"prep_s": 39.6,
+						"input": null
 					}
 				},
 				{
@@ -15827,13 +16675,15 @@
 						"ms": 7.82,
 						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": null,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.28,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 67.2
+						"prep_s": 67.2,
+						"input": null
 					}
 				},
 				{
@@ -15870,13 +16720,15 @@
 						"ms": 7.09,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.6
+						"prep_s": 13.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.33,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 18.6
+						"prep_s": 18.6,
+						"input": null
 					}
 				},
 				{
@@ -15913,13 +16765,15 @@
 						"ms": 7.12,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.7
+						"prep_s": 13.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.34,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 18.9
+						"prep_s": 18.9,
+						"input": null
 					}
 				},
 				{
@@ -15956,13 +16810,15 @@
 						"ms": 9.94,
 						"fails": null,
 						"part": null,
-						"prep_s": 21.1
+						"prep_s": 21.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 5.18,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 25.5
+						"prep_s": 25.5,
+						"input": null
 					}
 				},
 				{
@@ -15999,13 +16855,15 @@
 						"ms": 9.34,
 						"fails": null,
 						"part": null,
-						"prep_s": 18.8
+						"prep_s": 18.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 5.17,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 24.9
+						"prep_s": 24.9,
+						"input": null
 					}
 				},
 				{
@@ -16042,13 +16900,15 @@
 						"ms": 10.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 15
+						"prep_s": 15,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 7.08,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 20.3
+						"prep_s": 20.3,
+						"input": null
 					}
 				},
 				{
@@ -16085,13 +16945,15 @@
 						"ms": 10.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 15.1
+						"prep_s": 15.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 7.08,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 20.6
+						"prep_s": 20.6,
+						"input": null
 					}
 				},
 				{
@@ -16128,13 +16990,15 @@
 						"ms": 16.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 9.56
+						"prep_s": 9.56,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 9.1,
 						"fails": null,
 						"part": "network",
-						"prep_s": 20.4
+						"prep_s": 20.4,
+						"input": null
 					}
 				},
 				{
@@ -16171,13 +17035,15 @@
 						"ms": 16.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.6
+						"prep_s": 10.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 8.87,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 35
+						"prep_s": 35,
+						"input": null
 					}
 				},
 				{
@@ -16214,13 +17080,15 @@
 						"ms": 16.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.5
+						"prep_s": 10.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 8.88,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 35.8
+						"prep_s": 35.8,
+						"input": null
 					}
 				},
 				{
@@ -16257,13 +17125,15 @@
 						"ms": 16,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.8
+						"prep_s": 11.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 9.36,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 35
+						"prep_s": 35,
+						"input": null
 					}
 				},
 				{
@@ -16300,13 +17170,15 @@
 						"ms": 11.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 14.9
+						"prep_s": 14.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 7.46,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 20.6
+						"prep_s": 20.6,
+						"input": null
 					}
 				},
 				{
@@ -16343,13 +17215,15 @@
 						"ms": 15.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 20.4
+						"prep_s": 20.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 8.47,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 27
+						"prep_s": 27,
+						"input": null
 					}
 				},
 				{
@@ -16386,13 +17260,15 @@
 						"ms": 21.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 21.3
+						"prep_s": 21.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 9.46,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 26.9
+						"prep_s": 26.9,
+						"input": null
 					}
 				},
 				{
@@ -16429,13 +17305,15 @@
 						"ms": 21.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 17.4
+						"prep_s": 17.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 13.3,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 23
+						"prep_s": 23,
+						"input": null
 					}
 				},
 				{
@@ -16472,13 +17350,15 @@
 						"ms": 19.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 21.5
+						"prep_s": 21.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 10.7,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 26.3
+						"prep_s": 26.3,
+						"input": null
 					}
 				},
 				{
@@ -16515,13 +17395,15 @@
 						"ms": 19.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 19.8
+						"prep_s": 19.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 11.2,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 26.8
+						"prep_s": 26.8,
+						"input": null
 					}
 				},
 				{
@@ -16558,13 +17440,15 @@
 						"ms": 46.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 17.9
+						"prep_s": 17.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 29.3,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 39
+						"prep_s": 39,
+						"input": null
 					}
 				},
 				{
@@ -16601,13 +17485,15 @@
 						"ms": 46,
 						"fails": null,
 						"part": null,
-						"prep_s": 22.6
+						"prep_s": 22.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 22.3,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 28.3
+						"prep_s": 28.3,
+						"input": null
 					}
 				},
 				{
@@ -16644,13 +17530,15 @@
 						"ms": 35.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 31.1
+						"prep_s": 31.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 19.3,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 29.8
+						"prep_s": 29.8,
+						"input": null
 					}
 				},
 				{
@@ -16687,13 +17575,15 @@
 						"ms": 92.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 21.2
+						"prep_s": 21.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 58.7,
 						"fails": null,
 						"part": "network on person crops",
-						"prep_s": 47.3
+						"prep_s": 47.3,
+						"input": null
 					}
 				}
 			]
@@ -16752,13 +17642,15 @@
 						"ms": 2.12,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.45
+						"prep_s": 8.45,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.426,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.1
+						"prep_s": 33.1,
+						"input": null
 					}
 				},
 				{
@@ -16795,13 +17687,15 @@
 						"ms": 2.29,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.89
+						"prep_s": 8.89,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.432,
 						"fails": null,
 						"part": null,
-						"prep_s": 36.1
+						"prep_s": 36.1,
+						"input": null
 					}
 				},
 				{
@@ -16838,13 +17732,15 @@
 						"ms": 3.24,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.2
+						"prep_s": 13.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.564,
 						"fails": null,
 						"part": null,
-						"prep_s": 25
+						"prep_s": 25,
+						"input": null
 					}
 				},
 				{
@@ -16881,13 +17777,15 @@
 						"ms": 2.02,
 						"fails": null,
 						"part": null,
-						"prep_s": 9.99
+						"prep_s": 9.99,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.601,
 						"fails": null,
 						"part": null,
-						"prep_s": 22.9
+						"prep_s": 22.9,
+						"input": null
 					}
 				},
 				{
@@ -16924,13 +17822,15 @@
 						"ms": 2.19,
 						"fails": null,
 						"part": null,
-						"prep_s": 6.11
+						"prep_s": 6.11,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.614,
 						"fails": null,
 						"part": null,
-						"prep_s": 32.1
+						"prep_s": 32.1,
+						"input": null
 					}
 				},
 				{
@@ -16967,13 +17867,15 @@
 						"ms": 2.67,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.67
+						"prep_s": 8.67,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.58,
 						"fails": null,
 						"part": null,
-						"prep_s": 35.3
+						"prep_s": 35.3,
+						"input": null
 					}
 				},
 				{
@@ -17010,13 +17912,15 @@
 						"ms": 2.39,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.75
+						"prep_s": 8.75,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.581,
 						"fails": null,
 						"part": null,
-						"prep_s": 36.7
+						"prep_s": 36.7,
+						"input": null
 					}
 				},
 				{
@@ -17053,13 +17957,15 @@
 						"ms": 2.08,
 						"fails": null,
 						"part": null,
-						"prep_s": 12
+						"prep_s": 12,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.726,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.9
+						"prep_s": 33.9,
+						"input": null
 					}
 				},
 				{
@@ -17096,13 +18002,15 @@
 						"ms": 1.96,
 						"fails": null,
 						"part": null,
-						"prep_s": 7.76
+						"prep_s": 7.76,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 0.681,
 						"fails": null,
 						"part": null,
-						"prep_s": 22.8
+						"prep_s": 22.8,
+						"input": null
 					}
 				},
 				{
@@ -17139,13 +18047,15 @@
 						"ms": 2.41,
 						"fails": null,
 						"part": null,
-						"prep_s": 6.49
+						"prep_s": 6.49,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.12,
 						"fails": null,
 						"part": null,
-						"prep_s": 24.3
+						"prep_s": 24.3,
+						"input": null
 					}
 				},
 				{
@@ -17182,13 +18092,15 @@
 						"ms": 2.39,
 						"fails": null,
 						"part": null,
-						"prep_s": 6.37
+						"prep_s": 6.37,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.11,
 						"fails": null,
 						"part": null,
-						"prep_s": 14.6
+						"prep_s": 14.6,
+						"input": null
 					}
 				},
 				{
@@ -17225,13 +18137,15 @@
 						"ms": 2.85,
 						"fails": null,
 						"part": null,
-						"prep_s": 16.4
+						"prep_s": 16.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.14,
 						"fails": null,
 						"part": null,
-						"prep_s": 25
+						"prep_s": 25,
+						"input": null
 					}
 				},
 				{
@@ -17268,13 +18182,15 @@
 						"ms": 7.33,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.29
+						"prep_s": 8.29,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.19,
 						"fails": null,
 						"part": null,
-						"prep_s": 37.4
+						"prep_s": 37.4,
+						"input": null
 					}
 				},
 				{
@@ -17311,13 +18227,15 @@
 						"ms": 2.67,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.67
+						"prep_s": 8.67,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 35.1
+						"prep_s": 35.1,
+						"input": null
 					}
 				},
 				{
@@ -17354,13 +18272,15 @@
 						"ms": 2.53,
 						"fails": null,
 						"part": null,
-						"prep_s": 6.89
+						"prep_s": 6.89,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.13,
 						"fails": null,
 						"part": null,
-						"prep_s": 24.3
+						"prep_s": 24.3,
+						"input": null
 					}
 				},
 				{
@@ -17397,13 +18317,15 @@
 						"ms": 2.75,
 						"fails": null,
 						"part": null,
-						"prep_s": 6.85
+						"prep_s": 6.85,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.14,
 						"fails": null,
 						"part": null,
-						"prep_s": 24.3
+						"prep_s": 24.3,
+						"input": null
 					}
 				},
 				{
@@ -17440,13 +18362,15 @@
 						"ms": 2.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 8.71
+						"prep_s": 8.71,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.17,
 						"fails": null,
 						"part": null,
-						"prep_s": 25.8
+						"prep_s": 25.8,
+						"input": null
 					}
 				},
 				{
@@ -17483,13 +18407,15 @@
 						"ms": 2.18,
 						"fails": null,
 						"part": null,
-						"prep_s": 9.18
+						"prep_s": 9.18,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.33,
 						"fails": null,
 						"part": null,
-						"prep_s": 41.5
+						"prep_s": 41.5,
+						"input": null
 					}
 				},
 				{
@@ -17526,13 +18452,15 @@
 						"ms": 2.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 9.52
+						"prep_s": 9.52,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 25.2
+						"prep_s": 25.2,
+						"input": null
 					}
 				},
 				{
@@ -17569,13 +18497,15 @@
 						"ms": 2.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 6.12
+						"prep_s": 6.12,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.33,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.2
+						"prep_s": 29.2,
+						"input": null
 					}
 				},
 				{
@@ -17612,13 +18542,15 @@
 						"ms": 3.36,
 						"fails": null,
 						"part": null,
-						"prep_s": 9.51
+						"prep_s": 9.51,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.16,
 						"fails": null,
 						"part": null,
-						"prep_s": 35.1
+						"prep_s": 35.1,
+						"input": null
 					}
 				},
 				{
@@ -17655,13 +18587,15 @@
 						"ms": 3.21,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.2
+						"prep_s": 10.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.51,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.9
+						"prep_s": 29.9,
+						"input": null
 					}
 				},
 				{
@@ -17698,13 +18632,15 @@
 						"ms": 3.41,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.6
+						"prep_s": 10.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.17,
 						"fails": null,
 						"part": null,
-						"prep_s": 25.9
+						"prep_s": 25.9,
+						"input": null
 					}
 				},
 				{
@@ -17741,13 +18677,15 @@
 						"ms": 3.41,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.4
+						"prep_s": 11.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1.45,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.6
+						"prep_s": 29.6,
+						"input": null
 					}
 				},
 				{
@@ -17784,13 +18722,15 @@
 						"ms": 3.34,
 						"fails": null,
 						"part": null,
-						"prep_s": 9.87
+						"prep_s": 9.87,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 46.7
+						"prep_s": 46.7,
+						"input": null
 					}
 				},
 				{
@@ -17827,13 +18767,15 @@
 						"ms": 6.88,
 						"fails": null,
 						"part": null,
-						"prep_s": 25.9
+						"prep_s": 25.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.98,
 						"fails": null,
 						"part": null,
-						"prep_s": 34.4
+						"prep_s": 34.4,
+						"input": null
 					}
 				},
 				{
@@ -17870,13 +18812,15 @@
 						"ms": 11.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.3
+						"prep_s": 11.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.06,
 						"fails": null,
 						"part": null,
-						"prep_s": 41.8
+						"prep_s": 41.8,
+						"input": null
 					}
 				},
 				{
@@ -17913,13 +18857,15 @@
 						"ms": 5.38,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.1
+						"prep_s": 11.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.91,
 						"fails": null,
 						"part": null,
-						"prep_s": 28.2
+						"prep_s": 28.2,
+						"input": null
 					}
 				},
 				{
@@ -17956,13 +18902,15 @@
 						"ms": 5.15,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.8
+						"prep_s": 10.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.93,
 						"fails": null,
 						"part": null,
-						"prep_s": 31.7
+						"prep_s": 31.7,
+						"input": null
 					}
 				},
 				{
@@ -17999,13 +18947,15 @@
 						"ms": 4.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.3
+						"prep_s": 11.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 30
+						"prep_s": 30,
+						"input": null
 					}
 				},
 				{
@@ -18042,13 +18992,15 @@
 						"ms": 14.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.5
+						"prep_s": 11.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.75,
 						"fails": null,
 						"part": null,
-						"prep_s": 49
+						"prep_s": 49,
+						"input": null
 					}
 				},
 				{
@@ -18085,13 +19037,15 @@
 						"ms": 6.62,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.9
+						"prep_s": 12.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 30
+						"prep_s": 30,
+						"input": null
 					}
 				},
 				{
@@ -18128,13 +19082,15 @@
 						"ms": 7.02,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.2
+						"prep_s": 13.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.61,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.8
+						"prep_s": 29.8,
+						"input": null
 					}
 				},
 				{
@@ -18171,13 +19127,15 @@
 						"ms": 6.71,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.3
+						"prep_s": 12.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.77,
 						"fails": null,
 						"part": null,
-						"prep_s": 34.7
+						"prep_s": 34.7,
+						"input": null
 					}
 				},
 				{
@@ -18214,13 +19172,15 @@
 						"ms": 6.98,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.2
+						"prep_s": 12.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.79,
 						"fails": null,
 						"part": null,
-						"prep_s": 32.4
+						"prep_s": 32.4,
+						"input": null
 					}
 				},
 				{
@@ -18257,13 +19217,15 @@
 						"ms": 6.04,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.4
+						"prep_s": 12.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.28,
 						"fails": null,
 						"part": null,
-						"prep_s": 47.9
+						"prep_s": 47.9,
+						"input": null
 					}
 				},
 				{
@@ -18300,13 +19262,15 @@
 						"ms": 6.17,
 						"fails": null,
 						"part": null,
-						"prep_s": 9.55
+						"prep_s": 9.55,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.27,
 						"fails": null,
 						"part": null,
-						"prep_s": 42
+						"prep_s": 42,
+						"input": null
 					}
 				},
 				{
@@ -18343,13 +19307,15 @@
 						"ms": 6.03,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.2
+						"prep_s": 13.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.25,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.5
+						"prep_s": 33.5,
+						"input": null
 					}
 				},
 				{
@@ -18386,13 +19352,15 @@
 						"ms": 6.36,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.7
+						"prep_s": 10.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.25,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.1
+						"prep_s": 33.1,
+						"input": null
 					}
 				},
 				{
@@ -18429,13 +19397,15 @@
 						"ms": 6.17,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.2
+						"prep_s": 10.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.14,
 						"fails": null,
 						"part": null,
-						"prep_s": 23
+						"prep_s": 23,
+						"input": null
 					}
 				},
 				{
@@ -18472,13 +19442,15 @@
 						"ms": 6.24,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.5
+						"prep_s": 10.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.19,
 						"fails": null,
 						"part": null,
-						"prep_s": 32.1
+						"prep_s": 32.1,
+						"input": null
 					}
 				},
 				{
@@ -18515,13 +19487,15 @@
 						"ms": 6.16,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.4
+						"prep_s": 11.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.14,
 						"fails": null,
 						"part": null,
-						"prep_s": 26.6
+						"prep_s": 26.6,
+						"input": null
 					}
 				},
 				{
@@ -18558,13 +19532,15 @@
 						"ms": 6.19,
 						"fails": null,
 						"part": null,
-						"prep_s": 10.4
+						"prep_s": 10.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.19,
 						"fails": null,
 						"part": null,
-						"prep_s": 32
+						"prep_s": 32,
+						"input": null
 					}
 				},
 				{
@@ -18601,13 +19577,15 @@
 						"ms": 6.59,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.7
+						"prep_s": 13.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.35,
 						"fails": null,
 						"part": null,
-						"prep_s": 53.4
+						"prep_s": 53.4,
+						"input": null
 					}
 				},
 				{
@@ -18644,13 +19622,15 @@
 						"ms": 6.53,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.9
+						"prep_s": 13.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.34,
 						"fails": null,
 						"part": null,
-						"prep_s": 50.1
+						"prep_s": 50.1,
+						"input": null
 					}
 				},
 				{
@@ -18687,13 +19667,15 @@
 						"ms": 17.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.9
+						"prep_s": 12.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 6.64,
 						"fails": null,
 						"part": null,
-						"prep_s": 51.2
+						"prep_s": 51.2,
+						"input": null
 					}
 				},
 				{
@@ -18730,13 +19712,15 @@
 						"ms": 18.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 14.7
+						"prep_s": 14.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 6.62,
 						"fails": null,
 						"part": null,
-						"prep_s": 44.7
+						"prep_s": 44.7,
+						"input": null
 					}
 				},
 				{
@@ -18773,13 +19757,15 @@
 						"ms": 11.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.6
+						"prep_s": 13.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 7.85,
 						"fails": null,
 						"part": null,
-						"prep_s": 58.9
+						"prep_s": 58.9,
+						"input": null
 					}
 				},
 				{
@@ -18816,13 +19802,15 @@
 						"ms": 11.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 14.3
+						"prep_s": 14.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 7.84,
 						"fails": null,
 						"part": null,
-						"prep_s": 40.6
+						"prep_s": 40.6,
+						"input": null
 					}
 				},
 				{
@@ -18859,13 +19847,15 @@
 						"ms": 11.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 13
+						"prep_s": 13,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 7.76,
 						"fails": null,
 						"part": null,
-						"prep_s": 36.3
+						"prep_s": 36.3,
+						"input": null
 					}
 				},
 				{
@@ -18902,13 +19892,15 @@
 						"ms": 13.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.7
+						"prep_s": 29.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 7.86,
 						"fails": null,
 						"part": null,
-						"prep_s": 99.2
+						"prep_s": 99.2,
+						"input": null
 					}
 				},
 				{
@@ -18945,13 +19937,15 @@
 						"ms": 25.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 16.5
+						"prep_s": 16.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 10.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 57.1
+						"prep_s": 57.1,
+						"input": null
 					}
 				},
 				{
@@ -18988,13 +19982,15 @@
 						"ms": 16.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 19.3
+						"prep_s": 19.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 10.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 54.1
+						"prep_s": 54.1,
+						"input": null
 					}
 				},
 				{
@@ -19031,13 +20027,15 @@
 						"ms": 15.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 17.9
+						"prep_s": 17.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 9.99,
 						"fails": null,
 						"part": null,
-						"prep_s": 51.2
+						"prep_s": 51.2,
+						"input": null
 					}
 				},
 				{
@@ -19074,13 +20072,15 @@
 						"ms": 18.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 15.4
+						"prep_s": 15.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 12,
 						"fails": null,
 						"part": null,
-						"prep_s": 56.9
+						"prep_s": 56.9,
+						"input": null
 					}
 				},
 				{
@@ -19117,13 +20117,15 @@
 						"ms": 18.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 19
+						"prep_s": 19,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 12,
 						"fails": null,
 						"part": null,
-						"prep_s": 46.5
+						"prep_s": 46.5,
+						"input": null
 					}
 				},
 				{
@@ -19160,13 +20162,15 @@
 						"ms": 24.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 28.3
+						"prep_s": 28.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 14.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 126
+						"prep_s": 126,
+						"input": null
 					}
 				},
 				{
@@ -19203,13 +20207,15 @@
 						"ms": 24.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.9
+						"prep_s": 29.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 15,
 						"fails": null,
 						"part": null,
-						"prep_s": 106
+						"prep_s": 106,
+						"input": null
 					}
 				}
 			]
@@ -19268,13 +20274,15 @@
 						"ms": 3.89,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.8
+						"prep_s": 11.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2.73,
 						"fails": null,
 						"part": null,
-						"prep_s": 46.4
+						"prep_s": 46.4,
+						"input": null
 					}
 				},
 				{
@@ -19311,13 +20319,15 @@
 						"ms": 4.27,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.2
+						"prep_s": 13.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.21,
 						"fails": null,
 						"part": null,
-						"prep_s": 51.1
+						"prep_s": 51.1,
+						"input": null
 					}
 				}
 			]
@@ -19376,13 +20386,15 @@
 						"ms": 25.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 16.5
+						"prep_s": 16.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 12,
 						"fails": null,
 						"part": null,
-						"prep_s": 116
+						"prep_s": 116,
+						"input": null
 					}
 				},
 				{
@@ -19419,13 +20431,15 @@
 						"ms": 73.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 28.4
+						"prep_s": 28.4,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 109,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 42.9,
+						"input": "1920x1440"
 					}
 				}
 			]
@@ -19484,13 +20498,15 @@
 						"ms": 175,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.4
+						"prep_s": 29.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 51,
 						"fails": null,
 						"part": null,
-						"prep_s": 82.1
+						"prep_s": 82.1,
+						"input": null
 					}
 				},
 				{
@@ -19527,13 +20543,15 @@
 						"ms": 70.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 153
+						"prep_s": 153,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 75.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 217
+						"prep_s": 217,
+						"input": null
 					}
 				},
 				{
@@ -19570,13 +20588,15 @@
 						"ms": 82.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 80
+						"prep_s": 80,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 86.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 224
+						"prep_s": 224,
+						"input": null
 					}
 				},
 				{
@@ -19613,13 +20633,15 @@
 						"ms": 115,
 						"fails": null,
 						"part": null,
-						"prep_s": 102
+						"prep_s": 102,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 106,
 						"fails": null,
 						"part": null,
-						"prep_s": 241
+						"prep_s": 241,
+						"input": null
 					}
 				},
 				{
@@ -19650,13 +20672,15 @@
 						"ms": 1538,
 						"fails": null,
 						"part": null,
-						"prep_s": 243
+						"prep_s": 243,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 1362,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": null,
+						"input": "256x448"
 					}
 				},
 				{
@@ -19693,13 +20717,15 @@
 						"ms": 427,
 						"fails": null,
 						"part": null,
-						"prep_s": 80.3
+						"prep_s": 80.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 314,
 						"fails": null,
 						"part": null,
-						"prep_s": 215
+						"prep_s": 215,
+						"input": null
 					}
 				},
 				{
@@ -19736,13 +20762,15 @@
 						"ms": 557,
 						"fails": null,
 						"part": null,
-						"prep_s": 74.3
+						"prep_s": 74.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 424,
 						"fails": null,
 						"part": null,
-						"prep_s": 199
+						"prep_s": 199,
+						"input": null
 					}
 				},
 				{
@@ -19779,13 +20807,15 @@
 						"ms": 589,
 						"fails": null,
 						"part": null,
-						"prep_s": 65.7
+						"prep_s": 65.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 377,
 						"fails": null,
 						"part": null,
-						"prep_s": 187
+						"prep_s": 187,
+						"input": null
 					}
 				},
 				{
@@ -19822,13 +20852,15 @@
 						"ms": 657,
 						"fails": null,
 						"part": null,
-						"prep_s": 71
+						"prep_s": 71,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 489,
 						"fails": null,
 						"part": null,
-						"prep_s": 181
+						"prep_s": 181,
+						"input": null
 					}
 				},
 				{
@@ -19865,13 +20897,15 @@
 						"ms": 596,
 						"fails": null,
 						"part": null,
-						"prep_s": 46.2
+						"prep_s": 46.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 367,
 						"fails": null,
 						"part": null,
-						"prep_s": 137
+						"prep_s": 137,
+						"input": null
 					}
 				},
 				{
@@ -19908,13 +20942,15 @@
 						"ms": 752,
 						"fails": null,
 						"part": null,
-						"prep_s": 55.6
+						"prep_s": 55.6,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 735,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 53.8,
+						"input": "8x512x640"
 					}
 				},
 				{
@@ -19945,13 +20981,15 @@
 						"ms": 7098,
 						"fails": null,
 						"part": null,
-						"prep_s": 12.6
+						"prep_s": 12.6,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "TypeError: _Base.forward() missing 1 required positional arg",
+						"ms": 1028,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": null,
+						"input": "256x256"
 					}
 				}
 			]
@@ -20022,13 +21060,15 @@
 						"ms": 23.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 21.9
+						"prep_s": 21.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 3.01,
 						"fails": null,
 						"part": null,
-						"prep_s": 38.8
+						"prep_s": 38.8,
+						"input": null
 					}
 				},
 				{
@@ -20065,13 +21105,15 @@
 						"ms": 34.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 23.2
+						"prep_s": 23.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 4.43,
 						"fails": null,
 						"part": null,
-						"prep_s": 47.1
+						"prep_s": 47.1,
+						"input": null
 					}
 				},
 				{
@@ -20108,13 +21150,15 @@
 						"ms": 110,
 						"fails": null,
 						"part": null,
-						"prep_s": 37
+						"prep_s": 37,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "unsupported: engine build needs more than the 16 GB of this",
+						"ms": 20.7,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 178,
+						"input": "384x1248"
 					}
 				},
 				{
@@ -20151,13 +21195,15 @@
 						"ms": 32.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 14.4
+						"prep_s": 14.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 21.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 56.9
+						"prep_s": 56.9,
+						"input": null
 					}
 				},
 				{
@@ -20194,13 +21240,15 @@
 						"ms": 150,
 						"fails": null,
 						"part": null,
-						"prep_s": 35.4
+						"prep_s": 35.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 108,
 						"fails": null,
 						"part": null,
-						"prep_s": 68
+						"prep_s": 68,
+						"input": null
 					}
 				},
 				{
@@ -20237,13 +21285,15 @@
 						"ms": 150,
 						"fails": null,
 						"part": null,
-						"prep_s": 31.8
+						"prep_s": 31.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 108,
 						"fails": null,
 						"part": null,
-						"prep_s": 67.3
+						"prep_s": 67.3,
+						"input": null
 					}
 				},
 				{
@@ -20280,13 +21330,15 @@
 						"ms": 48.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 9.34
+						"prep_s": 9.34,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 28.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 34.1
+						"prep_s": 34.1,
+						"input": null
 					}
 				},
 				{
@@ -20323,13 +21375,15 @@
 						"ms": 91.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 28.8
+						"prep_s": 28.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 65,
 						"fails": null,
 						"part": null,
-						"prep_s": 104
+						"prep_s": 104,
+						"input": null
 					}
 				},
 				{
@@ -20366,13 +21420,15 @@
 						"ms": 91.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 28.5
+						"prep_s": 28.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 64.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 102
+						"prep_s": 102,
+						"input": null
 					}
 				},
 				{
@@ -20409,13 +21465,15 @@
 						"ms": 91.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 28.5
+						"prep_s": 28.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 65,
 						"fails": null,
 						"part": null,
-						"prep_s": 104
+						"prep_s": 104,
+						"input": null
 					}
 				},
 				{
@@ -20452,13 +21510,15 @@
 						"ms": 192,
 						"fails": null,
 						"part": null,
-						"prep_s": 34.9
+						"prep_s": 34.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 132,
 						"fails": null,
 						"part": null,
-						"prep_s": 73.6
+						"prep_s": 73.6,
+						"input": null
 					}
 				},
 				{
@@ -20495,13 +21555,15 @@
 						"ms": 191,
 						"fails": null,
 						"part": null,
-						"prep_s": 34.9
+						"prep_s": 34.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 132,
 						"fails": null,
 						"part": null,
-						"prep_s": 69.7
+						"prep_s": 69.7,
+						"input": null
 					}
 				},
 				{
@@ -20538,13 +21600,15 @@
 						"ms": 191,
 						"fails": null,
 						"part": null,
-						"prep_s": 34.3
+						"prep_s": 34.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 132,
 						"fails": null,
 						"part": null,
-						"prep_s": 70
+						"prep_s": 70,
+						"input": null
 					}
 				},
 				{
@@ -20581,13 +21645,15 @@
 						"ms": 195,
 						"fails": null,
 						"part": null,
-						"prep_s": 41.3
+						"prep_s": 41.3,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "TensorRT engine build failed",
+						"ms": 58.9,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 147,
+						"input": "384x1248"
 					}
 				},
 				{
@@ -20624,13 +21690,15 @@
 						"ms": 195,
 						"fails": null,
 						"part": null,
-						"prep_s": 39.4
+						"prep_s": 39.4,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "TensorRT engine build failed",
+						"ms": 59,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 161,
+						"input": "384x1248"
 					}
 				},
 				{
@@ -20667,13 +21735,15 @@
 						"ms": 195,
 						"fails": null,
 						"part": null,
-						"prep_s": 39.3
+						"prep_s": 39.3,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "TensorRT engine build failed",
+						"ms": 19.8,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 173,
+						"input": "384x1248"
 					}
 				},
 				{
@@ -20710,13 +21780,15 @@
 						"ms": 89.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 13.9
+						"prep_s": 13.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 47.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 41.6
+						"prep_s": 41.6,
+						"input": null
 					}
 				},
 				{
@@ -20753,13 +21825,15 @@
 						"ms": 258,
 						"fails": null,
 						"part": null,
-						"prep_s": 54.6
+						"prep_s": 54.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 168,
 						"fails": null,
 						"part": null,
-						"prep_s": 102
+						"prep_s": 102,
+						"input": null
 					}
 				},
 				{
@@ -20796,13 +21870,15 @@
 						"ms": 258,
 						"fails": null,
 						"part": null,
-						"prep_s": 54.3
+						"prep_s": 54.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 168,
 						"fails": null,
 						"part": null,
-						"prep_s": 97.5
+						"prep_s": 97.5,
+						"input": null
 					}
 				},
 				{
@@ -20839,13 +21915,15 @@
 						"ms": 258,
 						"fails": null,
 						"part": null,
-						"prep_s": 54.2
+						"prep_s": 54.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 168,
 						"fails": null,
 						"part": null,
-						"prep_s": 107
+						"prep_s": 107,
+						"input": null
 					}
 				},
 				{
@@ -20882,13 +21960,15 @@
 						"ms": 291,
 						"fails": null,
 						"part": null,
-						"prep_s": 45.4
+						"prep_s": 45.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 160,
 						"fails": null,
 						"part": null,
-						"prep_s": 95.8
+						"prep_s": 95.8,
+						"input": null
 					}
 				},
 				{
@@ -20925,13 +22005,15 @@
 						"ms": 291,
 						"fails": null,
 						"part": null,
-						"prep_s": 50.5
+						"prep_s": 50.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 160,
 						"fails": null,
 						"part": null,
-						"prep_s": 110
+						"prep_s": 110,
+						"input": null
 					}
 				},
 				{
@@ -20968,13 +22050,15 @@
 						"ms": 382,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.1
+						"prep_s": 29.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 187,
 						"fails": null,
 						"part": null,
-						"prep_s": 67.3
+						"prep_s": 67.3,
+						"input": null
 					}
 				},
 				{
@@ -21011,13 +22095,15 @@
 						"ms": 382,
 						"fails": null,
 						"part": null,
-						"prep_s": 35.3
+						"prep_s": 35.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 187,
 						"fails": null,
 						"part": null,
-						"prep_s": 69.3
+						"prep_s": 69.3,
+						"input": null
 					}
 				},
 				{
@@ -21054,13 +22140,15 @@
 						"ms": 610,
 						"fails": null,
 						"part": null,
-						"prep_s": 84.7
+						"prep_s": 84.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 343,
 						"fails": null,
 						"part": null,
-						"prep_s": 166
+						"prep_s": 166,
+						"input": null
 					}
 				},
 				{
@@ -21097,13 +22185,15 @@
 						"ms": 610,
 						"fails": null,
 						"part": null,
-						"prep_s": 84.1
+						"prep_s": 84.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 343,
 						"fails": null,
 						"part": null,
-						"prep_s": 168
+						"prep_s": 168,
+						"input": null
 					}
 				},
 				{
@@ -21140,13 +22230,15 @@
 						"ms": 610,
 						"fails": null,
 						"part": null,
-						"prep_s": 84.7
+						"prep_s": 84.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 343,
 						"fails": null,
 						"part": null,
-						"prep_s": 166
+						"prep_s": 166,
+						"input": null
 					}
 				},
 				{
@@ -21183,13 +22275,15 @@
 						"ms": 917,
 						"fails": null,
 						"part": null,
-						"prep_s": 102
+						"prep_s": 102,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 677,
 						"fails": null,
 						"part": null,
-						"prep_s": 214
+						"prep_s": 214,
+						"input": null
 					}
 				},
 				{
@@ -21226,13 +22320,15 @@
 						"ms": 1640,
 						"fails": null,
 						"part": null,
-						"prep_s": 76
+						"prep_s": 76,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "TensorRT engine build failed",
+						"ms": 137,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 140,
+						"input": "384x1248"
 					}
 				},
 				{
@@ -21269,13 +22365,15 @@
 						"ms": 1644,
 						"fails": null,
 						"part": null,
-						"prep_s": 72.6
+						"prep_s": 72.6,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "TensorRT engine build failed",
+						"ms": 135,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 330,
+						"input": "384x1248"
 					}
 				},
 				{
@@ -21312,13 +22410,15 @@
 						"ms": 1642,
 						"fails": null,
 						"part": null,
-						"prep_s": 78.9
+						"prep_s": 78.9,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "TensorRT engine build failed",
+						"ms": 178,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 99.3,
+						"input": "384x1248"
 					}
 				},
 				{
@@ -21355,13 +22455,15 @@
 						"ms": 765,
 						"fails": null,
 						"part": null,
-						"prep_s": 46.6
+						"prep_s": 46.6,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 212,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 13.6,
+						"input": "384x1248"
 					}
 				},
 				{
@@ -21398,13 +22500,15 @@
 						"ms": 765,
 						"fails": null,
 						"part": null,
-						"prep_s": 46.6
+						"prep_s": 46.6,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 212,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 12.7,
+						"input": "384x1248"
 					}
 				},
 				{
@@ -21441,13 +22545,15 @@
 						"ms": 765,
 						"fails": null,
 						"part": null,
-						"prep_s": 46.7
+						"prep_s": 46.7,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 212,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 13.6,
+						"input": "384x1248"
 					}
 				},
 				{
@@ -21484,13 +22590,15 @@
 						"ms": 1116,
 						"fails": null,
 						"part": null,
-						"prep_s": 58.9
+						"prep_s": 58.9,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 349,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 13.6,
+						"input": "384x1248"
 					}
 				},
 				{
@@ -21527,13 +22635,15 @@
 						"ms": 1116,
 						"fails": null,
 						"part": null,
-						"prep_s": 58.5
+						"prep_s": 58.5,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 350,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 14.5,
+						"input": "384x1248"
 					}
 				},
 				{
@@ -21570,13 +22680,15 @@
 						"ms": 1116,
 						"fails": null,
 						"part": null,
-						"prep_s": 58.2
+						"prep_s": 58.2,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 350,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 13.7,
+						"input": "384x1248"
 					}
 				},
 				{
@@ -21613,13 +22725,15 @@
 						"ms": 1116,
 						"fails": null,
 						"part": null,
-						"prep_s": 58.4
+						"prep_s": 58.4,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 351,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 13.1,
+						"input": "384x1248"
 					}
 				},
 				{
@@ -21650,16 +22764,18 @@
 					"year": 2025,
 					"peak_mib": 3805,
 					"compile": {
-						"ms": null,
-						"fails": "OutOfMemoryError: CUDA out of memory. Tried to allocate 1.96",
+						"ms": 258,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 45,
+						"input": "375x1242"
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "OutOfMemoryError: CUDA out of memory. Tried to allocate 3.91",
+						"ms": 1334,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 31.6,
+						"input": "384x1248"
 					}
 				},
 				{
@@ -21689,8 +22805,20 @@
 					"speedup_vs": "portable",
 					"year": 2025,
 					"peak_mib": 3805,
-					"compile": null,
-					"tensorrt": null
+					"compile": {
+						"ms": 258,
+						"fails": null,
+						"part": null,
+						"prep_s": 48.7,
+						"input": "375x1242"
+					},
+					"tensorrt": {
+						"ms": 1335,
+						"fails": null,
+						"part": null,
+						"prep_s": 32,
+						"input": "384x1248"
+					}
 				},
 				{
 					"id": "flowformer-small-things",
@@ -21720,16 +22848,18 @@
 					"year": 2022,
 					"peak_mib": 8696,
 					"compile": {
-						"ms": null,
-						"fails": "OutOfMemoryError: CUDA out of memory. Tried to allocate 15.7",
+						"ms": 250,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 99.3,
+						"input": "375x1242"
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "OutOfMemoryError: CUDA out of memory. Tried to allocate 15.7",
+						"ms": 202,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 118,
+						"input": "375x1242"
 					}
 				},
 				{
@@ -21760,16 +22890,18 @@
 					"year": 2022,
 					"peak_mib": 8696,
 					"compile": {
-						"ms": null,
-						"fails": "OutOfMemoryError: CUDA out of memory. Tried to allocate 15.7",
+						"ms": 250,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 98.7,
+						"input": "375x1242"
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "OutOfMemoryError: CUDA out of memory. Tried to allocate 15.7",
+						"ms": 202,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 118,
+						"input": "375x1242"
 					}
 				},
 				{
@@ -21800,16 +22932,18 @@
 					"year": 2022,
 					"peak_mib": 8696,
 					"compile": {
-						"ms": null,
-						"fails": "OutOfMemoryError: CUDA out of memory. Tried to allocate 15.7",
+						"ms": 250,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 98.9,
+						"input": "375x1242"
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "OutOfMemoryError: CUDA out of memory. Tried to allocate 15.7",
+						"ms": 202,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 117,
+						"input": "375x1242"
 					}
 				}
 			]
@@ -21868,13 +23002,15 @@
 						"ms": 5.65,
 						"fails": null,
 						"part": null,
-						"prep_s": 30.8
+						"prep_s": 30.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 5.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.8
+						"prep_s": 11.8,
+						"input": null
 					}
 				},
 				{
@@ -21911,13 +23047,15 @@
 						"ms": 16.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 39.7
+						"prep_s": 39.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": null,
 						"fails": "public API unavailable",
 						"part": null,
-						"prep_s": null
+						"prep_s": null,
+						"input": null
 					}
 				},
 				{
@@ -21954,13 +23092,15 @@
 						"ms": 29.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 30.8
+						"prep_s": 30.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 65.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 26.4
+						"prep_s": 26.4,
+						"input": null
 					}
 				},
 				{
@@ -21997,13 +23137,15 @@
 						"ms": 113,
 						"fails": null,
 						"part": null,
-						"prep_s": 21.4
+						"prep_s": 21.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": null,
 						"fails": "public API unavailable",
 						"part": null,
-						"prep_s": null
+						"prep_s": null,
+						"input": null
 					}
 				},
 				{
@@ -22040,13 +23182,15 @@
 						"ms": 176,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.3
+						"prep_s": 33.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 199,
 						"fails": null,
 						"part": null,
-						"prep_s": 26.2
+						"prep_s": 26.2,
+						"input": null
 					}
 				},
 				{
@@ -22083,13 +23227,15 @@
 						"ms": 71,
 						"fails": null,
 						"part": null,
-						"prep_s": 30.2
+						"prep_s": 30.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 199,
 						"fails": null,
 						"part": null,
-						"prep_s": 26.4
+						"prep_s": 26.4,
+						"input": null
 					}
 				},
 				{
@@ -22126,13 +23272,15 @@
 						"ms": 102,
 						"fails": null,
 						"part": null,
-						"prep_s": 86.6
+						"prep_s": 86.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 109,
 						"fails": null,
 						"part": null,
-						"prep_s": 102
+						"prep_s": 102,
+						"input": null
 					}
 				},
 				{
@@ -22169,13 +23317,15 @@
 						"ms": 124,
 						"fails": null,
 						"part": null,
-						"prep_s": 86.5
+						"prep_s": 86.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 144,
 						"fails": null,
 						"part": null,
-						"prep_s": 103
+						"prep_s": 103,
+						"input": null
 					}
 				},
 				{
@@ -22212,13 +23362,15 @@
 						"ms": 96.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 78.8
+						"prep_s": 78.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 328,
 						"fails": null,
 						"part": null,
-						"prep_s": 22.3
+						"prep_s": 22.3,
+						"input": null
 					}
 				},
 				{
@@ -22255,13 +23407,15 @@
 						"ms": 164,
 						"fails": null,
 						"part": null,
-						"prep_s": 50.5
+						"prep_s": 50.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 494,
 						"fails": null,
 						"part": null,
-						"prep_s": 67.8
+						"prep_s": 67.8,
+						"input": null
 					}
 				},
 				{
@@ -22298,13 +23452,15 @@
 						"ms": 247,
 						"fails": null,
 						"part": null,
-						"prep_s": 698
+						"prep_s": 698,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": null,
 						"fails": "public API unavailable",
 						"part": null,
-						"prep_s": null
+						"prep_s": null,
+						"input": null
 					}
 				},
 				{
@@ -22341,13 +23497,15 @@
 						"ms": 287,
 						"fails": null,
 						"part": null,
-						"prep_s": 142
+						"prep_s": 142,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 326,
 						"fails": null,
 						"part": null,
-						"prep_s": 175
+						"prep_s": 175,
+						"input": null
 					}
 				},
 				{
@@ -22384,13 +23542,15 @@
 						"ms": 287,
 						"fails": null,
 						"part": null,
-						"prep_s": 143
+						"prep_s": 143,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 326,
 						"fails": null,
 						"part": null,
-						"prep_s": 176
+						"prep_s": 176,
+						"input": null
 					}
 				},
 				{
@@ -22427,13 +23587,15 @@
 						"ms": 298,
 						"fails": null,
 						"part": null,
-						"prep_s": 134
+						"prep_s": 134,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 336,
 						"fails": null,
 						"part": null,
-						"prep_s": 157
+						"prep_s": 157,
+						"input": null
 					}
 				},
 				{
@@ -22470,13 +23632,15 @@
 						"ms": 331,
 						"fails": null,
 						"part": null,
-						"prep_s": 131
+						"prep_s": 131,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 366,
 						"fails": null,
 						"part": null,
-						"prep_s": 171
+						"prep_s": 171,
+						"input": null
 					}
 				},
 				{
@@ -22513,13 +23677,15 @@
 						"ms": 330,
 						"fails": null,
 						"part": null,
-						"prep_s": 86.4
+						"prep_s": 86.4,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1197,
 						"fails": null,
 						"part": null,
-						"prep_s": 71.7
+						"prep_s": 71.7,
+						"input": null
 					}
 				},
 				{
@@ -22556,13 +23722,15 @@
 						"ms": 723,
 						"fails": null,
 						"part": null,
-						"prep_s": 360
+						"prep_s": 360,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 353,
 						"fails": null,
 						"part": null,
-						"prep_s": 185
+						"prep_s": 185,
+						"input": null
 					}
 				}
 			]
@@ -22621,9 +23789,16 @@
 						"ms": 82.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 146
+						"prep_s": 146,
+						"input": null
 					},
-					"tensorrt": null
+					"tensorrt": {
+						"ms": 6.12,
+						"fails": null,
+						"part": "8 frames with 16 queries",
+						"prep_s": null,
+						"input": "8x480x854"
+					}
 				},
 				{
 					"id": "tapir",
@@ -22659,13 +23834,15 @@
 						"ms": 131,
 						"fails": null,
 						"part": null,
-						"prep_s": 169
+						"prep_s": 169,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 6.47,
 						"fails": null,
 						"part": null,
-						"prep_s": 55.2
+						"prep_s": 55.2,
+						"input": null
 					}
 				},
 				{
@@ -22702,9 +23879,16 @@
 						"ms": 74.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 140
+						"prep_s": 140,
+						"input": null
 					},
-					"tensorrt": null
+					"tensorrt": {
+						"ms": 5.66,
+						"fails": null,
+						"part": "8 frames with 16 queries",
+						"prep_s": 51.4,
+						"input": "8x480x854"
+					}
 				},
 				{
 					"id": "cotracker3-offline",
@@ -22740,13 +23924,15 @@
 						"ms": 135,
 						"fails": null,
 						"part": null,
-						"prep_s": 36.5
+						"prep_s": 36.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 25.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 157
+						"prep_s": 157,
+						"input": null
 					}
 				},
 				{
@@ -22783,13 +23969,15 @@
 						"ms": 159,
 						"fails": null,
 						"part": null,
-						"prep_s": 37.7
+						"prep_s": 37.7,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 50.3,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 117,
+						"input": "8x256x256"
 					}
 				},
 				{
@@ -22826,13 +24014,15 @@
 						"ms": 183,
 						"fails": null,
 						"part": null,
-						"prep_s": 207
+						"prep_s": 207,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 13.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 65
+						"prep_s": 65,
+						"input": null
 					}
 				},
 				{
@@ -22869,13 +24059,15 @@
 						"ms": 284,
 						"fails": null,
 						"part": null,
-						"prep_s": 105
+						"prep_s": 105,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 330,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 20.3,
+						"input": "16x256x256"
 					}
 				},
 				{
@@ -22912,13 +24104,15 @@
 						"ms": 229,
 						"fails": null,
 						"part": null,
-						"prep_s": 103
+						"prep_s": 103,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 270,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 19.3,
+						"input": "16x256x256"
 					}
 				},
 				{
@@ -22955,13 +24149,15 @@
 						"ms": 398,
 						"fails": null,
 						"part": null,
-						"prep_s": 40.5
+						"prep_s": 40.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 69.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 366
+						"prep_s": 366,
+						"input": null
 					}
 				},
 				{
@@ -22998,13 +24194,15 @@
 						"ms": 395,
 						"fails": null,
 						"part": null,
-						"prep_s": 34.1
+						"prep_s": 34.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 69.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 362
+						"prep_s": 362,
+						"input": null
 					}
 				},
 				{
@@ -23041,13 +24239,15 @@
 						"ms": 1066,
 						"fails": null,
 						"part": null,
-						"prep_s": 66
+						"prep_s": 66,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 958,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 42.1,
+						"input": "16x256x256"
 					}
 				},
 				{
@@ -23084,13 +24284,15 @@
 						"ms": 1075,
 						"fails": null,
 						"part": null,
-						"prep_s": 60
+						"prep_s": 60,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 961,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 46.3,
+						"input": "16x256x256"
 					}
 				}
 			]
@@ -23149,13 +24351,15 @@
 						"ms": 42.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 34.9
+						"prep_s": 34.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 14.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 49.5
+						"prep_s": 49.5,
+						"input": null
 					}
 				},
 				{
@@ -23192,13 +24396,15 @@
 						"ms": 44.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 36.1
+						"prep_s": 36.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 17.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 56.3
+						"prep_s": 56.3,
+						"input": null
 					}
 				},
 				{
@@ -23235,13 +24441,15 @@
 						"ms": 44.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 34.9
+						"prep_s": 34.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 17.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 54.9
+						"prep_s": 54.9,
+						"input": null
 					}
 				},
 				{
@@ -23278,13 +24486,15 @@
 						"ms": 59.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 77.9
+						"prep_s": 77.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 43.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 68.8
+						"prep_s": 68.8,
+						"input": null
 					}
 				},
 				{
@@ -23321,13 +24531,15 @@
 						"ms": 59.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 78.5
+						"prep_s": 78.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 43.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 67.6
+						"prep_s": 67.6,
+						"input": null
 					}
 				},
 				{
@@ -23364,13 +24576,15 @@
 						"ms": 165,
 						"fails": null,
 						"part": null,
-						"prep_s": 90.6
+						"prep_s": 90.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 124,
 						"fails": null,
 						"part": null,
-						"prep_s": 90.9
+						"prep_s": 90.9,
+						"input": null
 					}
 				},
 				{
@@ -23407,13 +24621,15 @@
 						"ms": 165,
 						"fails": null,
 						"part": null,
-						"prep_s": 84.6
+						"prep_s": 84.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 125,
 						"fails": null,
 						"part": null,
-						"prep_s": 91.5
+						"prep_s": 91.5,
+						"input": null
 					}
 				},
 				{
@@ -23450,13 +24666,15 @@
 						"ms": 332,
 						"fails": null,
 						"part": null,
-						"prep_s": 41.1
+						"prep_s": 41.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 189,
 						"fails": null,
 						"part": null,
-						"prep_s": 203
+						"prep_s": 203,
+						"input": null
 					}
 				},
 				{
@@ -23490,13 +24708,15 @@
 						"ms": 1498,
 						"fails": null,
 						"part": null,
-						"prep_s": 307
+						"prep_s": 307,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "TensorRT parser: Sc node",
+						"ms": 1190,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 16.9,
+						"input": "480x854"
 					}
 				},
 				{
@@ -23530,13 +24750,15 @@
 						"ms": 1498,
 						"fails": null,
 						"part": null,
-						"prep_s": 307
+						"prep_s": 307,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "public API unavailable",
+						"ms": 1210,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 12.9,
+						"input": "480x854"
 					}
 				}
 			]
@@ -23595,13 +24817,15 @@
 						"ms": 13.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 4.57
+						"prep_s": 4.57,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 8.28,
 						"fails": null,
 						"part": null,
-						"prep_s": 9.8
+						"prep_s": 9.8,
+						"input": null
 					}
 				},
 				{
@@ -23638,13 +24862,15 @@
 						"ms": 13.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 7.26
+						"prep_s": 7.26,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 7.98,
 						"fails": null,
 						"part": null,
-						"prep_s": 9.6
+						"prep_s": 9.6,
+						"input": null
 					}
 				},
 				{
@@ -23681,13 +24907,15 @@
 						"ms": 12.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 27.3
+						"prep_s": 27.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 15.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 115
+						"prep_s": 115,
+						"input": null
 					}
 				},
 				{
@@ -23724,13 +24952,15 @@
 						"ms": 23.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 25.9
+						"prep_s": 25.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 33.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 110
+						"prep_s": 110,
+						"input": null
 					}
 				},
 				{
@@ -23767,13 +24997,15 @@
 						"ms": 32.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 36.9
+						"prep_s": 36.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 24.5,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.8
+						"prep_s": 33.8,
+						"input": null
 					}
 				},
 				{
@@ -23810,13 +25042,15 @@
 						"ms": 22.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 3.89
+						"prep_s": 3.89,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 11.9,
 						"fails": null,
 						"part": null,
-						"prep_s": 15.3
+						"prep_s": 15.3,
+						"input": null
 					}
 				},
 				{
@@ -23853,13 +25087,15 @@
 						"ms": 37.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 46.2
+						"prep_s": 46.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 52.6,
 						"fails": null,
 						"part": null,
-						"prep_s": 66.5
+						"prep_s": 66.5,
+						"input": null
 					}
 				},
 				{
@@ -23896,13 +25132,15 @@
 						"ms": 30.8,
 						"fails": null,
 						"part": null,
-						"prep_s": 34.1
+						"prep_s": 34.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 16.3,
 						"fails": null,
 						"part": null,
-						"prep_s": 64.8
+						"prep_s": 64.8,
+						"input": null
 					}
 				},
 				{
@@ -23939,13 +25177,15 @@
 						"ms": 85.2,
 						"fails": null,
 						"part": null,
-						"prep_s": 33.2
+						"prep_s": 33.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 59.7,
 						"fails": null,
 						"part": null,
-						"prep_s": 40.3
+						"prep_s": 40.3,
+						"input": null
 					}
 				},
 				{
@@ -23982,13 +25222,15 @@
 						"ms": 114,
 						"fails": null,
 						"part": null,
-						"prep_s": 10
+						"prep_s": 10,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 83.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 36.7
+						"prep_s": 36.7,
+						"input": null
 					}
 				},
 				{
@@ -24025,13 +25267,15 @@
 						"ms": 154,
 						"fails": null,
 						"part": null,
-						"prep_s": 15.2
+						"prep_s": 15.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 247,
 						"fails": null,
 						"part": null,
-						"prep_s": 26.2
+						"prep_s": 26.2,
+						"input": null
 					}
 				},
 				{
@@ -24068,13 +25312,15 @@
 						"ms": 143,
 						"fails": null,
 						"part": null,
-						"prep_s": 44.1
+						"prep_s": 44.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 162,
 						"fails": null,
 						"part": null,
-						"prep_s": 58.3
+						"prep_s": 58.3,
+						"input": null
 					}
 				},
 				{
@@ -24111,13 +25357,15 @@
 						"ms": 144,
 						"fails": null,
 						"part": null,
-						"prep_s": 41.5
+						"prep_s": 41.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 162,
 						"fails": null,
 						"part": null,
-						"prep_s": 55.3
+						"prep_s": 55.3,
+						"input": null
 					}
 				},
 				{
@@ -24154,13 +25402,15 @@
 						"ms": 142,
 						"fails": null,
 						"part": null,
-						"prep_s": 35.5
+						"prep_s": 35.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 162,
 						"fails": null,
 						"part": null,
-						"prep_s": 59.7
+						"prep_s": 59.7,
+						"input": null
 					}
 				},
 				{
@@ -24197,13 +25447,15 @@
 						"ms": 158,
 						"fails": null,
 						"part": null,
-						"prep_s": 36.7
+						"prep_s": 36.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 136,
 						"fails": null,
 						"part": null,
-						"prep_s": 74.8
+						"prep_s": 74.8,
+						"input": null
 					}
 				},
 				{
@@ -24240,13 +25492,15 @@
 						"ms": 354,
 						"fails": null,
 						"part": null,
-						"prep_s": 29.9
+						"prep_s": 29.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 273,
 						"fails": null,
 						"part": null,
-						"prep_s": 55.2
+						"prep_s": 55.2,
+						"input": null
 					}
 				},
 				{
@@ -24283,13 +25537,15 @@
 						"ms": 781,
 						"fails": null,
 						"part": null,
-						"prep_s": 60.3
+						"prep_s": 60.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 719,
 						"fails": null,
 						"part": null,
-						"prep_s": 102
+						"prep_s": 102,
+						"input": null
 					}
 				},
 				{
@@ -24326,13 +25582,15 @@
 						"ms": 795,
 						"fails": null,
 						"part": null,
-						"prep_s": 61.8
+						"prep_s": 61.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 727,
 						"fails": null,
 						"part": null,
-						"prep_s": 104
+						"prep_s": 104,
+						"input": null
 					}
 				},
 				{
@@ -24369,13 +25627,15 @@
 						"ms": 807,
 						"fails": null,
 						"part": null,
-						"prep_s": 59.6
+						"prep_s": 59.6,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 733,
 						"fails": null,
 						"part": null,
-						"prep_s": 109
+						"prep_s": 109,
+						"input": null
 					}
 				},
 				{
@@ -24412,13 +25672,15 @@
 						"ms": 618,
 						"fails": null,
 						"part": null,
-						"prep_s": 40.5
+						"prep_s": 40.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 731,
 						"fails": null,
 						"part": null,
-						"prep_s": 187
+						"prep_s": 187,
+						"input": null
 					}
 				},
 				{
@@ -24455,13 +25717,15 @@
 						"ms": 482,
 						"fails": null,
 						"part": null,
-						"prep_s": 43.7
+						"prep_s": 43.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 547,
 						"fails": null,
 						"part": null,
-						"prep_s": 112
+						"prep_s": 112,
+						"input": null
 					}
 				},
 				{
@@ -24498,13 +25762,15 @@
 						"ms": 496,
 						"fails": null,
 						"part": null,
-						"prep_s": 45.8
+						"prep_s": 45.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 556,
 						"fails": null,
 						"part": null,
-						"prep_s": 113
+						"prep_s": 113,
+						"input": null
 					}
 				},
 				{
@@ -24541,13 +25807,15 @@
 						"ms": 508,
 						"fails": null,
 						"part": null,
-						"prep_s": 41.7
+						"prep_s": 41.7,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 562,
 						"fails": null,
 						"part": null,
-						"prep_s": 128
+						"prep_s": 128,
+						"input": null
 					}
 				},
 				{
@@ -24584,13 +25852,15 @@
 						"ms": 1426,
 						"fails": null,
 						"part": null,
-						"prep_s": 68.1
+						"prep_s": 68.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1118,
 						"fails": null,
 						"part": null,
-						"prep_s": 193
+						"prep_s": 193,
+						"input": null
 					}
 				},
 				{
@@ -24627,13 +25897,15 @@
 						"ms": 750,
 						"fails": null,
 						"part": null,
-						"prep_s": 41.9
+						"prep_s": 41.9,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "TensorRT engine build failed",
+						"ms": 141,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 89.1,
+						"input": "256x256"
 					}
 				},
 				{
@@ -24670,13 +25942,15 @@
 						"ms": 964,
 						"fails": null,
 						"part": null,
-						"prep_s": 44.3
+						"prep_s": 44.3,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 921,
 						"fails": null,
 						"part": null,
-						"prep_s": 206
+						"prep_s": 206,
+						"input": null
 					}
 				},
 				{
@@ -24713,13 +25987,15 @@
 						"ms": 1063,
 						"fails": null,
 						"part": null,
-						"prep_s": 43.1
+						"prep_s": 43.1,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1001,
 						"fails": null,
 						"part": null,
-						"prep_s": 191
+						"prep_s": 191,
+						"input": null
 					}
 				},
 				{
@@ -24756,13 +26032,15 @@
 						"ms": 1185,
 						"fails": null,
 						"part": null,
-						"prep_s": 54.3
+						"prep_s": 54.3,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "TensorRT engine build failed",
+						"ms": 217,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 98.7,
+						"input": "256x256"
 					}
 				},
 				{
@@ -24799,13 +26077,15 @@
 						"ms": 1210,
 						"fails": null,
 						"part": null,
-						"prep_s": 67.2
+						"prep_s": 67.2,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "TensorRT engine build failed",
+						"ms": 289,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 222,
+						"input": "256x256"
 					}
 				},
 				{
@@ -24842,13 +26122,15 @@
 						"ms": 1185,
 						"fails": null,
 						"part": null,
-						"prep_s": 53.4
+						"prep_s": 53.4,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "TensorRT engine build failed",
+						"ms": 217,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 92,
+						"input": "256x256"
 					}
 				},
 				{
@@ -24885,13 +26167,15 @@
 						"ms": 1941,
 						"fails": null,
 						"part": null,
-						"prep_s": 238
+						"prep_s": 238,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2280,
 						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": null,
+						"input": null
 					}
 				},
 				{
@@ -24925,13 +26209,15 @@
 						"ms": 2471,
 						"fails": null,
 						"part": null,
-						"prep_s": 52.2
+						"prep_s": 52.2,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 2696,
 						"fails": null,
 						"part": null,
-						"prep_s": 271
+						"prep_s": 271,
+						"input": null
 					}
 				}
 			]
@@ -24990,13 +26276,15 @@
 						"ms": 63.1,
 						"fails": null,
 						"part": null,
-						"prep_s": 11.9
+						"prep_s": 11.9,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 74.4,
 						"fails": null,
 						"part": null,
-						"prep_s": 31.3
+						"prep_s": 31.3,
+						"input": null
 					}
 				},
 				{
@@ -25033,13 +26321,15 @@
 						"ms": 162,
 						"fails": null,
 						"part": null,
-						"prep_s": 18
+						"prep_s": 18,
+						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "The TensorRT export accepts prepared 192³ network patches.",
+						"ms": 262,
+						"fails": null,
 						"part": null,
-						"prep_s": null
+						"prep_s": 58,
+						"input": "192x192"
 					}
 				},
 				{
@@ -25076,13 +26366,15 @@
 						"ms": 170,
 						"fails": null,
 						"part": null,
-						"prep_s": 19.8
+						"prep_s": 19.8,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 255,
 						"fails": null,
 						"part": null,
-						"prep_s": 49
+						"prep_s": 49,
+						"input": null
 					}
 				},
 				{
@@ -25119,13 +26411,15 @@
 						"ms": 1595,
 						"fails": null,
 						"part": null,
-						"prep_s": 37
+						"prep_s": 37,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 1582,
 						"fails": null,
 						"part": null,
-						"prep_s": 152
+						"prep_s": 152,
+						"input": null
 					}
 				},
 				{
@@ -25162,13 +26456,15 @@
 						"ms": 1440,
 						"fails": null,
 						"part": null,
-						"prep_s": 69.5
+						"prep_s": 69.5,
+						"input": null
 					},
 					"tensorrt": {
 						"ms": 7024,
 						"fails": null,
 						"part": null,
-						"prep_s": 127
+						"prep_s": 127,
+						"input": null
 					}
 				},
 				{

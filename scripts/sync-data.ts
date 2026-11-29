@@ -147,7 +147,13 @@ type Row = {
 	tensorrt: Extra;
 };
 /** A time, or why it failed; `part` = the part of the call the engine runs, if not all; `prep_s` = the one-time cost. */
-type Extra = { ms: number | null; fails: string | null; part: string | null; prep_s: number | null } | null;
+type Extra = {
+	ms: number | null;
+	fails: string | null;
+	part: string | null;
+	prep_s: number | null;
+	input: string | null;
+} | null;
 type Mem = { alloc: number; reserved: number | null } | null;
 
 const num = (s: string): number | null => {
@@ -270,27 +276,45 @@ for (const line of md) {
 	};
 	const [iC, iT, iCs, iTs] = [at('compile'), at('TensorRT'), at('preparation'), at('ONNX + engine')];
 	const byId = new Map(tasks.flatMap((t) => t.models.map((m) => [m.id, m] as const)));
-	const extra = (cell: string, prep: string): Extra => {
+	const extra = (cell: string, prep: string, input: string | null): Extra => {
 		if (cell === '–') return null;
-		if (cell.startsWith('fails: ')) return { ms: null, fails: cell.slice(7), part: null, prep_s: null };
+		if (cell.startsWith('fails: ')) return { ms: null, fails: cell.slice(7), part: null, prep_s: null, input };
 		// "planned for 0.2.1": the mode is gated in this release, there is no time (the version number is not one).
-		if (cell.startsWith('planned')) return { ms: null, fails: cell, part: null, prep_s: null };
+		if (cell.startsWith('planned')) return { ms: null, fails: cell, part: null, prep_s: null, input };
 		// Text without a time ("public API unavailable", "OOM"): shown as the status it is, not as a missing number.
-		if (num(cell) === null) return { ms: null, fails: cell, part: null, prep_s: null };
-		return { ms: num(cell), fails: null, part: cell.match(/\(([^)]+) only\)/)?.[1] ?? null, prep_s: num(prep) };
+		if (num(cell) === null) return { ms: null, fails: cell, part: null, prep_s: null, input };
+		return { ms: num(cell), fails: null, part: cell.match(/\(([^)]+) only\)/)?.[1] ?? null, prep_s: num(prep), input };
 	};
-	// One block row per (model, input). Only the row at the overview's own input counts: the other columns are
-	// measured there, so a compile or TensorRT time from another input would not be comparable (the model's page
-	// lists every input on its own). A model measured only at other inputs shows a dash.
+	// The row at the overview's own input is the model's number (input null). Where that input has no compile or TensorRT
+	// time, the first other input that has one fills the cell, and the cell carries its input (shown in brackets).
 	const iIn = at('input');
 	const taskInput = new Map(tasks.flatMap((t) => t.models.map((m) => [m.id, t.input] as const)));
-	for (const line of lines.slice(2)) {
-		const c = cells(line);
-		const m = byId.get(c[0]) ?? byId.get(c[0].split('.')[0]);
-		if (!m) continue; // a variant the overview does not list
-		if (c[iIn] !== (m.original_size ?? taskInput.get(m.id))) continue;
-		m.compile = extra(c[iC], c[iCs]);
-		m.tensorrt = extra(c[iT], c[iTs]);
+	const rowsOf = lines.slice(2).map(cells);
+	const modelOf = (c: string[]) => byId.get(c[0]) ?? byId.get(c[0].split('.')[0]);
+	const atInput = new Set<string>();
+	const filled = new Set<string>();
+	for (const c of rowsOf) {
+		const m = modelOf(c);
+		if (!m || c[iIn] !== (m.original_size ?? taskInput.get(m.id))) continue;
+		m.compile = extra(c[iC], c[iCs], null);
+		m.tensorrt = extra(c[iT], c[iTs], null);
+		if (m.compile?.ms != null) atInput.add(`${m.id} compile`);
+		if (m.tensorrt?.ms != null) atInput.add(`${m.id} tensorrt`);
+	}
+	for (const c of rowsOf) {
+		const m = modelOf(c);
+		if (!m || c[iIn] === (m.original_size ?? taskInput.get(m.id))) continue;
+		// The first other input with a time fills a cell the table's input has no time for (a failure there stays).
+		const comp = extra(c[iC], c[iCs], c[iIn]);
+		if (!atInput.has(`${m.id} compile`) && !filled.has(`${m.id} compile`) && comp?.ms != null) {
+			m.compile = comp;
+			filled.add(`${m.id} compile`);
+		}
+		const trt = extra(c[iT], c[iTs], c[iIn]);
+		if (!atInput.has(`${m.id} tensorrt`) && !filled.has(`${m.id} tensorrt`) && trt?.ms != null) {
+			m.tensorrt = trt;
+			filled.add(`${m.id} tensorrt`);
+		}
 	}
 }
 

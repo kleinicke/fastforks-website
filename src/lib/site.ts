@@ -279,7 +279,14 @@ export type Timing = Pick<Model, 'id' | 'doc' | 'commercial'> & {
 	accuracy_metric: string | null;
 };
 /** A time, or why it failed; `part` = the part of the call a TensorRT engine runs, if not all; `prep_s` = one-time cost. */
-export type Extra = { ms: number | null; fails: string | null; part: string | null; prep_s: number | null } | null;
+/** `input`: the WxH the time was measured at when it is not the table's input (else null). */
+export type Extra = {
+	ms: number | null;
+	fails: string | null;
+	part: string | null;
+	prep_s: number | null;
+	input: string | null;
+} | null;
 
 const ms = (c: Cell | undefined) => (c && 'ms' in c ? c.ms : null);
 const start = (c: Cell | undefined) => (c && 'ms' in c ? { load_s: c.load_s, first_call_s: c.first_call_s } : null);
