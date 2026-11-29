@@ -285,35 +285,37 @@ for (const line of md) {
 		if (num(cell) === null) return { ms: null, fails: cell, part: null, prep_s: null, input };
 		return { ms: num(cell), fails: null, part: cell.match(/\(([^)]+) only\)/)?.[1] ?? null, prep_s: num(prep), input };
 	};
-	// The row at the overview's own input is the model's number (input null). Where that input has no compile or TensorRT
-	// time, the first other input that has one fills the cell, and the cell carries its input (shown in brackets).
+	// The row at the overview's own input is the model's number.
 	const iIn = at('input');
 	const taskInput = new Map(tasks.flatMap((t) => t.models.map((m) => [m.id, t.input] as const)));
 	const rowsOf = lines.slice(2).map(cells);
 	const modelOf = (c: string[]) => byId.get(c[0]) ?? byId.get(c[0].split('.')[0]);
-	const atInput = new Set<string>();
-	const filled = new Set<string>();
+	// Where the table's own input has no time (a dash or a failure), and another input has one, the cell says where the
+	// time was measured instead: "only tested for <input>", after the failure if there is one. The other size is not shown
+	// as a number, since it is not comparable.
+	const noted = new Set<string>();
 	for (const c of rowsOf) {
 		const m = modelOf(c);
-		if (!m || c[iIn] !== (m.original_size ?? taskInput.get(m.id))) continue;
-		m.compile = extra(c[iC], c[iCs], null);
-		m.tensorrt = extra(c[iT], c[iTs], null);
-		if (m.compile?.ms != null) atInput.add(`${m.id} compile`);
-		if (m.tensorrt?.ms != null) atInput.add(`${m.id} tensorrt`);
+		if (m && c[iIn] === (m.original_size ?? taskInput.get(m.id))) {
+			m.compile = extra(c[iC], c[iCs], null);
+			m.tensorrt = extra(c[iT], c[iTs], null);
+		}
 	}
 	for (const c of rowsOf) {
 		const m = modelOf(c);
 		if (!m || c[iIn] === (m.original_size ?? taskInput.get(m.id))) continue;
-		// The first other input with a time fills a cell the table's input has no time for (a failure there stays).
-		const comp = extra(c[iC], c[iCs], c[iIn]);
-		if (!atInput.has(`${m.id} compile`) && !filled.has(`${m.id} compile`) && comp?.ms != null) {
-			m.compile = comp;
-			filled.add(`${m.id} compile`);
-		}
-		const trt = extra(c[iT], c[iTs], c[iIn]);
-		if (!atInput.has(`${m.id} tensorrt`) && !filled.has(`${m.id} tensorrt`) && trt?.ms != null) {
-			m.tensorrt = trt;
-			filled.add(`${m.id} tensorrt`);
+		const cells_: ['compile' | 'tensorrt', string, string][] = [
+			['compile', c[iC], c[iCs]],
+			['tensorrt', c[iT], c[iTs]]
+		];
+		for (const [key, cell, prep] of cells_) {
+			const cur = m[key];
+			if (noted.has(`${m.id} ${key}`) || cur?.ms != null) continue;
+			const other = extra(cell, prep, null);
+			if (other?.ms == null) continue;
+			const note = `only tested for ${c[iIn]}`;
+			m[key] = { ms: null, fails: cur?.fails ? `${cur.fails}; ${note}` : note, part: null, prep_s: null, input: null };
+			noted.add(`${m.id} ${key}`);
 		}
 	}
 }

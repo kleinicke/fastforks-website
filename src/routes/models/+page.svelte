@@ -420,7 +420,7 @@
 					</thead>
 					<tbody>
 						{#snippet ext(x: Extra, what: string)}
-							{#if !x}–{:else if x.ms === null}{#if x.fails?.startsWith('planned')}planned<span class="sub why">{x.fails.slice(8)}</span>{:else}{failLabel(x.fails)}<span class="sub why">{x.fails}</span>{/if}{:else}{fmtMs(
+							{#if !x}–{:else if x.ms === null}{#if x.fails?.startsWith('planned')}planned<span class="sub why">{x.fails.slice(8)}</span>{:else if x.fails?.startsWith('only tested')}only tested<span class="sub why">{x.fails.slice(12)}</span>{:else}{failLabel(x.fails)}<span class="sub why">{x.fails}</span>{/if}{:else}{fmtMs(
 									x.ms
 								)}{#if x.input}<span class="sub">({x.input})</span>{/if}<span class="sub">+ {prep(x.prep_s)} {what}</span>{#if x.part}<span class="sub">{x.part} only</span>{/if}{/if}
 						{/snippet}
