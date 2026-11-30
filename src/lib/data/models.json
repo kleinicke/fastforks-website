@@ -1,7 +1,7 @@
 {
 	"source": {
 		"repo": "https://github.com/kleinicke/fastforks",
-		"commit": "f64bef554",
+		"commit": "d4dfb534f",
 		"reference_gpu": "RTX 5060 Ti 16 GB"
 	},
 	"totals": {
@@ -16029,7 +16029,7 @@
 					"kernels_ms": 47.9,
 					"speedup": 4.2,
 					"speedup_vs": "original",
-					"year": 2025,
+					"year": 2026,
 					"peak_mib": 703,
 					"compile": {
 						"ms": 55,
@@ -16074,7 +16074,7 @@
 					"kernels_ms": 88,
 					"speedup": 4.4,
 					"speedup_vs": "original",
-					"year": 2025,
+					"year": 2026,
 					"peak_mib": 1377,
 					"compile": {
 						"ms": 143,
@@ -16164,7 +16164,7 @@
 					"kernels_ms": 223.8,
 					"speedup": 2.2,
 					"speedup_vs": "original",
-					"year": 2025,
+					"year": 2026,
 					"peak_mib": 2876,
 					"compile": {
 						"ms": 230,

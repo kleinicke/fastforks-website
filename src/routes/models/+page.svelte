@@ -4,6 +4,7 @@
 	import DeviceCompare from '#lib/components/DeviceCompare.svelte';
 	import ModelCompare from '#lib/components/ModelCompare.svelte';
 	import { UPCOMING } from '#lib/cards.ts';
+	import { CURRENT } from '#lib/version.ts';
 	import EmptyRows from '#lib/components/EmptyRows.svelte';
 	import {
 		data,
@@ -85,8 +86,8 @@
 	let task = $state('all');
 	let query = $state('');
 	let commercialOnly = $state(false);
-	// Variants not in the latest release (only in the repository): hidden unless asked for.
-	let upcoming = $state(false);
+	// Variants not in the latest release (only in the repository): hidden on the latest release, shown on next by default.
+	let upcoming = $state(CURRENT === 'next');
 	let sortKey = $state<Key>('rank');
 	let ascending = $state(true);
 	type View = 'device' | 'compare' | 'models';
@@ -110,6 +111,7 @@
 		if (v === 'compare' || v === 'models') setView(v);
 		if (q.get('more') === '0') extra = false;
 		if (q.get('upcoming') === '1') upcoming = true;
+		if (q.get('upcoming') === '0') upcoming = false;
 	});
 
 	function setParam(key: string, value: string | null) {
@@ -151,7 +153,7 @@
 
 	function setUpcoming(on: boolean) {
 		upcoming = on;
-		setParam('upcoming', on ? '1' : null);
+		setParam('upcoming', on ? '1' : CURRENT === 'next' ? '0' : null);
 	}
 	const upcomingCount = $derived(all.filter((r) => UPCOMING.has(r.id)).length);
 	// The headline counts what `pip install fastforks` has; upcoming variants are counted apart.
