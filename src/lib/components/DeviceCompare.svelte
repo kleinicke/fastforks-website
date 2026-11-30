@@ -47,8 +47,8 @@ let relative = $state(false);
 		const n = m?.kernels_note === 'portable only' ? m.portable_note : m?.kernels_note;
 		return n && !['fp16', 'fp32', 'bf16', 'not tested'].includes(n) ? n : '–';
 	}
-	// Only the models measured on all devices but at most one: the cross-device set of the surveys.
-	const MIN_DEVICES = DEVICES.length - 1;
+	// Models measured on at least two devices, so the table compares something.
+	const MIN_DEVICES = 2;
 	const MODELS = data.tasks
 		.flatMap((t) => t.models.map((m) => ({ ...m, task: t.id, key: `${t.id}/${m.id}` })))
 		.filter((m) => {
