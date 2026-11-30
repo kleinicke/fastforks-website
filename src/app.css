@@ -168,3 +168,28 @@ kbd {
 		animation-duration: 0.01ms !important;
 	}
 }
+
+/* Desktop tables: scroll inside the table box so the header row and the first (name) column stay in view. */
+@media (min-width: 900px) and (pointer: fine) {
+	.table {
+		max-height: min(72vh, 820px);
+		overflow: auto;
+		overscroll-behavior: contain;
+	}
+	.table thead th {
+		position: sticky;
+		top: 0;
+		z-index: 2;
+		background: var(--surface);
+	}
+	.table thead th:first-child,
+	.table tbody th:first-child {
+		position: sticky;
+		left: 0;
+		z-index: 1;
+		background: var(--surface);
+	}
+	.table thead th:first-child {
+		z-index: 3;
+	}
+}
