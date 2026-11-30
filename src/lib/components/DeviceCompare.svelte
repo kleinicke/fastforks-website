@@ -33,13 +33,14 @@ let relative = $state(false);
 		])
 	);
 	/** The kernels time of a model on a device, or portable where it has no kernels (Apple), and which it is. */
-	function shown(m: Timing | undefined): { ms: number; mode: 'portable' | 'kernels' } | null {
+	function shown(m: Timing | undefined, cuda: boolean): { ms: number; mode: 'portable' | 'kernels' } | null {
 		if (!m) return null;
 		const p = m.portable_ms;
 		const k = m.kernels_ms;
 		if (k !== null) return { ms: k, mode: 'kernels' };
-		// Portable stands in only where the model has no kernels on that backend (Apple), not where kernels failed.
-		return p !== null && m.kernels_note === 'portable only' ? { ms: p, mode: 'portable' } : null;
+		// Apple has no kernels for many models (its bars already show portable alone); on CUDA only where the survey says so.
+            const noKernels = !cuda || m.kernels_note === 'portable only';
+		return p !== null && noKernels ? { ms: p, mode: 'portable' } : null;
 	}
 	/** Why a cell is empty: kernels failed, OOM, or not measured. */
 	function why(m: Timing | undefined): string {
@@ -72,7 +73,7 @@ let relative = $state(false);
 		const out = matching.filter((m) => upcoming || !UPCOMING.has(m.id)).map((m) => {
 			const cells = DEVICES.map((d) => {
 				const t = BY_DEVICE.get(d.slug)!.get(m.key);
-				return { slug: d.slug, t, v: shown(t) };
+				return { slug: d.slug, t, v: shown(t, d.backend === 'cuda') };
 			});
 			const ref = cells.find((c) => c.slug === REFERENCE.slug)!.v?.ms ?? null;
 			const times = cells.flatMap((c) => (c.v ? [c.v.ms] : []));
