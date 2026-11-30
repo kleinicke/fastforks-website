@@ -295,8 +295,13 @@ const mem = (c: Cell | undefined) =>
 // "unsupported" = no kernels path on that backend: kernels were only written where they beat portable there.
 const STATUS: Record<string, string> = { oom: 'OOM', unsupported: 'portable only' };
 const note = (c: Cell | undefined) => (!c ? 'not tested' : 'status' in c ? (STATUS[c.status] ?? c.status) : c.dtype);
-// For the authors' code "unsupported" means it cannot run on this device at all (CUDA-only extensions, MPS limits).
-const originalNote = (c: Cell) => ('status' in c && c.status === 'unsupported' ? 'incompatible' : note(c));
+// For the authors' code "unsupported" means it cannot run on this device at all (CUDA-only extensions, MPS limits),
+// unless there is no local adapter for the family: then the code was not run here, which is "not run", not "incompatible".
+const originalNote = (c: Cell) => {
+	if (!('status' in c) || c.status !== 'unsupported') return note(c);
+	const why = 'why' in c ? (c.why ?? '') : '';
+	return /adapter|not run/i.test(why) ? 'not run' : 'incompatible';
+};
 
 /** The models of a task on a device: the reference device has the overview's numbers, a survey device its own. */
 export function timings(device: Device, task: Task): Timing[] {
