@@ -1,16 +1,16 @@
 {
 	"source": {
 		"repo": "https://github.com/kleinicke/fastforks",
-		"commit": "2e8112f28",
+		"commit": "f64bef554",
 		"reference_gpu": "RTX 5060 Ti 16 GB"
 	},
 	"totals": {
-		"models": 584,
-		"families": 202,
+		"models": 622,
+		"families": 217,
 		"tasks": 20,
-		"commercial": 535,
+		"commercial": 549,
 		"vs_original": {
-			"models": 494,
+			"models": 505,
 			"median": 3.3,
 			"max": 67.2
 		}
@@ -180,51 +180,6 @@
 						"fails": null,
 						"part": null,
 						"prep_s": 136,
-						"input": null
-					}
-				},
-				{
-					"id": "coex-sceneflow",
-					"doc": "/models/coex",
-					"family": "coex",
-					"mem": {
-						"original": {
-							"alloc": 2098,
-							"reserved": 2160
-						},
-						"portable": {
-							"alloc": 1093,
-							"reserved": 1174
-						},
-						"kernels": {
-							"alloc": 368,
-							"reserved": 514
-						}
-					},
-					"commercial": "yes",
-					"accuracy": "33.46",
-					"accuracy_metric": "ETH3D bad > 1 px (%)",
-					"original_ms": 60,
-					"original_size": "994x1482",
-					"original_note": null,
-					"portable_ms": 49.9,
-					"kernels_ms": 23.5,
-					"speedup": 2.1,
-					"speedup_vs": "portable",
-					"year": 2021,
-					"peak_mib": 368,
-					"compile": {
-						"ms": 29.4,
-						"fails": null,
-						"part": null,
-						"prep_s": 22.4,
-						"input": null
-					},
-					"tensorrt": {
-						"ms": 20.6,
-						"fails": null,
-						"part": null,
-						"prep_s": 56.6,
 						"input": null
 					}
 				},
@@ -3250,9 +3205,9 @@
 			"picks": [
 				{
 					"label": "Fastest",
-					"id": "depth-anything-v2-s",
-					"doc": "/models/depth_anything_v2",
-					"note": "4.5 ms"
+					"id": "zipdepth-base",
+					"doc": "/models/zipdepth",
+					"note": "3.0 ms"
 				},
 				{
 					"label": "Most accurate",
@@ -3268,9 +3223,9 @@
 				},
 				{
 					"label": "Fastest commercially usable",
-					"id": "depth-anything-v2-s",
-					"doc": "/models/depth_anything_v2",
-					"note": "4.5 ms"
+					"id": "zipdepth-base",
+					"doc": "/models/zipdepth",
+					"note": "3.0 ms"
 				},
 				{
 					"label": "Most accurate commercially usable",
@@ -3280,6 +3235,90 @@
 				}
 			],
 			"models": [
+				{
+					"id": "zipdepth-base",
+					"doc": "/models/zipdepth",
+					"family": "zipdepth",
+					"mem": {
+						"original": {
+							"alloc": 136,
+							"reserved": 174
+						},
+						"portable": {
+							"alloc": 98,
+							"reserved": 120
+						},
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": "–",
+					"accuracy_metric": null,
+					"original_ms": 4.4,
+					"original_size": "994x1482",
+					"original_note": null,
+					"portable_ms": 3,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2026,
+					"peak_mib": null,
+					"compile": {
+						"ms": 1.6,
+						"fails": null,
+						"part": null,
+						"prep_s": 9.36,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 0.725,
+						"fails": null,
+						"part": null,
+						"prep_s": 23.9,
+						"input": null
+					}
+				},
+				{
+					"id": "zipdepth-base-npu",
+					"doc": "/models/zipdepth",
+					"family": "zipdepth",
+					"mem": {
+						"original": {
+							"alloc": 137,
+							"reserved": 178
+						},
+						"portable": {
+							"alloc": 98,
+							"reserved": 120
+						},
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": "–",
+					"accuracy_metric": null,
+					"original_ms": 4.4,
+					"original_size": "994x1482",
+					"original_note": null,
+					"portable_ms": 3,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2026,
+					"peak_mib": null,
+					"compile": {
+						"ms": 1.63,
+						"fails": null,
+						"part": null,
+						"prep_s": 9.1,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 0.669,
+						"fails": null,
+						"part": null,
+						"prep_s": 16.1,
+						"input": null
+					}
+				},
 				{
 					"id": "depth-anything-v2-s",
 					"doc": "/models/depth_anything_v2",
@@ -3568,7 +3607,7 @@
 							"reserved": 396
 						}
 					},
-					"commercial": "yes",
+					"commercial": "no",
 					"accuracy": "0.0470",
 					"accuracy_metric": "NYUv2 AbsRel (scale+shift aligned)",
 					"original_ms": 59.8,
@@ -3613,7 +3652,7 @@
 							"reserved": 396
 						}
 					},
-					"commercial": "yes",
+					"commercial": "no",
 					"accuracy": "0.0549",
 					"accuracy_metric": "NYUv2 AbsRel (scale+shift aligned)",
 					"original_ms": 60.7,
@@ -3658,7 +3697,7 @@
 							"reserved": 396
 						}
 					},
-					"commercial": "yes",
+					"commercial": "no",
 					"accuracy": "0.1089",
 					"accuracy_metric": "NYUv2 AbsRel (scale+shift aligned)",
 					"original_ms": 60.6,
@@ -3838,7 +3877,7 @@
 							"reserved": 536
 						}
 					},
-					"commercial": "yes",
+					"commercial": "no",
 					"accuracy": "0.0034 / 1.0000",
 					"accuracy_metric": "NYUv2 test (every 4th: 164 images) with a 192x256 depth prompt, AbsRel / delta1 (metric)",
 					"original_ms": 108.3,
@@ -4018,7 +4057,7 @@
 							"reserved": 1034
 						}
 					},
-					"commercial": "yes",
+					"commercial": "no",
 					"accuracy": "0.0491",
 					"accuracy_metric": "NYUv2 AbsRel (scale+shift aligned)",
 					"original_ms": 140.7,
@@ -4063,7 +4102,7 @@
 							"reserved": 1034
 						}
 					},
-					"commercial": "yes",
+					"commercial": "no",
 					"accuracy": "0.0444",
 					"accuracy_metric": "NYUv2 AbsRel (scale+shift aligned)",
 					"original_ms": 139.3,
@@ -4108,7 +4147,7 @@
 							"reserved": 1034
 						}
 					},
-					"commercial": "yes",
+					"commercial": "no",
 					"accuracy": "0.0968",
 					"accuracy_metric": "NYUv2 AbsRel (scale+shift aligned)",
 					"original_ms": 140.7,
@@ -4243,7 +4282,7 @@
 							"reserved": 1210
 						}
 					},
-					"commercial": "yes",
+					"commercial": "no",
 					"accuracy": "0.0034 / 1.0000",
 					"accuracy_metric": "NYUv2 test (every 4th: 164 images) with a 192x256 depth prompt, AbsRel / delta1 (metric)",
 					"original_ms": 268.8,
@@ -4603,7 +4642,7 @@
 							"reserved": 1298
 						}
 					},
-					"commercial": "yes",
+					"commercial": "no",
 					"accuracy": "0.0208 / 0.9883",
 					"accuracy_metric": "NYUv2 test (every 4th: 164 images) with a 192x256 depth prompt, AbsRel / delta1 (metric)",
 					"original_ms": 380.8,
@@ -4783,7 +4822,7 @@
 							"reserved": 1486
 						}
 					},
-					"commercial": "yes",
+					"commercial": "no",
 					"accuracy": "0.0546",
 					"accuracy_metric": "NYUv2 AbsRel (scale+shift aligned)",
 					"original_ms": 438.5,
@@ -5343,6 +5382,78 @@
 						"prep_s": null,
 						"input": null
 					}
+				},
+				{
+					"id": "sapiens2-normal-0.4b",
+					"doc": "/models/sapiens2_normal",
+					"family": "sapiens2_normal",
+					"mem": {
+						"original": {
+							"alloc": 3234,
+							"reserved": 4306
+						},
+						"portable": {
+							"alloc": 1432,
+							"reserved": 1900
+						},
+						"kernels": null
+					},
+					"commercial": "unclear",
+					"accuracy": "–",
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": null,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2026,
+					"peak_mib": null,
+					"compile": {
+						"ms": null,
+						"fails": "only tested for 1024x768",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					},
+					"tensorrt": null
+				},
+				{
+					"id": "sapiens2-normal-1b",
+					"doc": "/models/sapiens2_normal",
+					"family": "sapiens2_normal",
+					"mem": {
+						"original": {
+							"alloc": 9461,
+							"reserved": 9914
+						},
+						"portable": {
+							"alloc": 3504,
+							"reserved": 4156
+						},
+						"kernels": null
+					},
+					"commercial": "unclear",
+					"accuracy": "–",
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": null,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2026,
+					"peak_mib": null,
+					"compile": {
+						"ms": null,
+						"fails": "only tested for 1024x768",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					},
+					"tensorrt": null
 				}
 			]
 		},
@@ -7030,6 +7141,39 @@
 						"prep_s": 53.8,
 						"input": null
 					}
+				},
+				{
+					"id": "pplcnet-doc-ori",
+					"doc": "/models/pplcnet",
+					"family": "pplcnet",
+					"mem": {
+						"original": {
+							"alloc": 68,
+							"reserved": 68
+						},
+						"portable": {
+							"alloc": 38,
+							"reserved": 48
+						},
+						"kernels": {
+							"alloc": 38,
+							"reserved": 46
+						}
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 2.9,
+					"original_size": "224x224",
+					"original_note": null,
+					"portable_ms": 2.1,
+					"kernels_ms": 1.2,
+					"speedup": 2.5,
+					"speedup_vs": "original",
+					"year": 2021,
+					"peak_mib": 38,
+					"compile": null,
+					"tensorrt": null
 				},
 				{
 					"id": "repvit_m1_5",
@@ -8830,6 +8974,39 @@
 						"prep_s": 42,
 						"input": null
 					}
+				},
+				{
+					"id": "docling-figure-classifier-v2.5",
+					"doc": "/models/document_figure",
+					"family": "document_figure",
+					"mem": {
+						"original": {
+							"alloc": 47,
+							"reserved": 66
+						},
+						"portable": {
+							"alloc": 46,
+							"reserved": 70
+						},
+						"kernels": {
+							"alloc": 46,
+							"reserved": 70
+						}
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 7,
+					"original_size": "224x224",
+					"original_note": null,
+					"portable_ms": 4.9,
+					"kernels_ms": 2.9,
+					"speedup": 2.4,
+					"speedup_vs": "original",
+					"year": 2026,
+					"peak_mib": 46,
+					"compile": null,
+					"tensorrt": null
 				},
 				{
 					"id": "convnextv2_base",
@@ -10967,6 +11144,78 @@
 						"prep_s": 84.9,
 						"input": null
 					}
+				},
+				{
+					"id": "sapiens2-seg-0.4b",
+					"doc": "/models/sapiens2",
+					"family": "sapiens2",
+					"mem": {
+						"original": {
+							"alloc": 2670,
+							"reserved": 3206
+						},
+						"portable": {
+							"alloc": 1082,
+							"reserved": 1264
+						},
+						"kernels": null
+					},
+					"commercial": "unclear",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": null,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2026,
+					"peak_mib": null,
+					"compile": {
+						"ms": null,
+						"fails": "only tested for 1024x768",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					},
+					"tensorrt": null
+				},
+				{
+					"id": "sapiens2-seg-1b",
+					"doc": "/models/sapiens2",
+					"family": "sapiens2",
+					"mem": {
+						"original": {
+							"alloc": 8766,
+							"reserved": 9664
+						},
+						"portable": {
+							"alloc": 3111,
+							"reserved": 3412
+						},
+						"kernels": null
+					},
+					"commercial": "unclear",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": null,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2026,
+					"peak_mib": null,
+					"compile": {
+						"ms": null,
+						"fails": "only tested for 1024x768",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					},
+					"tensorrt": null
 				}
 			]
 		},
@@ -11723,7 +11972,7 @@
 							"reserved": 244
 						}
 					},
-					"commercial": "yes",
+					"commercial": "no",
 					"accuracy": "38.24 / 41.69 / 23.76",
 					"accuracy_metric": "BSDS500 test (first 75 images), boundary ODS / OIS / AP %",
 					"original_ms": 25.2,
@@ -11903,7 +12152,7 @@
 							"reserved": 284
 						}
 					},
-					"commercial": "yes",
+					"commercial": "no",
 					"accuracy": "42.88 / 46.45 / 36.60",
 					"accuracy_metric": "BSDS500 test (first 75 images), boundary ODS / OIS / AP %",
 					"original_ms": 30.4,
@@ -11948,7 +12197,7 @@
 							"reserved": 284
 						}
 					},
-					"commercial": "yes",
+					"commercial": "no",
 					"accuracy": "49.18 / 52.24 / 36.92",
 					"accuracy_metric": "BSDS500 test (first 75 images), boundary ODS / OIS / AP %",
 					"original_ms": 29.8,
@@ -12219,6 +12468,51 @@
 						"fails": null,
 						"part": "image encoder",
 						"prep_s": 24.1,
+						"input": null
+					}
+				},
+				{
+					"id": "edgetam",
+					"doc": "/models/edgetam",
+					"family": "edgetam",
+					"mem": {
+						"original": {
+							"alloc": 430,
+							"reserved": 574
+						},
+						"portable": {
+							"alloc": 126,
+							"reserved": 158
+						},
+						"kernels": {
+							"alloc": 126,
+							"reserved": 156
+						}
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 22,
+					"original_size": "1024x1024",
+					"original_note": null,
+					"portable_ms": 9.3,
+					"kernels_ms": 6.9,
+					"speedup": 3.2,
+					"speedup_vs": "original",
+					"year": 2025,
+					"peak_mib": 126,
+					"compile": {
+						"ms": 6.16,
+						"fails": null,
+						"part": null,
+						"prep_s": 16.9,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 2.27,
+						"fails": null,
+						"part": "image encoder",
+						"prep_s": 43.6,
 						"input": null
 					}
 				},
@@ -14810,6 +15104,36 @@
 					}
 				},
 				{
+					"id": "rtdetrv4-s-coco",
+					"doc": "/models/dfine",
+					"family": "dfine",
+					"mem": {
+						"original": null,
+						"portable": {
+							"alloc": 108,
+							"reserved": 128
+						},
+						"kernels": {
+							"alloc": 108,
+							"reserved": 128
+						}
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": 11.4,
+					"kernels_ms": 12.3,
+					"speedup": 0.9,
+					"speedup_vs": "portable",
+					"year": 2024,
+					"peak_mib": 108,
+					"compile": null,
+					"tensorrt": null
+				},
+				{
 					"id": "detr-r101-coco",
 					"doc": "/models/detr",
 					"family": "detr",
@@ -14853,6 +15177,36 @@
 						"prep_s": 35,
 						"input": null
 					}
+				},
+				{
+					"id": "rtdetrv4-m-coco",
+					"doc": "/models/dfine",
+					"family": "dfine",
+					"mem": {
+						"original": null,
+						"portable": {
+							"alloc": 129,
+							"reserved": 142
+						},
+						"kernels": {
+							"alloc": 129,
+							"reserved": 142
+						}
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": 13.8,
+					"kernels_ms": 14.9,
+					"speedup": 0.9,
+					"speedup_vs": "portable",
+					"year": 2024,
+					"peak_mib": 129,
+					"compile": null,
+					"tensorrt": null
 				},
 				{
 					"id": "rf-detr-seg-2xl-coco",
@@ -14900,6 +15254,36 @@
 					}
 				},
 				{
+					"id": "rtdetrv4-l-coco",
+					"doc": "/models/dfine",
+					"family": "dfine",
+					"mem": {
+						"original": null,
+						"portable": {
+							"alloc": 155,
+							"reserved": 172
+						},
+						"kernels": {
+							"alloc": 155,
+							"reserved": 194
+						}
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": 16.4,
+					"kernels_ms": 18,
+					"speedup": 0.9,
+					"speedup_vs": "portable",
+					"year": 2024,
+					"peak_mib": 155,
+					"compile": null,
+					"tensorrt": null
+				},
+				{
 					"id": "faster-rcnn-r50-fpn-3x-coco",
 					"doc": "/models/rcnn",
 					"family": "rcnn",
@@ -14943,6 +15327,36 @@
 						"prep_s": 15.6,
 						"input": null
 					}
+				},
+				{
+					"id": "rtdetrv4-x-coco",
+					"doc": "/models/dfine",
+					"family": "dfine",
+					"mem": {
+						"original": null,
+						"portable": {
+							"alloc": 230,
+							"reserved": 258
+						},
+						"kernels": {
+							"alloc": 231,
+							"reserved": 258
+						}
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": 18.6,
+					"kernels_ms": 20.3,
+					"speedup": 0.9,
+					"speedup_vs": "portable",
+					"year": 2024,
+					"peak_mib": 231,
+					"compile": null,
+					"tensorrt": null
 				},
 				{
 					"id": "mask-rcnn-r50-fpn-3x-coco",
@@ -15035,6 +15449,51 @@
 					}
 				},
 				{
+					"id": "llmdet-tiny",
+					"doc": "/models/grounding_dino",
+					"family": "grounding_dino",
+					"mem": {
+						"original": {
+							"alloc": 2544,
+							"reserved": 2720
+						},
+						"portable": {
+							"alloc": 989,
+							"reserved": 1108
+						},
+						"kernels": {
+							"alloc": 989,
+							"reserved": 1108
+						}
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 201.2,
+					"original_size": "800x1344",
+					"original_note": null,
+					"portable_ms": 103.4,
+					"kernels_ms": 80.5,
+					"speedup": 2.5,
+					"speedup_vs": "original",
+					"year": 2025,
+					"peak_mib": 989,
+					"compile": {
+						"ms": 80.2,
+						"fails": null,
+						"part": null,
+						"prep_s": 138,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": null,
+						"fails": "public API unavailable",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					}
+				},
+				{
 					"id": "grounding-dino-tiny",
 					"doc": "/models/grounding_dino",
 					"family": "grounding_dino",
@@ -15121,6 +15580,51 @@
 						"fails": null,
 						"part": null,
 						"prep_s": 104,
+						"input": null
+					}
+				},
+				{
+					"id": "llmdet-base",
+					"doc": "/models/grounding_dino",
+					"family": "grounding_dino",
+					"mem": {
+						"original": {
+							"alloc": 2898,
+							"reserved": 3098
+						},
+						"portable": {
+							"alloc": 1107,
+							"reserved": 1324
+						},
+						"kernels": {
+							"alloc": 1107,
+							"reserved": 1324
+						}
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 228.8,
+					"original_size": "800x1344",
+					"original_note": null,
+					"portable_ms": 125.8,
+					"kernels_ms": 102.7,
+					"speedup": 2.2,
+					"speedup_vs": "original",
+					"year": 2025,
+					"peak_mib": 1107,
+					"compile": {
+						"ms": 98.6,
+						"fails": null,
+						"part": null,
+						"prep_s": 144,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": null,
+						"fails": "public API unavailable",
+						"part": null,
+						"prep_s": null,
 						"input": null
 					}
 				},
@@ -15258,6 +15762,132 @@
 						"prep_s": 33.8,
 						"input": null
 					}
+				},
+				{
+					"id": "llmdet-large",
+					"doc": "/models/grounding_dino",
+					"family": "grounding_dino",
+					"mem": {
+						"original": {
+							"alloc": 9329,
+							"reserved": 9914
+						},
+						"portable": {
+							"alloc": 2484,
+							"reserved": 3150
+						},
+						"kernels": {
+							"alloc": 2484,
+							"reserved": 3148
+						}
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 849.2,
+					"original_size": "800x1344",
+					"original_note": null,
+					"portable_ms": 450.5,
+					"kernels_ms": 343.4,
+					"speedup": 2.5,
+					"speedup_vs": "original",
+					"year": 2025,
+					"peak_mib": 2484,
+					"compile": {
+						"ms": 357,
+						"fails": null,
+						"part": null,
+						"prep_s": 171,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": null,
+						"fails": "public API unavailable",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					}
+				},
+				{
+					"id": "mm-grounding-dino-large",
+					"doc": "/models/grounding_dino",
+					"family": "grounding_dino",
+					"mem": {
+						"original": {
+							"alloc": 9329,
+							"reserved": 9914
+						},
+						"portable": {
+							"alloc": 2484,
+							"reserved": 3150
+						},
+						"kernels": {
+							"alloc": 2484,
+							"reserved": 3148
+						}
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 849.1,
+					"original_size": "800x1344",
+					"original_note": null,
+					"portable_ms": 451.8,
+					"kernels_ms": 343.6,
+					"speedup": 2.5,
+					"speedup_vs": "original",
+					"year": 2024,
+					"peak_mib": 2484,
+					"compile": {
+						"ms": 359,
+						"fails": null,
+						"part": null,
+						"prep_s": 174,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": null,
+						"fails": "public API unavailable",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					}
+				},
+				{
+					"id": "cellpose-sam",
+					"doc": "/models/cellpose_sam",
+					"family": "cellpose_sam",
+					"mem": {
+						"original": {
+							"alloc": 1577,
+							"reserved": 2939
+						},
+						"portable": {
+							"alloc": 6922,
+							"reserved": 8428
+						},
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": null,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2025,
+					"peak_mib": null,
+					"compile": {
+						"ms": null,
+						"fails": "only tested for 383x512",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					},
+					"tensorrt": null
 				}
 			]
 		},
@@ -15372,6 +16002,96 @@
 					}
 				},
 				{
+					"id": "ppocrv6-tiny",
+					"doc": "/models/ppocrv6",
+					"family": "ppocrv6",
+					"mem": {
+						"original": {
+							"alloc": 196,
+							"reserved": 355
+						},
+						"portable": {
+							"alloc": 703,
+							"reserved": 718
+						},
+						"kernels": {
+							"alloc": 703,
+							"reserved": 718
+						}
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 203.3,
+					"original_size": "1080x1920",
+					"original_note": null,
+					"portable_ms": 47.9,
+					"kernels_ms": 47.9,
+					"speedup": 4.2,
+					"speedup_vs": "original",
+					"year": 2025,
+					"peak_mib": 703,
+					"compile": {
+						"ms": 55,
+						"fails": null,
+						"part": null,
+						"prep_s": 50.2,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": null,
+						"fails": "ONNX export: torch.export failed",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					}
+				},
+				{
+					"id": "ppocrv6-small",
+					"doc": "/models/ppocrv6",
+					"family": "ppocrv6",
+					"mem": {
+						"original": {
+							"alloc": 415,
+							"reserved": 1024
+						},
+						"portable": {
+							"alloc": 1377,
+							"reserved": 1394
+						},
+						"kernels": {
+							"alloc": 1377,
+							"reserved": 1394
+						}
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 385.8,
+					"original_size": "1080x1920",
+					"original_note": null,
+					"portable_ms": 88,
+					"kernels_ms": 88,
+					"speedup": 4.4,
+					"speedup_vs": "original",
+					"year": 2025,
+					"peak_mib": 1377,
+					"compile": {
+						"ms": 143,
+						"fails": null,
+						"part": null,
+						"prep_s": 46.8,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": null,
+						"fails": "ONNX export: torch.export failed",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					}
+				},
+				{
 					"id": "ppocrv5-mobile",
 					"doc": "/models/ppocrv5",
 					"family": "ppocrv5",
@@ -15413,6 +16133,51 @@
 						"fails": null,
 						"part": null,
 						"prep_s": 156,
+						"input": null
+					}
+				},
+				{
+					"id": "ppocrv6-medium",
+					"doc": "/models/ppocrv6",
+					"family": "ppocrv6",
+					"mem": {
+						"original": {
+							"alloc": 516,
+							"reserved": 950
+						},
+						"portable": {
+							"alloc": 2876,
+							"reserved": 2884
+						},
+						"kernels": {
+							"alloc": 2876,
+							"reserved": 2884
+						}
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 490.4,
+					"original_size": "1080x1920",
+					"original_note": null,
+					"portable_ms": 223.7,
+					"kernels_ms": 223.8,
+					"speedup": 2.2,
+					"speedup_vs": "original",
+					"year": 2025,
+					"peak_mib": 2876,
+					"compile": {
+						"ms": 230,
+						"fails": null,
+						"part": null,
+						"prep_s": 42,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": null,
+						"fails": "ONNX export: torch.export failed",
+						"part": null,
+						"prep_s": null,
 						"input": null
 					}
 				},
@@ -15799,6 +16564,39 @@
 					}
 				},
 				{
+					"id": "mediapipe-face-landmarker",
+					"doc": "/models/mediapipe_face",
+					"family": "mediapipe_face",
+					"mem": {
+						"original": null,
+						"portable": {
+							"alloc": 35,
+							"reserved": 98
+						},
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 7.9,
+					"original_size": "1080x1920",
+					"original_note": null,
+					"portable_ms": 3,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2019,
+					"peak_mib": null,
+					"compile": {
+						"ms": null,
+						"fails": "only tested for 256x256",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					},
+					"tensorrt": null
+				},
+				{
 					"id": "rtmpose-s-halpe26",
 					"doc": "/models/rtmpose",
 					"family": "rtmpose",
@@ -15887,6 +16685,39 @@
 						"prep_s": 16.5,
 						"input": null
 					}
+				},
+				{
+					"id": "mediapipe-hand-landmarker",
+					"doc": "/models/mediapipe_hand",
+					"family": "mediapipe_hand",
+					"mem": {
+						"original": null,
+						"portable": {
+							"alloc": 106,
+							"reserved": 180
+						},
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 27.8,
+					"original_size": "1080x1920",
+					"original_note": null,
+					"portable_ms": 3.1,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2020,
+					"peak_mib": null,
+					"compile": {
+						"ms": null,
+						"fails": "only tested for 640x960",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					},
+					"tensorrt": null
 				},
 				{
 					"id": "dwpose-s",
@@ -17597,6 +18428,78 @@
 						"prep_s": 47.3,
 						"input": null
 					}
+				},
+				{
+					"id": "sapiens2-pose-0.4b",
+					"doc": "/models/sapiens2_pose",
+					"family": "sapiens2_pose",
+					"mem": {
+						"original": {
+							"alloc": 2754,
+							"reserved": 2930
+						},
+						"portable": {
+							"alloc": 1093,
+							"reserved": 1324
+						},
+						"kernels": null
+					},
+					"commercial": "unclear",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": null,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2026,
+					"peak_mib": null,
+					"compile": {
+						"ms": null,
+						"fails": "only tested for 335x500",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					},
+					"tensorrt": null
+				},
+				{
+					"id": "sapiens2-pose-1b",
+					"doc": "/models/sapiens2_pose",
+					"family": "sapiens2_pose",
+					"mem": {
+						"original": {
+							"alloc": 9093,
+							"reserved": 9696
+						},
+						"portable": {
+							"alloc": 3228,
+							"reserved": 3508
+						},
+						"kernels": null
+					},
+					"commercial": "unclear",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": null,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2026,
+					"peak_mib": null,
+					"compile": {
+						"ms": null,
+						"fails": "only tested for 335x500",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					},
+					"tensorrt": null
 				}
 			]
 		},
@@ -19916,6 +20819,48 @@
 					}
 				},
 				{
+					"id": "vjepa2-vitl-fpc64-256",
+					"doc": "/models/vjepa2",
+					"family": "vjepa2",
+					"mem": {
+						"original": {
+							"alloc": 1410,
+							"reserved": 1428
+						},
+						"portable": {
+							"alloc": 717,
+							"reserved": 746
+						},
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 64.6,
+					"original_size": "224x224",
+					"original_note": null,
+					"portable_ms": 9.6,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2025,
+					"peak_mib": null,
+					"compile": {
+						"ms": 4.83,
+						"fails": null,
+						"part": null,
+						"prep_s": 12.1,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 2.98,
+						"fails": null,
+						"part": null,
+						"prep_s": 37.1,
+						"input": null
+					}
+				},
+				{
 					"id": "c-radio-v3-g",
 					"doc": "/models/c_radio",
 					"family": "c_radio",
@@ -20141,6 +21086,48 @@
 					}
 				},
 				{
+					"id": "vjepa2-vitg-fpc64-256",
+					"doc": "/models/vjepa2",
+					"family": "vjepa2",
+					"mem": {
+						"original": {
+							"alloc": 4196,
+							"reserved": 4536
+						},
+						"portable": {
+							"alloc": 2081,
+							"reserved": 2228
+						},
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 103.8,
+					"original_size": "224x224",
+					"original_note": null,
+					"portable_ms": 15.2,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2025,
+					"peak_mib": null,
+					"compile": {
+						"ms": 13.7,
+						"fails": null,
+						"part": null,
+						"prep_s": 19.3,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 9.4,
+						"fails": null,
+						"part": null,
+						"prep_s": 74.3,
+						"input": null
+					}
+				},
+				{
 					"id": "pe-spatial-g14-448",
 					"doc": "/models/perception_encoder",
 					"family": "perception_encoder",
@@ -20298,6 +21285,90 @@
 					}
 				},
 				{
+					"id": "lvface-t",
+					"doc": "/models/lvface",
+					"family": "lvface",
+					"mem": {
+						"original": {
+							"alloc": 146,
+							"reserved": 160
+						},
+						"portable": {
+							"alloc": 73,
+							"reserved": 100
+						},
+						"kernels": null
+					},
+					"commercial": "no",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 8.6,
+					"original_size": "480x640",
+					"original_note": null,
+					"portable_ms": 3.9,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2025,
+					"peak_mib": null,
+					"compile": {
+						"ms": 2.05,
+						"fails": null,
+						"part": null,
+						"prep_s": 6.99,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 0.371,
+						"fails": null,
+						"part": null,
+						"prep_s": 13.7,
+						"input": null
+					}
+				},
+				{
+					"id": "lvface-s",
+					"doc": "/models/lvface",
+					"family": "lvface",
+					"mem": {
+						"original": {
+							"alloc": 472,
+							"reserved": 486
+						},
+						"portable": {
+							"alloc": 182,
+							"reserved": 210
+						},
+						"kernels": null
+					},
+					"commercial": "no",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 8.8,
+					"original_size": "480x640",
+					"original_note": null,
+					"portable_ms": 4.1,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2025,
+					"peak_mib": null,
+					"compile": {
+						"ms": 2.22,
+						"fails": null,
+						"part": null,
+						"prep_s": 7.17,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 0.756,
+						"fails": null,
+						"part": null,
+						"prep_s": 15.1,
+						"input": null
+					}
+				},
+				{
 					"id": "megaloc",
 					"doc": "/models/megaloc",
 					"family": "megaloc",
@@ -20339,6 +21410,300 @@
 						"fails": null,
 						"part": null,
 						"prep_s": 51.1,
+						"input": null
+					}
+				},
+				{
+					"id": "clip-b16-openai-text",
+					"doc": "/models/image_text",
+					"family": "image_text",
+					"mem": {
+						"original": {
+							"alloc": 330,
+							"reserved": 380
+						},
+						"portable": {
+							"alloc": 336,
+							"reserved": 354
+						},
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 5.1,
+					"original_size": "480x640",
+					"original_note": null,
+					"portable_ms": 4.3,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2021,
+					"peak_mib": null,
+					"compile": {
+						"ms": 3.07,
+						"fails": null,
+						"part": null,
+						"prep_s": 8.72,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 1.1,
+						"fails": null,
+						"part": null,
+						"prep_s": 19.8,
+						"input": null
+					}
+				},
+				{
+					"id": "siglip2-b16-256-text",
+					"doc": "/models/image_text",
+					"family": "image_text",
+					"mem": {
+						"original": {
+							"alloc": 767,
+							"reserved": 1164
+						},
+						"portable": {
+							"alloc": 774,
+							"reserved": 794
+						},
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 5.5,
+					"original_size": "480x640",
+					"original_note": null,
+					"portable_ms": 5,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2025,
+					"peak_mib": null,
+					"compile": {
+						"ms": 3.23,
+						"fails": null,
+						"part": null,
+						"prep_s": 8.6,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 1.15,
+						"fails": null,
+						"part": null,
+						"prep_s": 41.8,
+						"input": null
+					}
+				},
+				{
+					"id": "clip-b32-openai-text",
+					"doc": "/models/image_text",
+					"family": "image_text",
+					"mem": {
+						"original": {
+							"alloc": 329,
+							"reserved": 398
+						},
+						"portable": {
+							"alloc": 340,
+							"reserved": 352
+						},
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 6.3,
+					"original_size": "480x640",
+					"original_note": null,
+					"portable_ms": 5.7,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2021,
+					"peak_mib": null,
+					"compile": {
+						"ms": 3.27,
+						"fails": null,
+						"part": null,
+						"prep_s": 8.64,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 0.814,
+						"fails": null,
+						"part": null,
+						"prep_s": 19.4,
+						"input": null
+					}
+				},
+				{
+					"id": "lvface-b",
+					"doc": "/models/lvface",
+					"family": "lvface",
+					"mem": {
+						"original": {
+							"alloc": 617,
+							"reserved": 624
+						},
+						"portable": {
+							"alloc": 254,
+							"reserved": 276
+						},
+						"kernels": null
+					},
+					"commercial": "no",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 17.1,
+					"original_size": "480x640",
+					"original_note": null,
+					"portable_ms": 6.5,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2025,
+					"peak_mib": null,
+					"compile": {
+						"ms": 3.79,
+						"fails": null,
+						"part": null,
+						"prep_s": 10,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 1.24,
+						"fails": null,
+						"part": null,
+						"prep_s": 20.2,
+						"input": null
+					}
+				},
+				{
+					"id": "lvface-l",
+					"doc": "/models/lvface",
+					"family": "lvface",
+					"mem": {
+						"original": {
+							"alloc": 1339,
+							"reserved": 1350
+						},
+						"portable": {
+							"alloc": 526,
+							"reserved": 546
+						},
+						"kernels": null
+					},
+					"commercial": "no",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 17.4,
+					"original_size": "480x640",
+					"original_note": null,
+					"portable_ms": 6.9,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2025,
+					"peak_mib": null,
+					"compile": {
+						"ms": 4.28,
+						"fails": null,
+						"part": null,
+						"prep_s": 10.2,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 2,
+						"fails": null,
+						"part": null,
+						"prep_s": 23.9,
+						"input": null
+					}
+				},
+				{
+					"id": "clip-l14-openai-text",
+					"doc": "/models/image_text",
+					"family": "image_text",
+					"mem": {
+						"original": {
+							"alloc": 860,
+							"reserved": 934
+						},
+						"portable": {
+							"alloc": 869,
+							"reserved": 894
+						},
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 8.8,
+					"original_size": "480x640",
+					"original_note": null,
+					"portable_ms": 7.9,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2021,
+					"peak_mib": null,
+					"compile": {
+						"ms": 6.42,
+						"fails": null,
+						"part": null,
+						"prep_s": 12.8,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 3.99,
+						"fails": null,
+						"part": null,
+						"prep_s": 33,
+						"input": null
+					}
+				},
+				{
+					"id": "siglip2-l16-256-text",
+					"doc": "/models/image_text",
+					"family": "image_text",
+					"mem": {
+						"original": {
+							"alloc": 1720,
+							"reserved": 2220
+						},
+						"portable": {
+							"alloc": 1725,
+							"reserved": 1740
+						},
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 9,
+					"original_size": "480x640",
+					"original_note": null,
+					"portable_ms": 8.3,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2025,
+					"peak_mib": null,
+					"compile": {
+						"ms": 5.31,
+						"fails": null,
+						"part": null,
+						"prep_s": 11.9,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 2.96,
+						"fails": null,
+						"part": null,
+						"prep_s": 45.4,
 						"input": null
 					}
 				}
@@ -20696,6 +22061,48 @@
 					}
 				},
 				{
+					"id": "triposr",
+					"doc": "/models/triposr",
+					"family": "triposr",
+					"mem": {
+						"original": {
+							"alloc": 2557,
+							"reserved": 3230
+						},
+						"portable": {
+							"alloc": 1656,
+							"reserved": 1906
+						},
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 1628.1,
+					"original_size": "512x512",
+					"original_note": null,
+					"portable_ms": 358.1,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2024,
+					"peak_mib": null,
+					"compile": {
+						"ms": 279,
+						"fails": null,
+						"part": null,
+						"prep_s": 46.9,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 43.1,
+						"fails": null,
+						"part": null,
+						"prep_s": 74.5,
+						"input": null
+					}
+				},
+				{
 					"id": "anysplat",
 					"doc": "/models/anysplat",
 					"family": "anysplat",
@@ -20713,7 +22120,7 @@
 							"reserved": 4232
 						}
 					},
-					"commercial": "yes",
+					"commercial": "no",
 					"accuracy": "0.0108 / 99.93",
 					"accuracy_metric": "DTU scans 1, 9, 24, 33, 75, view 24 + 7 sources, AbsRel / delta1 %",
 					"original_ms": 741.2,
@@ -22776,10 +24183,10 @@
 					"year": 2025,
 					"peak_mib": 3805,
 					"compile": {
-						"ms": null,
-						"fails": "CUDA out of memory (requested 1.96 GiB); only tested for 375x1242",
+						"ms": 1949,
+						"fails": null,
 						"part": null,
-						"prep_s": null,
+						"prep_s": 62.2,
 						"input": null
 					},
 					"tensorrt": {
@@ -24783,18 +26190,51 @@
 			"picks": [
 				{
 					"label": "Fastest",
-					"id": "span-x4",
-					"doc": "/models/span",
-					"note": "14.6 ms"
+					"id": "uvdoc",
+					"doc": "/models/uvdoc",
+					"note": "4.2 ms"
 				},
 				{
 					"label": "Fastest commercially usable",
-					"id": "span-x4",
-					"doc": "/models/span",
-					"note": "14.6 ms"
+					"id": "uvdoc",
+					"doc": "/models/uvdoc",
+					"note": "4.2 ms"
 				}
 			],
 			"models": [
+				{
+					"id": "uvdoc",
+					"doc": "/models/uvdoc",
+					"family": "uvdoc",
+					"mem": {
+						"original": {
+							"alloc": 62,
+							"reserved": 94
+						},
+						"portable": {
+							"alloc": 35,
+							"reserved": 60
+						},
+						"kernels": {
+							"alloc": 33,
+							"reserved": 42
+						}
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 9.5,
+					"original_size": "512x512",
+					"original_note": null,
+					"portable_ms": 5,
+					"kernels_ms": 4.2,
+					"speedup": 2.3,
+					"speedup_vs": "original",
+					"year": 2023,
+					"peak_mib": 33,
+					"compile": null,
+					"tensorrt": null
+				},
 				{
 					"id": "span-x4",
 					"doc": "/models/span",
@@ -26660,6 +28100,39 @@
 					}
 				},
 				{
+					"id": "totalsegmentator-v3-total-single",
+					"doc": "/models/totalsegmentator",
+					"family": "totalsegmentator",
+					"mem": {
+						"original": {
+							"alloc": 4301,
+							"reserved": 5088
+						},
+						"portable": {
+							"alloc": 6089,
+							"reserved": 8990
+						},
+						"kernels": {
+							"alloc": 3213,
+							"reserved": 3406
+						}
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 2260.8,
+					"original_size": "200x200",
+					"original_note": null,
+					"portable_ms": 2350.8,
+					"kernels_ms": 1567.5,
+					"speedup": 1.5,
+					"speedup_vs": "portable",
+					"year": 2023,
+					"peak_mib": 3213,
+					"compile": null,
+					"tensorrt": null
+				},
+				{
 					"id": "totalsegmentator-v3-total-small",
 					"doc": "/models/totalsegmentator",
 					"family": "totalsegmentator",
@@ -26801,7 +28274,7 @@
 			"measured": {
 				"from": "2026-11-06",
 				"to": "2026-11-25",
-				"rows": 2289
+				"rows": 2285
 			},
 			"memory_kind": "process-footprint",
 			"tasks": [
@@ -41813,37 +43286,6 @@
 						"first_call_s": 54.192
 					}
 				},
-				"coex-sceneflow": {
-					"task": "stereo",
-					"original": {
-						"ms": 1023.892,
-						"dtype": "fp32",
-						"alloc": 5473,
-						"reserved": null,
-						"load_s": 36.27,
-						"first_call_s": 2.029
-					},
-					"portable": {
-						"ms": 241.205,
-						"dtype": "fp16",
-						"alloc": 3631,
-						"reserved": null,
-						"load_s": 0.46,
-						"first_call_s": 0.775
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "no Metal kernels for this family (card mps_kernels)"
-					},
-					"cpu": {
-						"ms": 1632.046,
-						"dtype": "fp32",
-						"alloc": 6131,
-						"reserved": null,
-						"load_s": 0.2,
-						"first_call_s": 1.886
-					}
-				},
 				"crestereo-eth3d": {
 					"task": "stereo",
 					"original": {
@@ -44265,7 +45707,7 @@
 			"measured": {
 				"from": "2026-11-19",
 				"to": "2026-11-25",
-				"rows": 1707
+				"rows": 1705
 			},
 			"memory_kind": "process-footprint",
 			"tasks": [
@@ -55516,25 +56958,6 @@
 						"first_call_s": 54.192
 					}
 				},
-				"coex-sceneflow": {
-					"task": "stereo",
-					"portable": {
-						"ms": 214.605,
-						"dtype": "fp16",
-						"alloc": 947,
-						"reserved": null,
-						"load_s": 0.16,
-						"first_call_s": 0.245
-					},
-					"cpu": {
-						"ms": 1632.046,
-						"dtype": "fp32",
-						"alloc": 6131,
-						"reserved": null,
-						"load_s": 0.2,
-						"first_call_s": 1.886
-					}
-				},
 				"crestereo-eth3d": {
 					"task": "stereo",
 					"portable": {
@@ -57257,7 +58680,7 @@
 			"measured": {
 				"from": "2026-11-07",
 				"to": "2026-11-29",
-				"rows": 1156
+				"rows": 1154
 			},
 			"memory_kind": "torch-peak",
 			"tasks": [
@@ -59011,25 +60434,6 @@
 						"reserved": 4598,
 						"load_s": 4.12,
 						"first_call_s": 0.654
-					}
-				},
-				"coex-sceneflow": {
-					"task": "stereo",
-					"portable": {
-						"ms": 66.532,
-						"dtype": "fp16",
-						"alloc": 1102,
-						"reserved": 1214,
-						"load_s": 0.45,
-						"first_call_s": 1.088
-					},
-					"kernels": {
-						"ms": 32.42,
-						"dtype": "fp16",
-						"alloc": 444,
-						"reserved": 654,
-						"load_s": 2.84,
-						"first_call_s": 0.737
 					}
 				},
 				"crestereo-eth3d": {
@@ -68010,7 +69414,7 @@
 			"measured": {
 				"from": "2026-11-07",
 				"to": "2026-11-08",
-				"rows": 238
+				"rows": 236
 			},
 			"memory_kind": "torch-peak",
 			"tasks": [
@@ -69754,25 +71158,6 @@
 						"first_call_s": 0.323
 					}
 				},
-				"coex-sceneflow": {
-					"task": "stereo",
-					"portable": {
-						"ms": 21.85,
-						"dtype": "fp16",
-						"alloc": 1102,
-						"reserved": 1214,
-						"load_s": 0.79,
-						"first_call_s": 0.763
-					},
-					"kernels": {
-						"ms": 11.926,
-						"dtype": "fp16",
-						"alloc": 444,
-						"reserved": 654,
-						"load_s": 2.34,
-						"first_call_s": 0.566
-					}
-				},
 				"crestereo-eth3d": {
 					"task": "stereo",
 					"portable": {
@@ -70300,7 +71685,7 @@
 			"measured": {
 				"from": "2026-11-07",
 				"to": "2026-11-08",
-				"rows": 238
+				"rows": 236
 			},
 			"memory_kind": "torch-peak",
 			"tasks": [
@@ -72044,25 +73429,6 @@
 						"first_call_s": 0.556
 					}
 				},
-				"coex-sceneflow": {
-					"task": "stereo",
-					"portable": {
-						"ms": 62.183,
-						"dtype": "fp16",
-						"alloc": 1102,
-						"reserved": 1214,
-						"load_s": 0.47,
-						"first_call_s": 0.606
-					},
-					"kernels": {
-						"ms": 27.34,
-						"dtype": "fp16",
-						"alloc": 420,
-						"reserved": 554,
-						"load_s": 2.12,
-						"first_call_s": 0.307
-					}
-				},
 				"crestereo-eth3d": {
 					"task": "stereo",
 					"portable": {
@@ -72590,7 +73956,7 @@
 			"measured": {
 				"from": "2026-11-07",
 				"to": "2026-11-08",
-				"rows": 234
+				"rows": 232
 			},
 			"memory_kind": "torch-peak",
 			"tasks": [
@@ -74296,25 +75662,6 @@
 						"first_call_s": 0.348
 					}
 				},
-				"coex-sceneflow": {
-					"task": "stereo",
-					"portable": {
-						"ms": 32.559,
-						"dtype": "fp16",
-						"alloc": 1102,
-						"reserved": 1214,
-						"load_s": 0.29,
-						"first_call_s": 0.913
-					},
-					"kernels": {
-						"ms": 16.277,
-						"dtype": "fp16",
-						"alloc": 447,
-						"reserved": 634,
-						"load_s": 2.45,
-						"first_call_s": 0.589
-					}
-				},
 				"crestereo-eth3d": {
 					"task": "stereo",
 					"portable": {
@@ -74842,7 +76189,7 @@
 			"measured": {
 				"from": "2026-11-08",
 				"to": "2026-11-08",
-				"rows": 348
+				"rows": 346
 			},
 			"memory_kind": "torch-peak",
 			"tasks": [
@@ -76985,25 +78332,6 @@
 						"first_call_s": 0.288
 					}
 				},
-				"coex-sceneflow": {
-					"task": "stereo",
-					"portable": {
-						"ms": 14.851,
-						"dtype": "fp16",
-						"alloc": 1102,
-						"reserved": 1194,
-						"load_s": 0.25,
-						"first_call_s": 0.403
-					},
-					"kernels": {
-						"ms": 6.43,
-						"dtype": "fp16",
-						"alloc": 420,
-						"reserved": 514,
-						"load_s": 1.44,
-						"first_call_s": 0.282
-					}
-				},
 				"crestereo-eth3d": {
 					"task": "stereo",
 					"portable": {
@@ -78257,15 +79585,6 @@
 				"sceneflow"
 			]
 		},
-		"coex-sceneflow@1": {
-			"task": "stereo",
-			"tier": "stable",
-			"code": "GPL-3.0-only",
-			"weights": "GPL-3.0-only (assumed from code)",
-			"training": [
-				"sceneflow"
-			]
-		},
 		"crestereo-eth3d@1": {
 			"task": "stereo",
 			"tier": "stable",
@@ -78879,7 +80198,7 @@
 			"task": "depth",
 			"tier": "experimental",
 			"code": "Apache-2.0",
-			"weights": "Apache-2.0",
+			"weights": "CC-BY-NC-4.0",
 			"training": [
 				"unstated"
 			]
@@ -78888,7 +80207,7 @@
 			"task": "depth",
 			"tier": "experimental",
 			"code": "Apache-2.0",
-			"weights": "Apache-2.0",
+			"weights": "CC-BY-NC-4.0",
 			"training": [
 				"unstated"
 			]
@@ -78969,7 +80288,7 @@
 			"task": "depth",
 			"tier": "stable",
 			"code": "Apache-2.0",
-			"weights": "Apache-2.0",
+			"weights": "CC-BY-NC-4.0",
 			"training": [
 				"unstated"
 			]
@@ -78978,7 +80297,7 @@
 			"task": "depth",
 			"tier": "stable",
 			"code": "Apache-2.0",
-			"weights": "Apache-2.0",
+			"weights": "CC-BY-NC-4.0",
 			"training": [
 				"unstated"
 			]
@@ -78996,7 +80315,7 @@
 			"task": "depth",
 			"tier": "stable",
 			"code": "Apache-2.0",
-			"weights": "Apache-2.0",
+			"weights": "CC-BY-NC-4.0",
 			"training": [
 				"unstated"
 			]
@@ -79005,7 +80324,7 @@
 			"task": "depth",
 			"tier": "stable",
 			"code": "Apache-2.0",
-			"weights": "Apache-2.0",
+			"weights": "CC-BY-NC-4.0",
 			"training": [
 				"unstated"
 			]
@@ -79050,7 +80369,7 @@
 			"task": "depth",
 			"tier": "stable",
 			"code": "Apache-2.0",
-			"weights": "Apache-2.0",
+			"weights": "CC-BY-NC-4.0",
 			"training": [
 				"unstated"
 			]
@@ -79059,7 +80378,7 @@
 			"task": "depth",
 			"tier": "stable",
 			"code": "Apache-2.0",
-			"weights": "Apache-2.0",
+			"weights": "CC-BY-NC-4.0",
 			"training": [
 				"unstated"
 			]
@@ -79140,7 +80459,7 @@
 			"task": "depth",
 			"tier": "stable",
 			"code": "BSD-2-Clause",
-			"weights": "BSD-2-Clause (assumed from code)",
+			"weights": "LicenseRef-none",
 			"training": [
 				"unstated"
 			]
@@ -79225,7 +80544,7 @@
 			"task": "depth",
 			"tier": "experimental",
 			"code": "Apache-2.0",
-			"weights": "Apache-2.0",
+			"weights": "CC-BY-NC-4.0",
 			"training": [
 				"unstated"
 			]
@@ -79235,6 +80554,24 @@
 			"tier": "experimental",
 			"code": "Apache-2.0",
 			"weights": "Apache-2.0",
+			"training": [
+				"unstated"
+			]
+		},
+		"sapiens2-normal-0.4b@1": {
+			"task": "depth",
+			"tier": "experimental",
+			"code": "LicenseRef-Sapiens2-License",
+			"weights": "other",
+			"training": [
+				"unstated"
+			]
+		},
+		"sapiens2-normal-1b@1": {
+			"task": "depth",
+			"tier": "experimental",
+			"code": "LicenseRef-Sapiens2-License",
+			"weights": "other",
 			"training": [
 				"unstated"
 			]
@@ -79281,6 +80618,32 @@
 			"code": "Apache-2.0",
 			"weights": "Apache-2.0",
 			"training": [
+				"unstated"
+			]
+		},
+		"zipdepth-base@1": {
+			"task": "depth",
+			"tier": "experimental",
+			"code": "MIT",
+			"weights": "MIT (assumed from code)",
+			"training": [
+				"coco",
+				"objects365",
+				"ade20k",
+				"megadepth",
+				"unstated"
+			]
+		},
+		"zipdepth-base-npu@1": {
+			"task": "depth",
+			"tier": "experimental",
+			"code": "MIT",
+			"weights": "MIT (assumed from code)",
+			"training": [
+				"coco",
+				"objects365",
+				"ade20k",
+				"megadepth",
 				"unstated"
 			]
 		},
@@ -79579,6 +80942,16 @@
 			"training": [
 				"lvd-142m",
 				"imagenet-1k"
+			]
+		},
+		"docling-figure-classifier-v2.5@1": {
+			"task": "classification",
+			"tier": "stable",
+			"code": "Apache-2.0",
+			"weights": "MIT",
+			"training": [
+				"imagenet-1k",
+				"finepdfs-figures"
 			]
 		},
 		"efficientformer_l1.snap_dist_in1k@1": {
@@ -79895,6 +81268,15 @@
 			"weights": "Apache-2.0",
 			"training": [
 				"imagenet-1k"
+			]
+		},
+		"pplcnet-doc-ori@1": {
+			"task": "classification",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"unstated"
 			]
 		},
 		"regnety_160.tv2_in1k@1": {
@@ -80385,6 +81767,24 @@
 				"unstated"
 			]
 		},
+		"sapiens2-seg-0.4b@1": {
+			"task": "segmentation",
+			"tier": "experimental",
+			"code": "LicenseRef-Sapiens2-License",
+			"weights": "other",
+			"training": [
+				"unstated"
+			]
+		},
+		"sapiens2-seg-1b@1": {
+			"task": "segmentation",
+			"tier": "experimental",
+			"code": "LicenseRef-Sapiens2-License",
+			"weights": "other",
+			"training": [
+				"unstated"
+			]
+		},
 		"segformer-b0-ade20k@1": {
 			"task": "segmentation",
 			"tier": "stable",
@@ -80637,7 +82037,7 @@
 			"task": "edges",
 			"tier": "experimental",
 			"code": "MIT",
-			"weights": "MIT (assumed from code)",
+			"weights": "LicenseRef-none",
 			"training": [
 				"unstated"
 			]
@@ -80646,7 +82046,7 @@
 			"task": "edges",
 			"tier": "experimental",
 			"code": "MIT",
-			"weights": "MIT (assumed from code)",
+			"weights": "LicenseRef-none",
 			"training": [
 				"unstated"
 			]
@@ -80655,7 +82055,7 @@
 			"task": "edges",
 			"tier": "experimental",
 			"code": "MIT",
-			"weights": "MIT (assumed from code)",
+			"weights": "LicenseRef-none",
 			"training": [
 				"unstated"
 			]
@@ -80694,6 +82094,15 @@
 			"weights": "Apache-2.0",
 			"training": [
 				"phrasecut"
+			]
+		},
+		"edgetam@1": {
+			"task": "promptable_segmentation",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"unstated"
 			]
 		},
 		"efficientvit-sam-l0@1": {
@@ -80858,6 +82267,15 @@
 				"unstated"
 			]
 		},
+		"cellpose-sam@1": {
+			"task": "detection",
+			"tier": "experimental",
+			"code": "BSD-3-Clause",
+			"weights": "BSD-3-Clause",
+			"training": [
+				"cellpose-sam-train"
+			]
+		},
 		"deim-l-coco@1": {
 			"task": "detection",
 			"tier": "stable",
@@ -81006,6 +82424,33 @@
 				"objects365"
 			]
 		},
+		"llmdet-base@1": {
+			"task": "detection",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"objects365"
+			]
+		},
+		"llmdet-large@1": {
+			"task": "detection",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"objects365"
+			]
+		},
+		"llmdet-tiny@1": {
+			"task": "detection",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"objects365"
+			]
+		},
 		"lw-detr-large-coco@1": {
 			"task": "detection",
 			"tier": "experimental",
@@ -81066,6 +82511,15 @@
 			]
 		},
 		"mm-grounding-dino-base@1": {
+			"task": "detection",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"objects365"
+			]
+		},
+		"mm-grounding-dino-large@1": {
 			"task": "detection",
 			"tier": "experimental",
 			"code": "Apache-2.0",
@@ -81263,6 +82717,46 @@
 				"imagenet-1k"
 			]
 		},
+		"rtdetrv4-l-coco@1": {
+			"task": "detection",
+			"tier": "stable",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0 (assumed from code)",
+			"training": [
+				"coco",
+				"imagenet-1k"
+			]
+		},
+		"rtdetrv4-m-coco@1": {
+			"task": "detection",
+			"tier": "stable",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0 (assumed from code)",
+			"training": [
+				"coco",
+				"imagenet-1k"
+			]
+		},
+		"rtdetrv4-s-coco@1": {
+			"task": "detection",
+			"tier": "stable",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0 (assumed from code)",
+			"training": [
+				"coco",
+				"imagenet-1k"
+			]
+		},
+		"rtdetrv4-x-coco@1": {
+			"task": "detection",
+			"tier": "stable",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0 (assumed from code)",
+			"training": [
+				"coco",
+				"imagenet-1k"
+			]
+		},
 		"rtmdet-l-coco@1": {
 			"task": "detection",
 			"tier": "stable",
@@ -81416,6 +82910,33 @@
 				"unstated"
 			]
 		},
+		"ppocrv6-medium@1": {
+			"task": "ocr",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"unstated"
+			]
+		},
+		"ppocrv6-small@1": {
+			"task": "ocr",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"unstated"
+			]
+		},
+		"ppocrv6-tiny@1": {
+			"task": "ocr",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"unstated"
+			]
+		},
 		"dwpose-l@1": {
 			"task": "pose",
 			"tier": "stable",
@@ -81519,6 +83040,24 @@
 			"training": [
 				"coco",
 				"imagenet-1k"
+			]
+		},
+		"mediapipe-face-landmarker@1": {
+			"task": "pose",
+			"tier": "stable",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"unstated"
+			]
+		},
+		"mediapipe-hand-landmarker@1": {
+			"task": "pose",
+			"tier": "stable",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"unstated"
 			]
 		},
 		"retinaface-mobilenet0.25@1": {
@@ -81963,6 +83502,24 @@
 				"posetrack18",
 				"coco",
 				"imagenet-1k"
+			]
+		},
+		"sapiens2-pose-0.4b@1": {
+			"task": "pose",
+			"tier": "experimental",
+			"code": "LicenseRef-Sapiens2-License",
+			"weights": "other",
+			"training": [
+				"unstated"
+			]
+		},
+		"sapiens2-pose-1b@1": {
+			"task": "pose",
+			"tier": "experimental",
+			"code": "LicenseRef-Sapiens2-License",
+			"weights": "other",
+			"training": [
+				"unstated"
 			]
 		},
 		"vitpose-base@1": {
@@ -82585,6 +84142,24 @@
 				"unstated"
 			]
 		},
+		"vjepa2-vitg-fpc64-256@1": {
+			"task": "features",
+			"tier": "experimental",
+			"code": "MIT",
+			"weights": "Apache-2.0",
+			"training": [
+				"unstated"
+			]
+		},
+		"vjepa2-vitl-fpc64-256@1": {
+			"task": "features",
+			"tier": "experimental",
+			"code": "MIT",
+			"weights": "MIT",
+			"training": [
+				"unstated"
+			]
+		},
 		"boq-dinov2@1": {
 			"task": "retrieval",
 			"tier": "experimental",
@@ -82593,6 +84168,69 @@
 			"training": [
 				"lvd-142m",
 				"gsv-cities"
+			]
+		},
+		"clip-b16-openai-text@1": {
+			"task": "retrieval",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "MIT",
+			"training": [
+				"unstated"
+			]
+		},
+		"clip-b32-openai-text@1": {
+			"task": "retrieval",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "MIT",
+			"training": [
+				"unstated"
+			]
+		},
+		"clip-l14-openai-text@1": {
+			"task": "retrieval",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "MIT",
+			"training": [
+				"unstated"
+			]
+		},
+		"lvface-b@1": {
+			"task": "retrieval",
+			"tier": "experimental",
+			"code": "MIT",
+			"weights": "LicenseRef-noncommercial",
+			"training": [
+				"glint360k"
+			]
+		},
+		"lvface-l@1": {
+			"task": "retrieval",
+			"tier": "experimental",
+			"code": "MIT",
+			"weights": "LicenseRef-noncommercial",
+			"training": [
+				"glint360k"
+			]
+		},
+		"lvface-s@1": {
+			"task": "retrieval",
+			"tier": "experimental",
+			"code": "MIT",
+			"weights": "LicenseRef-noncommercial",
+			"training": [
+				"glint360k"
+			]
+		},
+		"lvface-t@1": {
+			"task": "retrieval",
+			"tier": "experimental",
+			"code": "MIT",
+			"weights": "LicenseRef-noncommercial",
+			"training": [
+				"glint360k"
 			]
 		},
 		"megaloc@1": {
@@ -82607,6 +84245,24 @@
 				"megascenes",
 				"scannet",
 				"sf-xl"
+			]
+		},
+		"siglip2-b16-256-text@1": {
+			"task": "retrieval",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"webli"
+			]
+		},
+		"siglip2-l16-256-text@1": {
+			"task": "retrieval",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "Apache-2.0",
+			"training": [
+				"webli"
 			]
 		},
 		"anycalib-pinhole@1": {
@@ -82632,7 +84288,7 @@
 			"task": "multiview",
 			"tier": "experimental",
 			"code": "MIT AND LicenseRef-VGGT",
-			"weights": "MIT",
+			"weights": "CC-BY-NC-4.0",
 			"training": [
 				"unstated"
 			]
@@ -82649,7 +84305,7 @@
 		"lingbot-map@1": {
 			"task": "multiview",
 			"tier": "experimental",
-			"code": "Apache-2.0",
+			"code": "Apache-2.0 AND LicenseRef-VGGT",
 			"weights": "Apache-2.0",
 			"training": [
 				"unstated"
@@ -82716,6 +84372,15 @@
 			"weights": "MIT",
 			"training": [
 				"dl3dv"
+			]
+		},
+		"triposr@1": {
+			"task": "multiview",
+			"tier": "experimental",
+			"code": "MIT",
+			"weights": "MIT",
+			"training": [
+				"objaverse"
 			]
 		},
 		"vggt-1b@1": {
@@ -83946,6 +85611,16 @@
 				"ost"
 			]
 		},
+		"uvdoc@1": {
+			"task": "restoration",
+			"tier": "experimental",
+			"code": "MIT",
+			"weights": "MIT",
+			"training": [
+				"doc3d",
+				"uvdoc"
+			]
+		},
 		"nnfoundation-cnn@1": {
 			"task": "volume",
 			"tier": "experimental",
@@ -84023,6 +85698,15 @@
 			"tier": "experimental",
 			"code": "Apache-2.0",
 			"weights": "Apache-2.0",
+			"training": [
+				"totalsegmentator-ct-v3"
+			]
+		},
+		"totalsegmentator-v3-total-single@1": {
+			"task": "volume",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "CC-BY-4.0",
 			"training": [
 				"totalsegmentator-ct-v3"
 			]
