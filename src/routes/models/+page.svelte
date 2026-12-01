@@ -807,6 +807,10 @@
 		.head :global(thead tr:not(.groups) th) {
 			top: 1.6rem;
 		}
+		.head :global(thead tr:not(.groups) button) {
+			padding-top: 0.15rem;
+			padding-bottom: 0.35rem;
+		}
 	}
 	.head :global(.groups th.grp) {
 		border-left: 1px solid var(--line);
