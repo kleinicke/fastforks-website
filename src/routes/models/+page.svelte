@@ -786,9 +786,10 @@
 		border-collapse: collapse;
 		font-size: 0.86rem;
 	}
+	/* Sticky only sideways (the name column). No vertical stick: the table box scrolls sideways, so a top offset would be measured from the box and push the header down; the stickyHead copy takes over vertically. */
 	.head :global(thead th) {
 		position: sticky;
-		top: var(--site-header-h, 4rem);
+		top: auto;
 		z-index: 2;
 		background: var(--surface);
 		border-bottom: 1px solid var(--strong-line);
@@ -817,15 +818,12 @@
 		text-transform: inherit;
 		cursor: pointer;
 	}
-	/* Two header rows, both sticky under the site header: the group row is exactly --grp-h tall, the second row sits right below it. */
+	/* Two header rows: the group row is exactly --grp-h tall, the second row sits right below it. */
 	.head :global(.groups th) {
 		height: var(--grp-h);
 		box-sizing: border-box;
 		padding: 0 0.8rem;
 		border-bottom: 0;
-	}
-	.head :global(thead tr:not(.groups) th) {
-		top: calc(var(--site-header-h, 4rem) + var(--grp-h));
 	}
 	.head :global(thead tr:not(.groups) button) {
 		padding-top: 0.15rem;
