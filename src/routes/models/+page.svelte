@@ -758,12 +758,6 @@
 		border-radius: 8px;
 		background: var(--surface);
 	}
-	/* Wide desktops: no own scroll box, so the sticky header follows the page. */
-	@media (min-width: 1180px) and (pointer: fine) {
-		.head :global(.table) {
-			overflow-x: clip;
-		}
-	}
 	.head :global(table) {
 		width: 100%;
 		min-width: 1080px;
@@ -771,8 +765,6 @@
 		font-size: 0.86rem;
 	}
 	.head :global(thead th) {
-		position: sticky;
-		top: 0;
 		background: var(--surface);
 		border-bottom: 1px solid var(--strong-line);
 		color: var(--muted);
@@ -804,23 +796,6 @@
 		padding: 0.55rem 0.8rem 0.2rem;
 		border-bottom: 0;
 	}
-	@media (min-width: 900px) and (pointer: fine) {
-		.head :global(thead th) {
-			top: var(--site-header-h, 4.1rem);
-		}
-		.head :global(.groups th) {
-			height: 1.6rem;
-			box-sizing: border-box;
-			padding: 0 0.8rem;
-		}
-		.head :global(thead tr:not(.groups) th) {
-			padding-top: 0.4rem;
-			padding-bottom: 0.4rem;
-		}
-		.head :global(thead tr:not(.groups) button) {
-			padding: 0.4rem 0.8rem;
-		}
-	}
 	.head :global(.groups th.grp) {
 		border-left: 1px solid var(--line);
 		color: var(--ink);
@@ -832,11 +807,6 @@
 	}
 	.head :global(thead tr:not(.groups) th) {
 		top: 1.9rem;
-	}
-	@media (min-width: 900px) and (pointer: fine) {
-		.head :global(thead tr:not(.groups) th) {
-			top: calc(var(--site-header-h, 4.1rem) + 1.6rem);
-		}
 	}
 	.head :global(th.first),
 	.head :global(td.first) {
