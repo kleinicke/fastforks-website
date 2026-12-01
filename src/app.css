@@ -169,18 +169,23 @@ kbd {
 	}
 }
 
-/* Desktop tables: scroll inside the table box so the header row and the first (name) column stay in view. */
+/* Desktop tables: the page scrolls (no box of their own). The header rows stay under the site header; the group row has a fixed height so the second header row sits flush below it. */
 @media (min-width: 900px) and (pointer: fine) {
-	.table {
-		max-height: min(84vh, 980px);
-		overflow: auto;
-		overscroll-behavior: contain;
-	}
 	.table thead th {
 		position: sticky;
-		top: 0;
+		top: var(--site-header-h, 4.1rem);
 		z-index: 2;
 		background: var(--surface);
+	}
+	.table thead tr.groups th {
+		height: 2rem;
+		box-sizing: border-box;
+		padding-top: 0;
+		padding-bottom: 0;
+		vertical-align: middle;
+	}
+	.table thead tr:not(.groups) th {
+		top: calc(var(--site-header-h, 4.1rem) + 2rem);
 	}
 	.table thead th:first-child,
 	.table tbody th:first-child {
@@ -192,11 +197,11 @@ kbd {
 	.table thead th:first-child {
 		z-index: 3;
 	}
-	/* Long model names wrap; the year and the device's date go onto their own line, so the name column stays narrow. */
+	/* Names fit on one line where they can; otherwise they wrap. The year and the device date go on their own line. */
 	.table thead th:first-child,
 	.table tbody th:first-child {
-		min-width: 11rem;
-		max-width: 15rem;
+		min-width: 14rem;
+		max-width: 20rem;
 		overflow-wrap: break-word;
 	}
 	.table tbody th > small {

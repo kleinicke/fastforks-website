@@ -758,6 +758,12 @@
 		border-radius: 8px;
 		background: var(--surface);
 	}
+	/* Wide desktops: no own scroll box, so the sticky header follows the page. */
+	@media (min-width: 1180px) and (pointer: fine) {
+		.head :global(.table) {
+			overflow-x: clip;
+		}
+	}
 	.head :global(table) {
 		width: 100%;
 		min-width: 1080px;
@@ -798,6 +804,16 @@
 		padding: 0.55rem 0.8rem 0.2rem;
 		border-bottom: 0;
 	}
+	@media (min-width: 900px) and (pointer: fine) {
+		.head :global(thead th) {
+			top: var(--site-header-h, 4.1rem);
+		}
+		.head :global(.groups th) {
+			height: 2rem;
+			box-sizing: border-box;
+			padding: 0 0.8rem;
+		}
+	}
 	.head :global(.groups th.grp) {
 		border-left: 1px solid var(--line);
 		color: var(--ink);
@@ -809,6 +825,11 @@
 	}
 	.head :global(thead tr:not(.groups) th) {
 		top: 1.9rem;
+	}
+	@media (min-width: 900px) and (pointer: fine) {
+		.head :global(thead tr:not(.groups) th) {
+			top: calc(var(--site-header-h, 4.1rem) + 2rem);
+		}
 	}
 	.head :global(th.first),
 	.head :global(td.first) {
