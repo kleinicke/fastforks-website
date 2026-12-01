@@ -699,7 +699,8 @@
 		letter-spacing: 0;
 	}
 	.head :global(.yr) {
-		margin-left: 0.45rem;
+		display: block;
+		margin: 0.1rem 0 0;
 		color: var(--muted);
 		font-size: 0.78rem;
 		font-weight: 400;
@@ -838,7 +839,8 @@
 		text-decoration: underline;
 	}
 	.head :global(tbody th code) {
-		white-space: nowrap;
+		white-space: normal;
+		overflow-wrap: anywhere;
 		font-size: 0.82rem;
 		font-weight: 600;
 	}
