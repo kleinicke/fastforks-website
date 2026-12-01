@@ -237,7 +237,17 @@
 		text-decoration: underline;
 	}
 	@media (max-width: 680px) {
+		.bar {
+			flex-wrap: wrap;
+			justify-content: center;
+			row-gap: 0.4rem;
+			min-height: 0;
+			padding-block: 0.6rem;
+		}
 		nav {
+			flex-wrap: wrap;
+			justify-content: center;
+			row-gap: 0.4rem;
 			font-size: 0.8rem;
 			gap: 0.75rem;
 		}

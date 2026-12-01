@@ -809,9 +809,16 @@
 			top: var(--site-header-h, 4.1rem);
 		}
 		.head :global(.groups th) {
-			height: 2rem;
+			height: 1.6rem;
 			box-sizing: border-box;
 			padding: 0 0.8rem;
+		}
+		.head :global(thead tr:not(.groups) th) {
+			padding-top: 0.4rem;
+			padding-bottom: 0.4rem;
+		}
+		.head :global(thead tr:not(.groups) button) {
+			padding: 0.4rem 0.8rem;
 		}
 	}
 	.head :global(.groups th.grp) {
@@ -828,7 +835,7 @@
 	}
 	@media (min-width: 900px) and (pointer: fine) {
 		.head :global(thead tr:not(.groups) th) {
-			top: calc(var(--site-header-h, 4.1rem) + 2rem);
+			top: calc(var(--site-header-h, 4.1rem) + 1.6rem);
 		}
 	}
 	.head :global(th.first),
