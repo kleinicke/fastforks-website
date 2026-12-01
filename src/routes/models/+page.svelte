@@ -765,6 +765,8 @@
 		font-size: 0.86rem;
 	}
 	.head :global(thead th) {
+		position: sticky;
+		top: 0;
 		background: var(--surface);
 		border-bottom: 1px solid var(--strong-line);
 		color: var(--muted);
@@ -795,6 +797,16 @@
 	.head :global(.groups th) {
 		padding: 0.55rem 0.8rem 0.2rem;
 		border-bottom: 0;
+	}
+	@media (min-width: 900px) and (pointer: fine) {
+		.head :global(.groups th) {
+			height: 1.6rem;
+			box-sizing: border-box;
+			padding: 0 0.8rem;
+		}
+		.head :global(thead tr:not(.groups) th) {
+			top: 1.6rem;
+		}
 	}
 	.head :global(.groups th.grp) {
 		border-left: 1px solid var(--line);
