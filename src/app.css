@@ -169,29 +169,8 @@ kbd {
 	}
 }
 
-/* Desktop tables: scroll inside the table box so the header rows and the name column stay in view. Names fit on one line where they can, else wrap; the year and device date go on their own line. */
+/* Desktop tables: the name column stays in view when the page scrolls sideways. Names fit on one line where they can, else wrap; the year and device date go on their own line. */
 @media (min-width: 900px) and (pointer: fine) {
-	.table {
-		max-height: min(84vh, 980px);
-		overflow: auto;
-		overscroll-behavior: contain;
-	}
-	.table thead th {
-		position: sticky;
-		top: 0;
-		z-index: 2;
-		background: var(--surface);
-	}
-	.table thead tr.groups th {
-		height: 1.6rem;
-		box-sizing: border-box;
-		padding-top: 0;
-		padding-bottom: 0;
-		vertical-align: middle;
-	}
-	.table thead tr:not(.groups) th {
-		top: 1.6rem;
-	}
 	.table thead th:first-child,
 	.table tbody th:first-child {
 		position: sticky;

@@ -7,6 +7,17 @@
 	import { CURRENT, LATEST, VERSION_OPTIONS, versionBase } from '#lib/version.ts';
 
 	let { children } = $props();
+	// The header's height, so sticky table headers can sit right below it (any width, the header wraps on phones).
+	let header = $state<HTMLElement>();
+	$effect(() => {
+		if (!header) return;
+		const el = header;
+		const set = () => document.documentElement.style.setProperty('--site-header-h', `${el.offsetHeight}px`);
+		set();
+		const ro = new ResizeObserver(set);
+		ro.observe(el);
+		return () => ro.disconnect();
+	});
 	// Smooth scrolling (app.css) is for jumps within a page: a new page starts at its top (or its saved position)
 	// at once instead of animating there from the previous page's scroll position.
 	beforeNavigate(({ from, to }) => {
@@ -51,7 +62,7 @@
 
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site-header">
+<header class="site-header" bind:this={header}>
 	<div class="wrap bar">
 		<a class="logo" href="{base}/" aria-label="fastforks home">
 			<svg viewBox="0 0 32 32" aria-hidden="true"

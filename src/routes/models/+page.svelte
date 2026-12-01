@@ -752,11 +752,9 @@
 	.head :global(.muted) {
 		color: var(--muted);
 	}
+	/* No box: the page scrolls (sideways too, when the table is wider), so the sticky header follows the page. */
 	.head :global(.table) {
-		overflow-x: auto;
-		border: 1px solid var(--line);
-		border-radius: 8px;
-		background: var(--surface);
+		--grp-h: 1.6rem;
 	}
 	.head :global(table) {
 		width: 100%;
@@ -766,7 +764,8 @@
 	}
 	.head :global(thead th) {
 		position: sticky;
-		top: 0;
+		top: var(--site-header-h, 4rem);
+		z-index: 2;
 		background: var(--surface);
 		border-bottom: 1px solid var(--strong-line);
 		color: var(--muted);
@@ -794,23 +793,19 @@
 		text-transform: inherit;
 		cursor: pointer;
 	}
+	/* Two header rows, both sticky under the site header: the group row is exactly --grp-h tall, the second row sits right below it. */
 	.head :global(.groups th) {
-		padding: 0.55rem 0.8rem 0.2rem;
+		height: var(--grp-h);
+		box-sizing: border-box;
+		padding: 0 0.8rem;
 		border-bottom: 0;
 	}
-	@media (min-width: 900px) and (pointer: fine) {
-		.head :global(.groups th) {
-			height: 1.6rem;
-			box-sizing: border-box;
-			padding: 0 0.8rem;
-		}
-		.head :global(thead tr:not(.groups) th) {
-			top: 1.6rem;
-		}
-		.head :global(thead tr:not(.groups) button) {
-			padding-top: 0.15rem;
-			padding-bottom: 0.35rem;
-		}
+	.head :global(thead tr:not(.groups) th) {
+		top: calc(var(--site-header-h, 4rem) + var(--grp-h));
+	}
+	.head :global(thead tr:not(.groups) button) {
+		padding-top: 0.15rem;
+		padding-bottom: 0.35rem;
 	}
 	.head :global(.groups th.grp) {
 		border-left: 1px solid var(--line);
@@ -820,9 +815,6 @@
 	.head :global(.groups th[rowspan]) {
 		vertical-align: bottom;
 		border-bottom: 1px solid var(--strong-line);
-	}
-	.head :global(thead tr:not(.groups) th) {
-		top: 1.9rem;
 	}
 	.head :global(th.first),
 	.head :global(td.first) {
