@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { stickyHead } from '#lib/sticky-head.ts';
 	import { base } from '#lib/base.ts';
 	import { onMount } from 'svelte';
 	import DeviceCompare from '#lib/components/DeviceCompare.svelte';
@@ -395,7 +396,7 @@
 		{:else if view === 'compare'}
 			<DeviceCompare {task} {query} {commercialOnly} {upcoming} rank={RANK} onupcoming={() => setUpcoming(true)} />
 		{:else}
-			<div class="table">
+			<div class="table" use:stickyHead>
 				<table class:wide={more}>
 					<thead>
 						<tr class="groups">
@@ -429,7 +430,7 @@
 						{#each rows as r (r.task + r.id)}
 							<tr class:upcoming={UPCOMING.has(r.id)}>
 								<th scope="row"
-									><a href={modelHref(r.doc, r.id)}><code>{r.id}</code></a>{#if r.year}<span class="yr" title="Year of the model's paper">{r.year}</span>{/if}{#if UPCOMING.has(r.id)}<span class="soon">upcoming</span>{/if}</th
+									><a href={modelHref(r.doc, r.id)} title={r.id}><code>{r.id}</code></a>{#if r.year}<span class="yr" title="Year of the model's paper">{r.year}</span>{/if}{#if UPCOMING.has(r.id)}<span class="soon">upcoming</span>{/if}</th
 								>
 								{#if task === 'all'}<td class="task">{TASK_META[r.task].name}</td>{/if}
 								{#if more}
@@ -752,9 +753,32 @@
 	.head :global(.muted) {
 		color: var(--muted);
 	}
-	/* No box: the page scrolls (sideways too, when the table is wider), so the sticky header follows the page. */
+	/* The table scrolls sideways inside its box; while the header is out of view, a copy is fixed under the site header (stickyHead). */
 	.head :global(.table) {
 		--grp-h: 1.6rem;
+		overflow-x: auto;
+		border: 1px solid var(--line);
+		border-radius: 8px;
+		background: var(--surface);
+	}
+	.head :global(.hclone) {
+		position: fixed;
+		z-index: 10;
+		overflow: hidden;
+		background: var(--surface);
+		border-bottom: 1px solid var(--strong-line);
+	}
+	/* The copy never scrolls vertically, so its header rows stick at their own place (top: the row above). */
+	.head :global(.hclone thead th) {
+		top: 0;
+	}
+	.head :global(.hclone thead tr:not(.groups) th) {
+		top: var(--grp-h);
+	}
+	/* The sticky name and task columns stay on top of the scrolled columns, as in the table. */
+	.head :global(.hclone thead th:first-child),
+	.head :global(.hclone thead th:nth-child(2)) {
+		z-index: 3;
 	}
 	.head :global(table) {
 		width: 100%;
@@ -843,6 +867,21 @@
 	}
 	.head :global(tbody th a:hover) {
 		text-decoration: underline;
+	}
+	/* Names wrap, but are cut after a few lines (the full name is the link's title): 4 rows on phones, 2 on desktop. The year sits below. */
+	.head :global(tbody th > a) {
+		display: -webkit-box;
+		-webkit-box-orient: vertical;
+		-webkit-line-clamp: 4;
+		line-clamp: 4;
+		overflow: hidden;
+		overflow-wrap: anywhere;
+	}
+	@media (min-width: 900px) and (pointer: fine) {
+		.head :global(tbody th > a) {
+			-webkit-line-clamp: 2;
+			line-clamp: 2;
+		}
 	}
 	.head :global(tbody th code) {
 		white-space: normal;
