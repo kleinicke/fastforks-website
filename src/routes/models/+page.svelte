@@ -252,6 +252,19 @@
 	const memTitle = $derived(footprint ? 'Peak memory (MiB, whole process)' : 'Peak memory (MiB)');
 	/** A survey cell: the time, or why there is none. */
 	const cell = (v: number | null, note: string | null) => (v === null ? (note ?? '–') : fmtMs(v));
+	// A Mac's MLX port (fp16, its own device entry named after the Mac) next to its MPS rows: kernels where the port has them, else portable.
+	const mlxDevice = $derived(
+		device.backend === 'mps' ? DEVICES.find((d) => d.backend === 'mlx' && d.name.startsWith(device.name)) : undefined
+	);
+	const mlx = $derived(
+		new Map(mlxDevice ? data.tasks.flatMap((t) => timings(mlxDevice, t).map((m) => [m.id, m] as const)) : [])
+	);
+	const mlxTime = (id: string) => {
+		const m = mlx.get(id);
+		if (!m) return null;
+		if (m.kernels_ms !== null) return { ms: m.kernels_ms, kind: 'kernels', note: m.kernels_note };
+		return m.portable_ms !== null ? { ms: m.portable_ms, kind: 'portable', note: m.portable_note } : null;
+	};
 </script>
 
 <svelte:head>
@@ -401,9 +414,9 @@
 					<thead>
 						<tr class="groups">
 							<th scope="colgroup" colspan={task === 'all' ? 2 : 1}></th>
-							<th scope="colgroup" colspan={modes.length} class="grp">Time (ms)</th>
+							<th scope="colgroup" colspan={modes.length + (mlxDevice ? 1 : 0)} class="grp">Time (ms)</th>
 							<th scope="colgroup" colspan={gains.length} class="grp">{surveyOriginal ? 'Speed-up vs' : 'Kernels speed-up vs'}</th>
-							<th scope="colgroup" colspan={memModes.length} class="grp">{memTitle}</th>
+							<th scope="colgroup" colspan={memModes.length + (mlxDevice ? 1 : 0)} class="grp">{memTitle}</th>
 							<th scope="col" rowspan="2">Licence (code / weights)</th>
 						</tr>
 						<tr>
@@ -416,9 +429,9 @@
 							{/snippet}
 							{@render sortable('id', 'Model', false)}
 							{#if task === 'all'}{@render sortable('task', 'Task', false)}{/if}
-							{#each modes as m, i (m)}{@render sortable(`${m}_ms`, label(m), true, i === 0)}{/each}
+							{#each modes as m, i (m)}{@render sortable(`${m}_ms`, label(m), true, i === 0)}{#if m === 'kernels' && mlxDevice}<th scope="col" class="num">MLX fp16</th>{/if}{/each}
 							{#each gains as m, i (m)}{@render sortable(`gain_${m}`, label(m), true, i === 0)}{/each}
-							{#each memModes as m, i (m)}{@render sortable(`mem_${m}`, label(m), true, i === 0)}{/each}
+							{#each memModes as m, i (m)}{@render sortable(`mem_${m}`, label(m), true, i === 0)}{#if m === 'kernels' && mlxDevice}<th scope="col" class="num">MLX fp16</th>{/if}{/each}
 						</tr>
 					</thead>
 					<tbody>
@@ -454,6 +467,12 @@
 									<td class="num strong" class:muted={r.kernels_ms === null}>
 										{cell(r.kernels_ms, r.kernels_note)}{#if r.kernels_ms !== null}<small>{r.kernels_note}</small>{/if}
 									</td>
+										{#if mlxDevice}
+											{@const x = mlxTime(r.id)}
+											<td class="num" class:muted={!x}>
+												{#if x}{fmtMs(x.ms)}<small>{x.kind}{x.note && x.note !== 'fp16' ? ` ${x.note}` : ''}</small>{:else}not run{/if}
+											</td>
+										{/if}
 									{#if device.cpu}
 										<td class="num" class:muted={r.cpu_ms === null}>{cell(r.cpu_ms, r.cpu_note)}</td>
 									{/if}
@@ -468,6 +487,10 @@
 									<td class="num" class:first={i === 0} class:strong={m === 'kernels'}>
 										{r[`mem_${m}`] ?? '–'}
 									</td>
+									{#if m === 'kernels' && mlxDevice}
+										{@const x = mlxTime(r.id)}
+										<td class="num">{x ? (x.kind === 'kernels' ? mlx.get(r.id)?.mem?.kernels?.alloc : mlx.get(r.id)?.mem?.portable?.alloc) ?? '–' : '–'}</td>
+									{/if}
 								{/each}
 								<td class="lic">
 									<span class="badge" class:yes={r.commercial === 'yes'}
@@ -477,7 +500,7 @@
 								</td>
 							</tr>
 						{:else}
-							<tr><td colspan={(task === 'all' ? 3 : 2) + modes.length + gains.length + memModes.length} class="empty"
+							<tr><td colspan={(task === 'all' ? 3 : 2) + modes.length + (mlxDevice ? 1 : 0) + gains.length + memModes.length} class="empty"
 								><EmptyRows hidden={hiddenUpcoming} onshow={() => setUpcoming(true)} /></td
 							></tr>
 						{/each}
@@ -866,20 +889,14 @@
 	.head :global(tbody th a:hover) {
 		text-decoration: underline;
 	}
-	/* Names wrap, but are cut after a few lines (the full name is the link's title): 4 rows on phones, 2 on desktop. The year sits below. */
-	.head :global(tbody th > a) {
-		display: -webkit-box;
-		-webkit-box-orient: vertical;
-		-webkit-line-clamp: 4;
-		line-clamp: 4;
-		overflow: hidden;
-		overflow-wrap: anywhere;
+	/* The model-name column is wide enough for the full id, which wraps at its hyphens; the year sits below. */
+	.head :global(tbody th:first-child),
+	.head :global(thead tr:not(.groups) th:first-child:not(.exp)) {
+		width: 13rem;
+		min-width: 13rem;
 	}
-	@media (min-width: 900px) and (pointer: fine) {
-		.head :global(tbody th > a) {
-			-webkit-line-clamp: 2;
-			line-clamp: 2;
-		}
+	.head :global(tbody th > a) {
+		overflow-wrap: anywhere;
 	}
 	.head :global(tbody th code) {
 		white-space: normal;

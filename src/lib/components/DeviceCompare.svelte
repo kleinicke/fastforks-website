@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { UPCOMING } from '#lib/cards.ts';
 	import EmptyRows from '#lib/components/EmptyRows.svelte';
-	import { data, DEVICES, fmtMs, modelHref, licenceOf, REFERENCE, shortName, TASK_META, timings, type Timing } from '#lib/site.ts';
+	import { data, DEVICES, fmtMs, modelHref, licenceOf, REFERENCE, shortName, TASK_META, timings, type Device, type Timing } from '#lib/site.ts';
 
 	type Key = 'rank' | 'id' | 'task' | 'mem' | `dev:${string}`;
 	let {
@@ -32,20 +32,18 @@ let relative = $state(false);
 			new Map<string, Timing>(data.tasks.flatMap((t) => timings(d, t).map((m) => [`${t.id}/${m.id}`, m] as const)))
 		])
 	);
-	/** The kernels time of a model on a device, or portable where it has no kernels (Apple), and which it is. */
-	function shown(m: Timing | undefined, cuda: boolean): { ms: number; mode: 'portable' | 'kernels' } | null {
+	/** The kernels time of a model on a device, or its portable time where it has no kernels (the table header says so). */
+	function shown(m: Timing | undefined): { ms: number; mode: 'portable' | 'kernels' } | null {
 		if (!m) return null;
-		const p = m.portable_ms;
-		const k = m.kernels_ms;
-		if (k !== null) return { ms: k, mode: 'kernels' };
-		// Apple has no kernels for many models (its bars already show portable alone); on CUDA only where the survey says so.
-            const noKernels = !cuda || m.kernels_note === 'portable only';
-		return p !== null && noKernels ? { ms: p, mode: 'portable' } : null;
+		if (m.kernels_ms !== null) return { ms: m.kernels_ms, mode: 'kernels' };
+		return m.portable_ms !== null ? { ms: m.portable_ms, mode: 'portable' } : null;
 	}
-	/** Why a cell is empty: kernels failed, OOM, or not measured. */
+	/** Why a cell is empty: kernels or portable failed (OOM, golden fail, ...), or not measured. */
 	function why(m: Timing | undefined): string {
-		const n = m?.kernels_note === 'portable only' ? m.portable_note : m?.kernels_note;
-		return n && !['fp16', 'fp32', 'bf16', 'not tested'].includes(n) ? n : '–';
+		const notes = [m?.kernels_note, m?.portable_note].filter(
+			(n): n is string => !!n && !['fp16', 'fp32', 'bf16', 'not tested', 'portable only'].includes(n)
+		);
+		return notes[0] ?? '–';
 	}
 	// Models measured on at least two devices, so the table compares something.
 	const MIN_DEVICES = 2;
@@ -73,7 +71,7 @@ let relative = $state(false);
 		const out = matching.filter((m) => upcoming || !UPCOMING.has(m.id)).map((m) => {
 			const cells = DEVICES.map((d) => {
 				const t = BY_DEVICE.get(d.slug)!.get(m.key);
-				return { slug: d.slug, t, v: shown(t, d.backend === 'cuda') };
+				return { slug: d.slug, t, v: shown(t) };
 			});
 			const ref = cells.find((c) => c.slug === REFERENCE.slug)!.v?.ms ?? null;
 			const times = cells.flatMap((c) => (c.v ? [c.v.ms] : []));
@@ -112,6 +110,11 @@ let relative = $state(false);
 	const ariaSort = (key: Key) => (sortKey === key ? (ascending ? 'ascending' : 'descending') : 'none');
 	/** Relative cells: how many times the reference GPU's time (below 1 = faster than it). */
 	const fmtRel = (ms: number, ref: number | null) => (ref ? `${(ms / ref).toFixed(ms / ref >= 10 ? 0 : 2)}×` : fmtMs(ms));
+	// Short column titles: the chip name without vendor, memory and fp16 detail (the MLX entry is marked MLX).
+	const colName = (d: Device) =>
+		d.backend === 'mlx'
+			? `${d.name.replace(/^Apple /, '').replace(/ \d+ GB.*$/, '')} MLX`
+			: d.name.replace(/^(Apple |NVIDIA )/, '').replace(/ \d+ GB.*$/, '').replace(/-SXM4.*$/, '');
 	const cols = 4 + DEVICES.length;
 
 	/** Bars of one model on every device: portable and kernels, on one scale. */
@@ -182,7 +185,7 @@ let relative = $state(false);
 				{@render sortable('id', 'Model', false)}
 {@render sortable('task', 'Task', false)}
 				{@render sortable('mem', 'Memory (MiB)', true)}
-				{#each DEVICES as d, i (d.slug)}{@render sortable(`dev:${d.slug}`, shortName(d), true, i === 0)}{/each}
+				{#each DEVICES as d, i (d.slug)}{@render sortable(`dev:${d.slug}`, colName(d), true, i === 0)}{/each}
 			</tr>
 		</thead>
 		<tbody>
@@ -203,7 +206,7 @@ let relative = $state(false);
 					{#each r.cells as c, i (c.slug)}
 						<td class="num" class:first={i === 0} class:best={c.v !== null && c.v.ms === r.best} class:muted={!c.v}>
 							{#if c.v}
-{relative ? fmtRel(c.v.ms, r.ref) : fmtMs(c.v.ms)}
+{relative ? fmtRel(c.v.ms, r.ref) : fmtMs(c.v.ms)}{#if c.v.mode === 'portable' && c.t?.portable_note && c.t.portable_note !== 'fp16' && DEVICES.find((x) => x.slug === c.slug)?.backend === 'mlx'}<small> {c.t.portable_note}</small>{/if}
 							{:else}
 								{why(c.t)}
 							{/if}
@@ -268,9 +271,16 @@ let relative = $state(false);
 		font-weight: 700;
 	}
 	td.exp,
+	td.exp,
 	th.exp {
-		width: 2.2rem;
-		padding: 0.35rem 0 0.35rem 0.5rem;
+		width: 1.8rem;
+		max-width: 1.8rem;
+		padding: 0.35rem 0 0.35rem 0.4rem;
+	}
+	/* The model name: wide enough for the full id, which wraps at its hyphens. */
+	tbody th[scope='row'] {
+		width: 13rem;
+		min-width: 13rem;
 	}
 	td.exp button {
 		width: 1.6rem;

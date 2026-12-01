@@ -467,11 +467,30 @@ type Times = Record<string, { task: string; original?: Cell; portable?: Cell; ke
 /** A survey device's rows and, per model and mode, its fastest passing row (else the reason it has none). With `dtype`
  * (devices.toml), only that dtype's rows count, e.g. the 16-bit runs of an MLX device. */
 function survey(slug: string, dtype?: string): { rows: SurveyRow[]; times: Times } {
-	const rows = readFileSync(resolve(repo, `docs/data/speed/${slug}.jsonl`), 'utf8')
+	const all = readFileSync(resolve(repo, `docs/data/speed/${slug}.jsonl`), 'utf8')
 		.split('\n')
 		.filter(Boolean)
-		.map((l) => JSON.parse(l) as SurveyRow)
-		.filter((r) => !dtype || r.dtype === dtype);
+		.map((l) => JSON.parse(l) as SurveyRow);
+	const rows = all.filter((r) => !dtype || r.dtype === dtype);
+	const times = timesOf(slug, rows);
+	// A model with no passing row at `dtype` (an MLX port measured in float32 only) takes its other-dtype time, which
+	// the cell then labels with its dtype; the requested dtype's rows always win.
+	if (dtype) {
+		const other = timesOf(
+			slug,
+			all.filter((r) => r.dtype !== dtype)
+		);
+		for (const [id, e] of Object.entries(other))
+			for (const key of ['original', 'portable', 'kernels'] as const)
+				if (e[key] && 'ms' in e[key] && !(times[id]?.[key] && 'ms' in times[id][key]!)) {
+					times[id] ??= { task: e.task };
+					times[id][key] = e[key];
+				}
+	}
+	return { rows, times };
+}
+/** The per-model, per-mode cells of survey rows (see `survey`). */
+function timesOf(slug: string, rows: SurveyRow[]): Times {
 	const times: Times = {};
 	const KEY: Record<string, 'original' | 'portable' | 'kernels'> = {
 		upstream: 'original',
@@ -501,7 +520,7 @@ function survey(slug: string, dtype?: string): { rows: SurveyRow[]; times: Times
 				...(r.note ? { why: r.note } : {})
 			};
 	}
-	return { rows, times };
+	return times;
 }
 
 // The cards list each survey row of other devices; the same rows' load and first-call times (loading the weights, the

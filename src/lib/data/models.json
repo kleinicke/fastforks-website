@@ -1,7 +1,7 @@
 {
 	"source": {
 		"repo": "https://github.com/kleinicke/fastforks",
-		"commit": "a02c3821c",
+		"commit": "94d399146",
 		"reference_gpu": "RTX 5060 Ti 16 GB"
 	},
 	"totals": {
@@ -57629,6 +57629,150 @@
 						"reserved": null,
 						"load_s": 0.13,
 						"first_call_s": 10.235
+					}
+				},
+				"marigold-v2-depth": {
+					"task": "depth",
+					"portable": {
+						"ms": 51319.39,
+						"dtype": "bf16",
+						"alloc": 2251,
+						"reserved": null,
+						"load_s": 0.83,
+						"first_call_s": 50.242
+					}
+				},
+				"xfeat": {
+					"task": "matching",
+					"portable": {
+						"ms": 29.877,
+						"dtype": "fp32",
+						"alloc": 642,
+						"reserved": null,
+						"load_s": 0.15,
+						"first_call_s": 0.066
+					},
+					"cpu": {
+						"ms": 204.174,
+						"dtype": "fp32",
+						"alloc": 523,
+						"reserved": null,
+						"load_s": 0.06,
+						"first_call_s": 0.231
+					}
+				},
+				"xfeat-lighterglue": {
+					"task": "matching",
+					"portable": {
+						"ms": 134.867,
+						"dtype": "fp32",
+						"alloc": 816,
+						"reserved": null,
+						"load_s": 0.17,
+						"first_call_s": 0.163
+					},
+					"cpu": {
+						"ms": 568.446,
+						"dtype": "fp32",
+						"alloc": 801,
+						"reserved": null,
+						"load_s": 0.15,
+						"first_call_s": 0.592
+					}
+				},
+				"efficientvit-sam-l0": {
+					"task": "promptable_segmentation",
+					"portable": {
+						"ms": 46.923,
+						"dtype": "fp32",
+						"alloc": 939,
+						"reserved": null,
+						"load_s": 0.79,
+						"first_call_s": 0.117
+					},
+					"cpu": {
+						"ms": 2144.392,
+						"dtype": "fp32",
+						"alloc": 670,
+						"reserved": null,
+						"load_s": 1.86,
+						"first_call_s": 2.101
+					}
+				},
+				"efficientvit-sam-l1": {
+					"task": "promptable_segmentation",
+					"portable": {
+						"ms": 57.309,
+						"dtype": "fp32",
+						"alloc": 1066,
+						"reserved": null,
+						"load_s": 1.01,
+						"first_call_s": 0.133
+					},
+					"cpu": {
+						"ms": 2404.014,
+						"dtype": "fp32",
+						"alloc": 739,
+						"reserved": null,
+						"load_s": 1.88,
+						"first_call_s": 2.302
+					}
+				},
+				"efficientvit-sam-l2": {
+					"task": "promptable_segmentation",
+					"portable": {
+						"ms": 66.053,
+						"dtype": "fp32",
+						"alloc": 1244,
+						"reserved": null,
+						"load_s": 1.32,
+						"first_call_s": 0.154
+					},
+					"cpu": {
+						"ms": 3072.811,
+						"dtype": "fp32",
+						"alloc": 824,
+						"reserved": null,
+						"load_s": 2.27,
+						"first_call_s": 3.248
+					}
+				},
+				"efficientvit-sam-xl0": {
+					"task": "promptable_segmentation",
+					"portable": {
+						"ms": 106.973,
+						"dtype": "fp32",
+						"alloc": 2464,
+						"reserved": null,
+						"load_s": 2.19,
+						"first_call_s": 0.296
+					},
+					"cpu": {
+						"ms": 3536.948,
+						"dtype": "fp32",
+						"alloc": 1545,
+						"reserved": null,
+						"load_s": 2.28,
+						"first_call_s": 3.288
+					}
+				},
+				"efficientvit-sam-xl1": {
+					"task": "promptable_segmentation",
+					"portable": {
+						"ms": 181.903,
+						"dtype": "fp32",
+						"alloc": 3003,
+						"reserved": null,
+						"load_s": 3.87,
+						"first_call_s": 0.769
+					},
+					"cpu": {
+						"ms": 5899.503,
+						"dtype": "fp32",
+						"alloc": 2380,
+						"reserved": null,
+						"load_s": 3.17,
+						"first_call_s": 5.718
 					}
 				}
 			}
