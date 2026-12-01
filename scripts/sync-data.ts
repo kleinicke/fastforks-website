@@ -464,12 +464,14 @@ const modelIds = new Set(tasks.flatMap((t) => t.models.map((m) => m.id)));
 // Survey rows use full timm ids (`alexnet.tv_in1k`), the overview the bare architecture (`alexnet`).
 const modelId = (ref: string) => (modelIds.has(ref) ? ref : ref.split('.')[0]);
 type Times = Record<string, { task: string; original?: Cell; portable?: Cell; kernels?: Cell; cpu?: Cell }>;
-/** A survey device's rows and, per model and mode, its fastest passing row (else the reason it has none). */
-function survey(slug: string): { rows: SurveyRow[]; times: Times } {
+/** A survey device's rows and, per model and mode, its fastest passing row (else the reason it has none). With `dtype`
+ * (devices.toml), only that dtype's rows count, e.g. the 16-bit runs of an MLX device. */
+function survey(slug: string, dtype?: string): { rows: SurveyRow[]; times: Times } {
 	const rows = readFileSync(resolve(repo, `docs/data/speed/${slug}.jsonl`), 'utf8')
 		.split('\n')
 		.filter(Boolean)
-		.map((l) => JSON.parse(l) as SurveyRow);
+		.map((l) => JSON.parse(l) as SurveyRow)
+		.filter((r) => !dtype || r.dtype === dtype);
 	const times: Times = {};
 	const KEY: Record<string, 'original' | 'portable' | 'kernels'> = {
 		upstream: 'original',
@@ -557,7 +559,7 @@ const devices = Object.entries(toml)
 				cpu: null,
 				times: null
 			};
-		const { rows, times } = survey(slug);
+		const { rows, times } = survey(slug, d.dtype === undefined ? undefined : String(d.dtype));
 		// The same chip's CPU cores (a hidden device of the same `match`): its portable time next to the GPU's.
 		const cpu = Object.entries(toml).find(
 			([s, x]) => s !== slug && x.backend === 'cpu' && x.match === d.match && d.backend !== 'cpu'

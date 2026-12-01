@@ -1,7 +1,7 @@
 {
 	"source": {
 		"repo": "https://github.com/kleinicke/fastforks",
-		"commit": "020509525",
+		"commit": "a02c3821c",
 		"reference_gpu": "RTX 5060 Ti 16 GB"
 	},
 	"totals": {
@@ -3251,8 +3251,8 @@
 						"kernels": null
 					},
 					"commercial": "yes",
-					"accuracy": "–",
-					"accuracy_metric": null,
+					"accuracy": "0.0765",
+					"accuracy_metric": "NYUv2 AbsRel (scale+shift aligned)",
 					"original_ms": 4.4,
 					"original_size": "994x1482",
 					"original_note": null,
@@ -3293,8 +3293,8 @@
 						"kernels": null
 					},
 					"commercial": "yes",
-					"accuracy": "–",
-					"accuracy_metric": null,
+					"accuracy": "0.0761",
+					"accuracy_metric": "NYUv2 AbsRel (scale+shift aligned)",
 					"original_ms": 4.4,
 					"original_size": "994x1482",
 					"original_note": null,
@@ -5399,8 +5399,8 @@
 						"kernels": null
 					},
 					"commercial": "unclear",
-					"accuracy": "–",
-					"accuracy_metric": null,
+					"accuracy": "35.74 / 33.20 / 14.37 / 47.99",
+					"accuracy_metric": "NYUv2 test normals, mean / median angle deg, % < 11.25 / < 30 deg",
 					"original_ms": null,
 					"original_size": null,
 					"original_note": null,
@@ -5441,8 +5441,8 @@
 						"kernels": null
 					},
 					"commercial": "unclear",
-					"accuracy": "–",
-					"accuracy_metric": null,
+					"accuracy": "40.73 / 39.46 / 9.94 / 37.81",
+					"accuracy_metric": "NYUv2 test normals, mean / median angle deg, % < 11.25 / < 30 deg",
 					"original_ms": null,
 					"original_size": null,
 					"original_note": null,
@@ -11197,8 +11197,8 @@
 						"kernels": null
 					},
 					"commercial": "unclear",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "60.75",
+					"accuracy_metric": "COCO val2017 persons, every 10th image, person IoU %",
 					"original_ms": null,
 					"original_size": null,
 					"original_note": null,
@@ -11239,8 +11239,8 @@
 						"kernels": null
 					},
 					"commercial": "unclear",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "64.87",
+					"accuracy_metric": "COCO val2017 persons, every 10th image, person IoU %",
 					"original_ms": null,
 					"original_size": null,
 					"original_note": null,
@@ -12538,8 +12538,8 @@
 						}
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "50.28 / 50.22",
+					"accuracy_metric": "COCO val2017, every 10th image, point prompts, mIoU best of 3 / single mask %",
 					"original_ms": 22,
 					"original_size": "1024x1024",
 					"original_note": null,
@@ -13892,6 +13892,51 @@
 					}
 				},
 				{
+					"id": "rtdetrv4-s-coco",
+					"doc": "/models/dfine",
+					"family": "dfine",
+					"mem": {
+						"original": {
+							"alloc": 154,
+							"reserved": 182
+						},
+						"portable": {
+							"alloc": 108,
+							"reserved": 128
+						},
+						"kernels": {
+							"alloc": 108,
+							"reserved": 194
+						}
+					},
+					"commercial": "yes",
+					"accuracy": "51.45",
+					"accuracy_metric": "COCO val2017, every 10th image, box mAP",
+					"original_ms": 26.3,
+					"original_size": "800x1344",
+					"original_note": null,
+					"portable_ms": 11.4,
+					"kernels_ms": 3.7,
+					"speedup": 7,
+					"speedup_vs": "original",
+					"year": 2024,
+					"peak_mib": 108,
+					"compile": {
+						"ms": 5.52,
+						"fails": null,
+						"part": null,
+						"prep_s": 44.6,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 2.06,
+						"fails": null,
+						"part": null,
+						"prep_s": 69.6,
+						"input": null
+					}
+				},
+				{
 					"id": "dfine-s-coco",
 					"doc": "/models/dfine",
 					"family": "dfine",
@@ -14342,6 +14387,51 @@
 					}
 				},
 				{
+					"id": "rtdetrv4-m-coco",
+					"doc": "/models/dfine",
+					"family": "dfine",
+					"mem": {
+						"original": {
+							"alloc": 211,
+							"reserved": 252
+						},
+						"portable": {
+							"alloc": 129,
+							"reserved": 142
+						},
+						"kernels": {
+							"alloc": 130,
+							"reserved": 218
+						}
+					},
+					"commercial": "yes",
+					"accuracy": "53.58",
+					"accuracy_metric": "COCO val2017, every 10th image, box mAP",
+					"original_ms": 31.2,
+					"original_size": "800x1344",
+					"original_note": null,
+					"portable_ms": 13.8,
+					"kernels_ms": 5.1,
+					"speedup": 6.1,
+					"speedup_vs": "original",
+					"year": 2024,
+					"peak_mib": 130,
+					"compile": {
+						"ms": 6.62,
+						"fails": null,
+						"part": null,
+						"prep_s": 49,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 2.94,
+						"fails": null,
+						"part": null,
+						"prep_s": 82.2,
+						"input": null
+					}
+				},
+				{
 					"id": "rtdetrv2-m-coco",
 					"doc": "/models/rtdetrv2",
 					"family": "rtdetrv2",
@@ -14747,6 +14837,51 @@
 					}
 				},
 				{
+					"id": "rtdetrv4-l-coco",
+					"doc": "/models/dfine",
+					"family": "dfine",
+					"mem": {
+						"original": {
+							"alloc": 265,
+							"reserved": 304
+						},
+						"portable": {
+							"alloc": 155,
+							"reserved": 172
+						},
+						"kernels": {
+							"alloc": 154,
+							"reserved": 216
+						}
+					},
+					"commercial": "yes",
+					"accuracy": "55.29",
+					"accuracy_metric": "COCO val2017, every 10th image, box mAP",
+					"original_ms": 46.8,
+					"original_size": "800x1344",
+					"original_note": null,
+					"portable_ms": 16.4,
+					"kernels_ms": 6.6,
+					"speedup": 7.1,
+					"speedup_vs": "original",
+					"year": 2024,
+					"peak_mib": 154,
+					"compile": {
+						"ms": 7.98,
+						"fails": null,
+						"part": null,
+						"prep_s": 56.2,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 3.92,
+						"fails": null,
+						"part": null,
+						"prep_s": 97.8,
+						"input": null
+					}
+				},
+				{
 					"id": "rf-detr-seg-l-coco",
 					"doc": "/models/rfdetr",
 					"family": "rfdetr",
@@ -14972,6 +15107,51 @@
 					}
 				},
 				{
+					"id": "rtdetrv4-x-coco",
+					"doc": "/models/dfine",
+					"family": "dfine",
+					"mem": {
+						"original": {
+							"alloc": 463,
+							"reserved": 504
+						},
+						"portable": {
+							"alloc": 230,
+							"reserved": 258
+						},
+						"kernels": {
+							"alloc": 233,
+							"reserved": 304
+						}
+					},
+					"commercial": "yes",
+					"accuracy": "57.86",
+					"accuracy_metric": "COCO val2017, every 10th image, box mAP",
+					"original_ms": 45,
+					"original_size": "800x1344",
+					"original_note": null,
+					"portable_ms": 18.6,
+					"kernels_ms": 9.5,
+					"speedup": 4.7,
+					"speedup_vs": "original",
+					"year": 2024,
+					"peak_mib": 233,
+					"compile": {
+						"ms": 11,
+						"fails": null,
+						"part": null,
+						"prep_s": 58.7,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 5.69,
+						"fails": null,
+						"part": null,
+						"prep_s": 103,
+						"input": null
+					}
+				},
+				{
 					"id": "deim-x-coco",
 					"doc": "/models/dfine",
 					"family": "dfine",
@@ -15152,51 +15332,6 @@
 					}
 				},
 				{
-					"id": "rtdetrv4-s-coco",
-					"doc": "/models/dfine",
-					"family": "dfine",
-					"mem": {
-						"original": {
-							"alloc": 154,
-							"reserved": 182
-						},
-						"portable": {
-							"alloc": 108,
-							"reserved": 128
-						},
-						"kernels": {
-							"alloc": 108,
-							"reserved": 128
-						}
-					},
-					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
-					"original_ms": 26.3,
-					"original_size": "800x1344",
-					"original_note": null,
-					"portable_ms": 11.4,
-					"kernels_ms": 12.3,
-					"speedup": 2.1,
-					"speedup_vs": "original",
-					"year": 2024,
-					"peak_mib": 108,
-					"compile": {
-						"ms": 5.52,
-						"fails": null,
-						"part": null,
-						"prep_s": 44.6,
-						"input": null
-					},
-					"tensorrt": {
-						"ms": 2.06,
-						"fails": null,
-						"part": null,
-						"prep_s": 69.6,
-						"input": null
-					}
-				},
-				{
 					"id": "detr-r101-coco",
 					"doc": "/models/detr",
 					"family": "detr",
@@ -15238,51 +15373,6 @@
 						"fails": null,
 						"part": null,
 						"prep_s": 35,
-						"input": null
-					}
-				},
-				{
-					"id": "rtdetrv4-m-coco",
-					"doc": "/models/dfine",
-					"family": "dfine",
-					"mem": {
-						"original": {
-							"alloc": 211,
-							"reserved": 252
-						},
-						"portable": {
-							"alloc": 129,
-							"reserved": 142
-						},
-						"kernels": {
-							"alloc": 129,
-							"reserved": 142
-						}
-					},
-					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
-					"original_ms": 31.2,
-					"original_size": "800x1344",
-					"original_note": null,
-					"portable_ms": 13.8,
-					"kernels_ms": 14.9,
-					"speedup": 2.1,
-					"speedup_vs": "original",
-					"year": 2024,
-					"peak_mib": 129,
-					"compile": {
-						"ms": 6.62,
-						"fails": null,
-						"part": null,
-						"prep_s": 49,
-						"input": null
-					},
-					"tensorrt": {
-						"ms": 2.94,
-						"fails": null,
-						"part": null,
-						"prep_s": 82.2,
 						"input": null
 					}
 				},
@@ -15332,51 +15422,6 @@
 					}
 				},
 				{
-					"id": "rtdetrv4-l-coco",
-					"doc": "/models/dfine",
-					"family": "dfine",
-					"mem": {
-						"original": {
-							"alloc": 265,
-							"reserved": 304
-						},
-						"portable": {
-							"alloc": 155,
-							"reserved": 172
-						},
-						"kernels": {
-							"alloc": 155,
-							"reserved": 194
-						}
-					},
-					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
-					"original_ms": 46.8,
-					"original_size": "800x1344",
-					"original_note": null,
-					"portable_ms": 16.4,
-					"kernels_ms": 18,
-					"speedup": 2.6,
-					"speedup_vs": "original",
-					"year": 2024,
-					"peak_mib": 155,
-					"compile": {
-						"ms": 7.98,
-						"fails": null,
-						"part": null,
-						"prep_s": 56.2,
-						"input": null
-					},
-					"tensorrt": {
-						"ms": 3.92,
-						"fails": null,
-						"part": null,
-						"prep_s": 97.8,
-						"input": null
-					}
-				},
-				{
 					"id": "faster-rcnn-r50-fpn-3x-coco",
 					"doc": "/models/rcnn",
 					"family": "rcnn",
@@ -15418,51 +15463,6 @@
 						"fails": null,
 						"part": "backbone + FPN",
 						"prep_s": 15.6,
-						"input": null
-					}
-				},
-				{
-					"id": "rtdetrv4-x-coco",
-					"doc": "/models/dfine",
-					"family": "dfine",
-					"mem": {
-						"original": {
-							"alloc": 463,
-							"reserved": 504
-						},
-						"portable": {
-							"alloc": 230,
-							"reserved": 258
-						},
-						"kernels": {
-							"alloc": 231,
-							"reserved": 258
-						}
-					},
-					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
-					"original_ms": 45,
-					"original_size": "800x1344",
-					"original_note": null,
-					"portable_ms": 18.6,
-					"kernels_ms": 20.3,
-					"speedup": 2.2,
-					"speedup_vs": "original",
-					"year": 2024,
-					"peak_mib": 231,
-					"compile": {
-						"ms": 11,
-						"fails": null,
-						"part": null,
-						"prep_s": 58.7,
-						"input": null
-					},
-					"tensorrt": {
-						"ms": 5.69,
-						"fails": null,
-						"part": null,
-						"prep_s": 103,
 						"input": null
 					}
 				},
@@ -15977,8 +15977,8 @@
 						"kernels": null
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "85.8 / 66.8 / 29.4 / 61.3",
+					"accuracy_metric": "2018 Data Science Bowl nuclei (134 stage1_train images), AP at IoU 0.5 / 0.75 / 0.9 / mean over 0.5-0.95 %",
 					"original_ms": null,
 					"original_size": null,
 					"original_note": null,
@@ -16128,8 +16128,8 @@
 						}
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "89.33 / 96.90",
+					"accuracy_metric": "IIIT5K test word crops, word accuracy / normalized edit similarity %",
 					"original_ms": 203.3,
 					"original_size": "1080x1920",
 					"original_note": null,
@@ -16173,8 +16173,8 @@
 						}
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "96.40 / 99.13",
+					"accuracy_metric": "IIIT5K test word crops, word accuracy / normalized edit similarity %",
 					"original_ms": 385.8,
 					"original_size": "1080x1920",
 					"original_note": null,
@@ -16263,8 +16263,8 @@
 						}
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "97.13 / 99.27",
+					"accuracy_metric": "IIIT5K test word crops, word accuracy / normalized edit similarity %",
 					"original_ms": 490.4,
 					"original_size": "1080x1920",
 					"original_note": null,
@@ -16684,8 +16684,8 @@
 						"kernels": null
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "2.371 / 98.5",
+					"accuracy_metric": "LaPa test (2000 faces), six eye / mouth corners, error / outer eye-corner distance %, faces found %",
 					"original_ms": 7.9,
 					"original_size": "1080x1920",
 					"original_note": null,
@@ -16807,8 +16807,8 @@
 						"kernels": null
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "13.60 / 63.4 / 66.5",
+					"accuracy_metric": "COCO-WholeBody val2017 hands of at least 64 px, whole image in, error / box size %, keypoints within 10 % %, hands found %",
 					"original_ms": 27.8,
 					"original_size": "1080x1920",
 					"original_note": null,
@@ -18553,8 +18553,8 @@
 						"kernels": null
 					},
 					"commercial": "unclear",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "80.3",
+					"accuracy_metric": "COCO val2017, every 10th image, GT person boxes, keypoint AP",
 					"original_ms": null,
 					"original_size": null,
 					"original_note": null,
@@ -18595,8 +18595,8 @@
 						"kernels": null
 					},
 					"commercial": "unclear",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "81.0",
+					"accuracy_metric": "COCO val2017, every 10th image, GT person boxes, keypoint AP",
 					"original_ms": null,
 					"original_size": null,
 					"original_note": null,
@@ -20954,8 +20954,8 @@
 						"kernels": null
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "33.34",
+					"accuracy_metric": "ImageNet-1k val, kNN top-1 % (k = 20, 10000 labelled / 5000 test images)",
 					"original_ms": 64.6,
 					"original_size": "224x224",
 					"original_note": null,
@@ -21221,8 +21221,8 @@
 						"kernels": null
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "45.40",
+					"accuracy_metric": "ImageNet-1k val, kNN top-1 % (k = 20, 10000 labelled / 5000 test images)",
 					"original_ms": 103.8,
 					"original_size": "224x224",
 					"original_note": null,
@@ -21420,8 +21420,8 @@
 						"kernels": null
 					},
 					"commercial": "no",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "64.58 / 69.64",
+					"accuracy_metric": "CALFW (cross-age LFW), 6000 official pairs, 10-fold verification accuracy / AUC %",
 					"original_ms": 8.6,
 					"original_size": "480x640",
 					"original_note": null,
@@ -21462,8 +21462,8 @@
 						"kernels": null
 					},
 					"commercial": "no",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "69.28 / 75.78",
+					"accuracy_metric": "CALFW (cross-age LFW), 6000 official pairs, 10-fold verification accuracy / AUC %",
 					"original_ms": 8.8,
 					"original_size": "480x640",
 					"original_note": null,
@@ -21549,8 +21549,8 @@
 						"kernels": null
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "70.30 / 90.00 / 49.74 / 78.70",
+					"accuracy_metric": "COCO val2017 captions, every 5th image (1000 images, 5 captions each), recall@1 / @5 % image to text / text to image",
 					"original_ms": 5.1,
 					"original_size": "480x640",
 					"original_note": null,
@@ -21591,8 +21591,8 @@
 						"kernels": null
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "83.80 / 96.20 / 70.10 / 89.78",
+					"accuracy_metric": "COCO val2017 captions, every 5th image (1000 images, 5 captions each), recall@1 / @5 % image to text / text to image",
 					"original_ms": 5.5,
 					"original_size": "480x640",
 					"original_note": null,
@@ -21633,8 +21633,8 @@
 						"kernels": null
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "68.70 / 89.90 / 48.18 / 76.36",
+					"accuracy_metric": "COCO val2017 captions, every 5th image (1000 images, 5 captions each), recall@1 / @5 % image to text / text to image",
 					"original_ms": 6.3,
 					"original_size": "480x640",
 					"original_note": null,
@@ -21675,8 +21675,8 @@
 						"kernels": null
 					},
 					"commercial": "no",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "78.20 / 84.92",
+					"accuracy_metric": "CALFW (cross-age LFW), 6000 official pairs, 10-fold verification accuracy / AUC %",
 					"original_ms": 17.1,
 					"original_size": "480x640",
 					"original_note": null,
@@ -21717,8 +21717,8 @@
 						"kernels": null
 					},
 					"commercial": "no",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "78.58 / 84.82",
+					"accuracy_metric": "CALFW (cross-age LFW), 6000 official pairs, 10-fold verification accuracy / AUC %",
 					"original_ms": 17.4,
 					"original_size": "480x640",
 					"original_note": null,
@@ -21759,8 +21759,8 @@
 						"kernels": null
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "73.20 / 91.60 / 53.10 / 79.52",
+					"accuracy_metric": "COCO val2017 captions, every 5th image (1000 images, 5 captions each), recall@1 / @5 % image to text / text to image",
 					"original_ms": 8.8,
 					"original_size": "480x640",
 					"original_note": null,
@@ -21801,8 +21801,8 @@
 						"kernels": null
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "83.70 / 96.20 / 70.28 / 89.90",
+					"accuracy_metric": "COCO val2017 captions, every 5th image (1000 images, 5 captions each), recall@1 / @5 % image to text / text to image",
 					"original_ms": 9,
 					"original_size": "480x640",
 					"original_note": null,
@@ -27845,8 +27845,8 @@
 						}
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "0.7100",
+					"accuracy_metric": "TotalSegmentator test subset (8 CT cases), 6 mm, mean Dice",
 					"original_ms": 102.5,
 					"original_size": "200x200",
 					"original_note": null,
@@ -27890,8 +27890,8 @@
 						}
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "0.6925",
+					"accuracy_metric": "TotalSegmentator test subset (8 CT cases), 6 mm, mean Dice",
 					"original_ms": 102.8,
 					"original_size": "200x200",
 					"original_note": null,
@@ -27935,8 +27935,8 @@
 						}
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "0.8326",
+					"accuracy_metric": "TotalSegmentator test subset (8 CT cases), 3 mm, mean Dice",
 					"original_ms": 126.9,
 					"original_size": "200x200",
 					"original_note": null,
@@ -28025,8 +28025,8 @@
 						}
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "0.8767",
+					"accuracy_metric": "TotalSegmentator test subset (8 CT cases), 3 mm, mean Dice",
 					"original_ms": 149.8,
 					"original_size": "200x200",
 					"original_note": null,
@@ -28160,8 +28160,8 @@
 						}
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "0.9430",
+					"accuracy_metric": "TotalSegmentator test subset (8 CT cases), 1.5 mm, mean Dice",
 					"original_ms": 2673.1,
 					"original_size": "200x200",
 					"original_note": null,
@@ -28250,8 +28250,8 @@
 						}
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "0.9542",
+					"accuracy_metric": "TotalSegmentator test subset (8 CT cases), 1.5 mm, mean Dice",
 					"original_ms": 2260.8,
 					"original_size": "200x200",
 					"original_note": null,
@@ -28295,8 +28295,8 @@
 						}
 					},
 					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
+					"accuracy": "0.9302",
+					"accuracy_metric": "TotalSegmentator test subset (8 CT cases), 1.5 mm, mean Dice",
 					"original_ms": 3369.8,
 					"original_size": "200x200",
 					"original_note": null,
@@ -45801,7 +45801,7 @@
 		},
 		{
 			"slug": "apple-m1-pro-mlx-16gb",
-			"name": "Apple M1 Pro 16 GB (MLX)",
+			"name": "Apple M1 Pro 16 GB (MLX, fp16)",
 			"backend": "mlx",
 			"memory": "16 GB unified",
 			"details": "16-core GPU; the families with an MLX port (device=\"mlx\")",
@@ -45810,8 +45810,8 @@
 			"page": "/devices/apple-m1-pro-mlx-16gb",
 			"measured": {
 				"from": "2026-11-19",
-				"to": "2026-11-30",
-				"rows": 1764
+				"to": "2026-12-01",
+				"rows": 723
 			},
 			"memory_kind": "process-footprint",
 			"tasks": [
@@ -45851,10 +45851,6 @@
 						"load_s": 0.9,
 						"first_call_s": 0.351
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 660.007,
 						"dtype": "fp32",
@@ -45874,10 +45870,6 @@
 						"load_s": 0.17,
 						"first_call_s": 0.32
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 2935.738,
 						"dtype": "fp32",
@@ -45896,10 +45888,6 @@
 						"reserved": null,
 						"load_s": 0.88,
 						"first_call_s": 0.02
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 13.079,
@@ -46622,10 +46610,6 @@
 						"load_s": 0.36,
 						"first_call_s": 0.057
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 48.745,
 						"dtype": "fp32",
@@ -46644,10 +46628,6 @@
 						"reserved": null,
 						"load_s": 0.9,
 						"first_call_s": 0.036
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 31.073,
@@ -46668,10 +46648,6 @@
 						"load_s": 2.01,
 						"first_call_s": 0.082
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 175.476,
 						"dtype": "fp32",
@@ -46684,12 +46660,12 @@
 				"docling-figure-classifier-v2.5": {
 					"task": "classification",
 					"portable": {
-						"ms": 4.421,
-						"dtype": "fp32",
-						"alloc": 402,
+						"ms": 5.358,
+						"dtype": "fp16",
+						"alloc": 383,
 						"reserved": null,
-						"load_s": 1.57,
-						"first_call_s": 0.547
+						"load_s": 1.5,
+						"first_call_s": 0.289
 					}
 				},
 				"efficientformer_l1": {
@@ -46784,12 +46760,12 @@
 						"first_call_s": 0.061
 					},
 					"kernels": {
-						"ms": 10.765,
-						"dtype": "fp32",
-						"alloc": 561,
+						"ms": 11.48,
+						"dtype": "fp16",
+						"alloc": 563,
 						"reserved": null,
-						"load_s": 1.06,
-						"first_call_s": 0.057
+						"load_s": 1.13,
+						"first_call_s": 0.042
 					},
 					"cpu": {
 						"ms": 1951.996,
@@ -46838,12 +46814,12 @@
 						"first_call_s": 0.045
 					},
 					"kernels": {
-						"ms": 6.081,
-						"dtype": "fp32",
+						"ms": 7.283,
+						"dtype": "fp16",
 						"alloc": 391,
 						"reserved": null,
-						"load_s": 0.99,
-						"first_call_s": 0.043
+						"load_s": 1.03,
+						"first_call_s": 0.034
 					},
 					"cpu": {
 						"ms": 702.937,
@@ -46865,12 +46841,12 @@
 						"first_call_s": 0.042
 					},
 					"kernels": {
-						"ms": 7.199,
-						"dtype": "fp32",
-						"alloc": 451,
+						"ms": 7.728,
+						"dtype": "fp16",
+						"alloc": 459,
 						"reserved": null,
-						"load_s": 1.02,
-						"first_call_s": 0.043
+						"load_s": 1.05,
+						"first_call_s": 0.037
 					},
 					"cpu": {
 						"ms": 1235.949,
@@ -46884,12 +46860,12 @@
 				"efficientnet_b0": {
 					"task": "classification",
 					"portable": {
-						"ms": 3.983,
-						"dtype": "fp32",
-						"alloc": 355,
+						"ms": 4.704,
+						"dtype": "fp16",
+						"alloc": 345,
 						"reserved": null,
-						"load_s": 0.88,
-						"first_call_s": 0.047
+						"load_s": 0.83,
+						"first_call_s": 0.032
 					},
 					"kernels": {
 						"ms": 4.119,
@@ -46999,10 +46975,6 @@
 						"load_s": 0.9,
 						"first_call_s": 0.226
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 764.183,
 						"dtype": "fp32",
@@ -47021,10 +46993,6 @@
 						"reserved": null,
 						"load_s": 0.37,
 						"first_call_s": 0.056
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 44.583,
@@ -47262,12 +47230,12 @@
 						"first_call_s": 0.039
 					},
 					"kernels": {
-						"ms": 9.215,
-						"dtype": "fp32",
-						"alloc": 761,
+						"ms": 9.554,
+						"dtype": "fp16",
+						"alloc": 685,
 						"reserved": null,
-						"load_s": 0.94,
-						"first_call_s": 0.033
+						"load_s": 1.07,
+						"first_call_s": 0.03
 					},
 					"cpu": {
 						"ms": 531.019,
@@ -47558,10 +47526,6 @@
 						"load_s": 1,
 						"first_call_s": 0.025
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 233.789,
 						"dtype": "fp32",
@@ -47634,16 +47598,12 @@
 				"repvit_m0_9": {
 					"task": "classification",
 					"portable": {
-						"ms": 4.51,
-						"dtype": "fp32",
-						"alloc": 385,
+						"ms": 5.646,
+						"dtype": "fp16",
+						"alloc": 366,
 						"reserved": null,
-						"load_s": 1.13,
-						"first_call_s": 0.053
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 1.09,
+						"first_call_s": 0.042
 					},
 					"cpu": {
 						"ms": 250.136,
@@ -47664,10 +47624,6 @@
 						"load_s": 1.05,
 						"first_call_s": 0.039
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 230.575,
 						"dtype": "fp32",
@@ -47686,10 +47642,6 @@
 						"reserved": null,
 						"load_s": 1.06,
 						"first_call_s": 0.039
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 297.971,
@@ -47710,10 +47662,6 @@
 						"load_s": 1.07,
 						"first_call_s": 0.033
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 267.491,
 						"dtype": "fp32",
@@ -47732,10 +47680,6 @@
 						"reserved": null,
 						"load_s": 1.05,
 						"first_call_s": 0.033
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 277.488,
@@ -47756,10 +47700,6 @@
 						"load_s": 1.04,
 						"first_call_s": 0.033
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 293.158,
 						"dtype": "fp32",
@@ -47778,10 +47718,6 @@
 						"reserved": null,
 						"load_s": 1.1,
 						"first_call_s": 0.038
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 514.005,
@@ -47802,10 +47738,6 @@
 						"load_s": 1.13,
 						"first_call_s": 0.043
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 473.991,
 						"dtype": "fp32",
@@ -47825,10 +47757,6 @@
 						"load_s": 1.17,
 						"first_call_s": 0.043
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 788.329,
 						"dtype": "fp32",
@@ -47847,10 +47775,6 @@
 						"reserved": null,
 						"load_s": 1.17,
 						"first_call_s": 0.044
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 769.995,
@@ -47945,16 +47869,12 @@
 				"shufflenet_v2_x1_0": {
 					"task": "classification",
 					"portable": {
-						"ms": 2.98,
-						"dtype": "fp32",
-						"alloc": 322,
+						"ms": 3.013,
+						"dtype": "fp16",
+						"alloc": 320,
 						"reserved": null,
-						"load_s": 0.85,
-						"first_call_s": 0.031
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 0.67,
+						"first_call_s": 0.026
 					},
 					"cpu": {
 						"ms": 36.13,
@@ -47968,12 +47888,12 @@
 				"shvit_s1": {
 					"task": "classification",
 					"portable": {
-						"ms": 4.266,
-						"dtype": "fp32",
-						"alloc": 359,
+						"ms": 4.536,
+						"dtype": "fp16",
+						"alloc": 350,
 						"reserved": null,
-						"load_s": 1.17,
-						"first_call_s": 0.058
+						"load_s": 1.07,
+						"first_call_s": 0.039
 					},
 					"kernels": {
 						"ms": 3.407,
@@ -48076,16 +47996,12 @@
 				"squeezenet1_1": {
 					"task": "classification",
 					"portable": {
-						"ms": 2.192,
-						"dtype": "fp32",
-						"alloc": 314,
+						"ms": 2.495,
+						"dtype": "fp16",
+						"alloc": 305,
 						"reserved": null,
-						"load_s": 0.74,
-						"first_call_s": 0.03
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 0.77,
+						"first_call_s": 0.037
 					},
 					"cpu": {
 						"ms": 5.096,
@@ -48106,10 +48022,6 @@
 						"load_s": 1.04,
 						"first_call_s": 0.024
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 207.161,
 						"dtype": "fp32",
@@ -48122,16 +48034,12 @@
 				"starnet_s2": {
 					"task": "classification",
 					"portable": {
-						"ms": 2.589,
-						"dtype": "fp32",
-						"alloc": 353,
+						"ms": 3.63,
+						"dtype": "fp16",
+						"alloc": 340,
 						"reserved": null,
-						"load_s": 0.92,
-						"first_call_s": 0.035
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 0.88,
+						"first_call_s": 0.023
 					},
 					"cpu": {
 						"ms": 190.62,
@@ -48152,10 +48060,6 @@
 						"load_s": 0.92,
 						"first_call_s": 0.024
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 289.969,
 						"dtype": "fp32",
@@ -48174,10 +48078,6 @@
 						"reserved": null,
 						"load_s": 0.91,
 						"first_call_s": 0.018
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 413.315,
@@ -48353,16 +48253,12 @@
 				"vgg16": {
 					"task": "classification",
 					"portable": {
-						"ms": 13.93,
+						"ms": 9.814,
 						"dtype": "fp16",
-						"alloc": 2003,
+						"alloc": 932,
 						"reserved": null,
-						"load_s": 1.1,
-						"first_call_s": 0.036
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 0.51,
+						"first_call_s": 0.505
 					},
 					"cpu": {
 						"ms": 41.728,
@@ -48383,10 +48279,6 @@
 						"load_s": 0.37,
 						"first_call_s": 0.071
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 45.073,
 						"dtype": "fp32",
@@ -48405,10 +48297,6 @@
 						"reserved": null,
 						"load_s": 1.19,
 						"first_call_s": 0.213
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 559.661,
@@ -48429,10 +48317,6 @@
 						"load_s": 1.14,
 						"first_call_s": 0.072
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 2042.615,
 						"dtype": "fp32",
@@ -48451,10 +48335,6 @@
 						"reserved": null,
 						"load_s": 0.94,
 						"first_call_s": 0.234
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 655.049,
@@ -48475,10 +48355,6 @@
 						"load_s": 0.93,
 						"first_call_s": 0.216
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 640.74,
 						"dtype": "fp32",
@@ -48498,10 +48374,6 @@
 						"load_s": 0.39,
 						"first_call_s": 0.079
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 141.398,
 						"dtype": "fp32",
@@ -48514,38 +48386,34 @@
 				"any2full-b": {
 					"task": "depth",
 					"portable": {
-						"ms": 240.236,
+						"ms": 260.529,
 						"dtype": "fp16",
-						"alloc": 1081,
+						"alloc": 1031,
 						"reserved": null,
-						"load_s": 0.46,
-						"first_call_s": 0.373
+						"load_s": 0.47,
+						"first_call_s": 0.419
 					}
 				},
 				"any2full-l": {
 					"task": "depth",
 					"portable": {
-						"ms": 609.483,
+						"ms": 672.793,
 						"dtype": "fp16",
-						"alloc": 2035,
+						"alloc": 1814,
 						"reserved": null,
-						"load_s": 1.1,
-						"first_call_s": 0.776
+						"load_s": 1.15,
+						"first_call_s": 0.872
 					}
 				},
 				"any2full-s": {
 					"task": "depth",
 					"portable": {
-						"ms": 99.889,
+						"ms": 115.574,
 						"dtype": "fp16",
-						"alloc": 749,
+						"alloc": 686,
 						"reserved": null,
 						"load_s": 0.22,
-						"first_call_s": 0.192
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"first_call_s": 0.3
 					}
 				},
 				"da3-giant-1.1": {
@@ -48557,10 +48425,6 @@
 						"reserved": null,
 						"load_s": 4.19,
 						"first_call_s": 0.675
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 1830.536,
@@ -48581,10 +48445,6 @@
 						"load_s": 0.46,
 						"first_call_s": 0.263
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 814.149,
 						"dtype": "fp32",
@@ -48603,10 +48463,6 @@
 						"reserved": null,
 						"load_s": 0.45,
 						"first_call_s": 0.258
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 747.163,
@@ -48627,10 +48483,6 @@
 						"load_s": 0.44,
 						"first_call_s": 0.257
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 837.897,
 						"dtype": "fp32",
@@ -48649,10 +48501,6 @@
 						"reserved": null,
 						"load_s": 8.27,
 						"first_call_s": 0.91
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 2582.833,
@@ -48916,10 +48764,6 @@
 						"load_s": 5.17,
 						"first_call_s": 4.308
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 41100.634,
 						"dtype": "fp32",
@@ -49024,27 +48868,23 @@
 				"lingbot-depth": {
 					"task": "depth",
 					"portable": {
-						"ms": 2507.74,
+						"ms": 2508.469,
 						"dtype": "fp16",
-						"alloc": 1865,
+						"alloc": 1856,
 						"reserved": null,
-						"load_s": 0.93,
+						"load_s": 0.94,
 						"first_call_s": 2.692
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					}
 				},
 				"lingbot-depth-dc": {
 					"task": "depth",
 					"portable": {
-						"ms": 2507.826,
+						"ms": 2508.142,
 						"dtype": "fp16",
-						"alloc": 1859,
+						"alloc": 1857,
 						"reserved": null,
-						"load_s": 0.92,
-						"first_call_s": 2.686
+						"load_s": 0.94,
+						"first_call_s": 2.691
 					}
 				},
 				"lotus-normal-d-v1-1": {
@@ -49056,10 +48896,6 @@
 						"reserved": null,
 						"load_s": 2.37,
 						"first_call_s": 1.455
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 14622.697,
@@ -49099,10 +48935,6 @@
 						"load_s": 2.33,
 						"first_call_s": 2.708
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 15966.775,
 						"dtype": "fp32",
@@ -49129,17 +48961,6 @@
 						"reserved": null,
 						"load_s": 10.82,
 						"first_call_s": 16.685
-					}
-				},
-				"marigold-v2-depth": {
-					"task": "depth",
-					"portable": {
-						"ms": 51319.39,
-						"dtype": "bf16",
-						"alloc": 2251,
-						"reserved": null,
-						"load_s": 0.83,
-						"first_call_s": 50.242
 					}
 				},
 				"metric3d-vit-large": {
@@ -49171,10 +48992,6 @@
 						"load_s": 0.98,
 						"first_call_s": 0.528
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 1883.473,
 						"dtype": "fp32",
@@ -49193,10 +49010,6 @@
 						"reserved": null,
 						"load_s": 0.39,
 						"first_call_s": 0.461
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 2184.204,
@@ -49217,10 +49030,6 @@
 						"load_s": 1.43,
 						"first_call_s": 1.064
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 6634.622,
 						"dtype": "fp32",
@@ -49239,10 +49048,6 @@
 						"reserved": null,
 						"load_s": 0.29,
 						"first_call_s": 0.312
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 1358.003,
@@ -49263,10 +49068,6 @@
 						"load_s": 4.16,
 						"first_call_s": 3.051
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 15928.854,
 						"dtype": "fp32",
@@ -49279,16 +49080,12 @@
 				"omni-dc": {
 					"task": "depth",
 					"portable": {
-						"ms": 1986.048,
+						"ms": 1942.315,
 						"dtype": "fp16",
-						"alloc": 3474,
+						"alloc": 3480,
 						"reserved": null,
-						"load_s": 1.38,
-						"first_call_s": 2.265
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 1.41,
+						"first_call_s": 2.31
 					}
 				},
 				"pointdit-b-512": {
@@ -49339,10 +49136,6 @@
 						"load_s": 0.96,
 						"first_call_s": 1.169
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 4935.102,
 						"dtype": "fp32",
@@ -49355,16 +49148,12 @@
 				"prompt-depth-anything-s": {
 					"task": "depth",
 					"portable": {
-						"ms": 150.92,
+						"ms": 146.818,
 						"dtype": "fp16",
-						"alloc": 847,
+						"alloc": 852,
 						"reserved": null,
-						"load_s": 0.19,
-						"first_call_s": 0.231
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 0.2,
+						"first_call_s": 0.502
 					},
 					"cpu": {
 						"ms": 677.735,
@@ -49395,10 +49184,6 @@
 						"reserved": null,
 						"load_s": 3.16,
 						"first_call_s": 1.744
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 28688.766,
@@ -49438,10 +49223,6 @@
 						"load_s": 1.67,
 						"first_call_s": 0.937
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 3607.729,
 						"dtype": "fp32",
@@ -49460,10 +49241,6 @@
 						"reserved": null,
 						"load_s": 0.21,
 						"first_call_s": 1.045
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					}
 				},
 				"video-depth-anything-s": {
@@ -49475,10 +49252,6 @@
 						"reserved": null,
 						"load_s": 0.21,
 						"first_call_s": 1.043
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 4219.045,
@@ -49510,10 +49283,6 @@
 						"load_s": 0.97,
 						"first_call_s": 0.589
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 1949.817,
 						"dtype": "fp32",
@@ -49526,12 +49295,12 @@
 				"deim-l-coco": {
 					"task": "detection",
 					"portable": {
-						"ms": 59.675,
+						"ms": 49.283,
 						"dtype": "fp16",
-						"alloc": 872,
+						"alloc": 797,
 						"reserved": null,
-						"load_s": 0.7,
-						"first_call_s": 2.164
+						"load_s": 0.46,
+						"first_call_s": 2.336
 					},
 					"cpu": {
 						"ms": 635.129,
@@ -49545,12 +49314,12 @@
 				"deim-m-coco": {
 					"task": "detection",
 					"portable": {
-						"ms": 46.875,
+						"ms": 35.023,
 						"dtype": "fp16",
-						"alloc": 809,
+						"alloc": 649,
 						"reserved": null,
-						"load_s": 0.66,
-						"first_call_s": 1.991
+						"load_s": 0.39,
+						"first_call_s": 11.782
 					},
 					"cpu": {
 						"ms": 400.783,
@@ -49564,16 +49333,12 @@
 				"deim-n-coco": {
 					"task": "detection",
 					"portable": {
-						"ms": 21.686,
+						"ms": 16.841,
 						"dtype": "fp16",
-						"alloc": 575,
+						"alloc": 413,
 						"reserved": null,
-						"load_s": 0.19,
-						"first_call_s": 2.009
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 0.29,
+						"first_call_s": 9.211
 					},
 					"cpu": {
 						"ms": 150.247,
@@ -49587,12 +49352,12 @@
 				"deim-s-coco": {
 					"task": "detection",
 					"portable": {
-						"ms": 30.805,
+						"ms": 24.47,
 						"dtype": "fp16",
-						"alloc": 674,
+						"alloc": 517,
 						"reserved": null,
-						"load_s": 0.63,
-						"first_call_s": 1.688
+						"load_s": 0.33,
+						"first_call_s": 8.929
 					},
 					"cpu": {
 						"ms": 221.475,
@@ -49606,12 +49371,12 @@
 				"deim-x-coco": {
 					"task": "detection",
 					"portable": {
-						"ms": 94.829,
+						"ms": 77.687,
 						"dtype": "fp16",
-						"alloc": 1117,
+						"alloc": 1204,
 						"reserved": null,
-						"load_s": 0.75,
-						"first_call_s": 2.477
+						"load_s": 0.58,
+						"first_call_s": 2.127
 					},
 					"cpu": {
 						"ms": 1200.916,
@@ -49651,10 +49416,6 @@
 						"load_s": 0.3,
 						"first_call_s": 0.118
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 323.428,
 						"dtype": "fp32",
@@ -49673,10 +49434,6 @@
 						"reserved": null,
 						"load_s": 0.43,
 						"first_call_s": 0.096
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 616.639,
@@ -49697,10 +49454,6 @@
 						"load_s": 0.38,
 						"first_call_s": 0.122
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 380.382,
 						"dtype": "fp32",
@@ -49719,10 +49472,6 @@
 						"reserved": null,
 						"load_s": 0.25,
 						"first_call_s": 0.086
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 162.319,
@@ -49743,10 +49492,6 @@
 						"load_s": 0.36,
 						"first_call_s": 0.101
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 216.243,
 						"dtype": "fp32",
@@ -49765,10 +49510,6 @@
 						"reserved": null,
 						"load_s": 0.54,
 						"first_call_s": 0.121
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 1173.607,
@@ -49789,10 +49530,6 @@
 						"load_s": 0.6,
 						"first_call_s": 0.151
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 639.289,
 						"dtype": "fp32",
@@ -49811,10 +49548,6 @@
 						"reserved": null,
 						"load_s": 0.77,
 						"first_call_s": 1.631
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 2524.082,
@@ -49835,10 +49568,6 @@
 						"load_s": 0.6,
 						"first_call_s": 1.445
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 1852.777,
 						"dtype": "fp32",
@@ -49857,10 +49586,6 @@
 						"reserved": null,
 						"load_s": 2.28,
 						"first_call_s": 0.096
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 211.045,
@@ -49881,10 +49606,6 @@
 						"load_s": 2.25,
 						"first_call_s": 0.085
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 148.731,
 						"dtype": "fp32",
@@ -49903,10 +49624,6 @@
 						"reserved": null,
 						"load_s": 2.21,
 						"first_call_s": 0.083
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 108.164,
@@ -49927,10 +49644,6 @@
 						"load_s": 2.22,
 						"first_call_s": 0.066
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 76.12,
 						"dtype": "fp32",
@@ -49949,10 +49662,6 @@
 						"reserved": null,
 						"load_s": 2.44,
 						"first_call_s": 0.133
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 514.901,
@@ -49973,10 +49682,6 @@
 						"load_s": 0.61,
 						"first_call_s": 0.176
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 597.596,
 						"dtype": "fp32",
@@ -49989,12 +49694,12 @@
 				"mm-grounding-dino-base": {
 					"task": "detection",
 					"portable": {
-						"ms": 915.61,
+						"ms": 594.658,
 						"dtype": "fp16",
-						"alloc": 1719,
+						"alloc": 1671,
 						"reserved": null,
-						"load_s": 2.83,
-						"first_call_s": 6.746
+						"load_s": 0.78,
+						"first_call_s": 0.728
 					},
 					"cpu": {
 						"ms": 3500.432,
@@ -50008,12 +49713,12 @@
 				"mm-grounding-dino-tiny": {
 					"task": "detection",
 					"portable": {
-						"ms": 766.459,
+						"ms": 384.54,
 						"dtype": "fp16",
 						"alloc": 1507,
 						"reserved": null,
-						"load_s": 2.29,
-						"first_call_s": 5.71
+						"load_s": 0.61,
+						"first_call_s": 1.029
 					},
 					"cpu": {
 						"ms": 2497.36,
@@ -50034,10 +49739,6 @@
 						"load_s": 0.55,
 						"first_call_s": 0.368
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 1132.692,
 						"dtype": "fp32",
@@ -50056,10 +49757,6 @@
 						"reserved": null,
 						"load_s": 1.23,
 						"first_call_s": 1.529
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 6162.123,
@@ -50080,10 +49777,6 @@
 						"load_s": 2.16,
 						"first_call_s": 0.084
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 145.199,
 						"dtype": "fp32",
@@ -50102,10 +49795,6 @@
 						"reserved": null,
 						"load_s": 2.15,
 						"first_call_s": 0.081
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 103.445,
@@ -50126,10 +49815,6 @@
 						"load_s": 2.15,
 						"first_call_s": 0.073
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 59.868,
 						"dtype": "fp32",
@@ -50148,10 +49833,6 @@
 						"reserved": null,
 						"load_s": 2.14,
 						"first_call_s": 0.081
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 84.274,
@@ -50172,10 +49853,6 @@
 						"load_s": 2.18,
 						"first_call_s": 0.175
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 1692.074,
 						"dtype": "fp32",
@@ -50194,10 +49871,6 @@
 						"reserved": null,
 						"load_s": 2.14,
 						"first_call_s": 0.095
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 538.702,
@@ -50218,10 +49891,6 @@
 						"load_s": 2.12,
 						"first_call_s": 0.091
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 414.106,
 						"dtype": "fp32",
@@ -50240,10 +49909,6 @@
 						"reserved": null,
 						"load_s": 2.12,
 						"first_call_s": 0.081
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 215.154,
@@ -50264,10 +49929,6 @@
 						"load_s": 2.12,
 						"first_call_s": 0.083
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 274.319,
 						"dtype": "fp32",
@@ -50286,10 +49947,6 @@
 						"reserved": null,
 						"load_s": 2.13,
 						"first_call_s": 0.13
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 876.042,
@@ -50310,10 +49967,6 @@
 						"load_s": 0.38,
 						"first_call_s": 0.088
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 379.432,
 						"dtype": "fp32",
@@ -50332,10 +49985,6 @@
 						"reserved": null,
 						"load_s": 0.34,
 						"first_call_s": 0.072
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 174.969,
@@ -50356,10 +50005,6 @@
 						"load_s": 0.35,
 						"first_call_s": 0.074
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 190.324,
 						"dtype": "fp32",
@@ -50378,10 +50023,6 @@
 						"reserved": null,
 						"load_s": 0.3,
 						"first_call_s": 0.068
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 121.178,
@@ -50402,10 +50043,6 @@
 						"load_s": 0.48,
 						"first_call_s": 0.112
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 406.211,
 						"dtype": "fp32",
@@ -50424,10 +50061,6 @@
 						"reserved": null,
 						"load_s": 0.46,
 						"first_call_s": 0.629
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 657.128,
@@ -50448,10 +50081,6 @@
 						"load_s": 0.37,
 						"first_call_s": 0.61
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 381.918,
 						"dtype": "fp32",
@@ -50470,10 +50099,6 @@
 						"reserved": null,
 						"load_s": 0.32,
 						"first_call_s": 0.069
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 381.012,
@@ -50494,10 +50119,6 @@
 						"load_s": 0.25,
 						"first_call_s": 0.568
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 60.081,
 						"dtype": "fp32",
@@ -50516,10 +50137,6 @@
 						"reserved": null,
 						"load_s": 0.29,
 						"first_call_s": 0.592
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 149.688,
@@ -50540,10 +50157,6 @@
 						"load_s": 0.28,
 						"first_call_s": 0.593
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 102.824,
 						"dtype": "fp32",
@@ -50562,10 +50175,6 @@
 						"reserved": null,
 						"load_s": 0.58,
 						"first_call_s": 0.751
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 1001.037,
@@ -50741,16 +50350,12 @@
 				"hed": {
 					"task": "edges",
 					"portable": {
-						"ms": 75.523,
+						"ms": 77.218,
 						"dtype": "fp16",
-						"alloc": 1023,
+						"alloc": 936,
 						"reserved": null,
-						"load_s": 0.31,
-						"first_call_s": 1.157
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 0.19,
+						"first_call_s": 1.62
 					},
 					"cpu": {
 						"ms": 333.936,
@@ -50798,10 +50403,6 @@
 						"load_s": 0.27,
 						"first_call_s": 0.349
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 99,
 						"dtype": "fp32",
@@ -50848,10 +50449,6 @@
 						"load_s": 0.17,
 						"first_call_s": 0.488
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 225.181,
 						"dtype": "fp32",
@@ -50864,12 +50461,12 @@
 				"pidinet": {
 					"task": "edges",
 					"portable": {
-						"ms": 90.738,
+						"ms": 87.989,
 						"dtype": "fp16",
-						"alloc": 805,
+						"alloc": 821,
 						"reserved": null,
-						"load_s": 0.19,
-						"first_call_s": 1.628
+						"load_s": 0.16,
+						"first_call_s": 2.031
 					},
 					"kernels": {
 						"ms": 89.136,
@@ -50925,10 +50522,6 @@
 						"load_s": 0.22,
 						"first_call_s": 0.047
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 56.686,
 						"dtype": "fp32",
@@ -50947,10 +50540,6 @@
 						"reserved": null,
 						"load_s": 6,
 						"first_call_s": 0.435
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 428.137,
@@ -50971,10 +50560,6 @@
 						"load_s": 0.65,
 						"first_call_s": 0.112
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 253.58,
 						"dtype": "fp32",
@@ -50993,10 +50578,6 @@
 						"reserved": null,
 						"load_s": 0.39,
 						"first_call_s": 0.069
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 144.384,
@@ -51017,10 +50598,6 @@
 						"load_s": 0.67,
 						"first_call_s": 0.118
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 248.3,
 						"dtype": "fp32",
@@ -51039,10 +50616,6 @@
 						"reserved": null,
 						"load_s": 0.5,
 						"first_call_s": 0.089
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 173.399,
@@ -51063,10 +50636,6 @@
 						"load_s": 0.94,
 						"first_call_s": 0.041
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 44.775,
 						"dtype": "fp32",
@@ -51085,10 +50654,6 @@
 						"reserved": null,
 						"load_s": 0.92,
 						"first_call_s": 0.043
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 58.465,
@@ -51109,10 +50674,6 @@
 						"load_s": 1.45,
 						"first_call_s": 0.127
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 304.648,
 						"dtype": "fp32",
@@ -51131,10 +50692,6 @@
 						"reserved": null,
 						"load_s": 1.44,
 						"first_call_s": 0.127
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 303.893,
@@ -51155,10 +50712,6 @@
 						"load_s": 1.39,
 						"first_call_s": 0.13
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 294.511,
 						"dtype": "fp32",
@@ -51177,10 +50730,6 @@
 						"reserved": null,
 						"load_s": 1.13,
 						"first_call_s": 0.08
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 179.07,
@@ -51201,10 +50750,6 @@
 						"load_s": 1.16,
 						"first_call_s": 0.08
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 172.747,
 						"dtype": "fp32",
@@ -51223,10 +50768,6 @@
 						"reserved": null,
 						"load_s": 1.14,
 						"first_call_s": 0.088
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 178.615,
@@ -51247,10 +50788,6 @@
 						"load_s": 1.2,
 						"first_call_s": 0.081
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 173.987,
 						"dtype": "fp32",
@@ -51269,10 +50806,6 @@
 						"reserved": null,
 						"load_s": 1.15,
 						"first_call_s": 0.075
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 179.29,
@@ -51401,10 +50934,6 @@
 						"load_s": 0.21,
 						"first_call_s": 0.048
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 53.988,
 						"dtype": "fp32",
@@ -51423,10 +50952,6 @@
 						"reserved": null,
 						"load_s": 0.22,
 						"first_call_s": 0.052
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 55.538,
@@ -51447,10 +50972,6 @@
 						"load_s": 5.84,
 						"first_call_s": 0.578
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 506.201,
 						"dtype": "fp32",
@@ -51469,10 +50990,6 @@
 						"reserved": null,
 						"load_s": 4.94,
 						"first_call_s": 0.337
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 505.314,
@@ -51493,10 +51010,6 @@
 						"load_s": 0.39,
 						"first_call_s": 0.078
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 174.16,
 						"dtype": "fp32",
@@ -51515,10 +51028,6 @@
 						"reserved": null,
 						"load_s": 0.38,
 						"first_call_s": 0.088
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 169.155,
@@ -51539,10 +51048,6 @@
 						"load_s": 0.17,
 						"first_call_s": 0.033
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 21.526,
 						"dtype": "fp32",
@@ -51561,10 +51066,6 @@
 						"reserved": null,
 						"load_s": 0.17,
 						"first_call_s": 0.036
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 23.319,
@@ -51693,10 +51194,6 @@
 						"load_s": 0.22,
 						"first_call_s": 0.046
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 55.664,
 						"dtype": "fp32",
@@ -51715,10 +51212,6 @@
 						"reserved": null,
 						"load_s": 2.27,
 						"first_call_s": 0.153
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 352.1,
@@ -51739,10 +51232,6 @@
 						"load_s": 0.41,
 						"first_call_s": 0.077
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 158.604,
 						"dtype": "fp32",
@@ -51761,10 +51250,6 @@
 						"reserved": null,
 						"load_s": 0.17,
 						"first_call_s": 0.034
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 27.12,
@@ -51785,10 +51270,6 @@
 						"load_s": 0.93,
 						"first_call_s": 0.036
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 57.166,
 						"dtype": "fp32",
@@ -51807,10 +51288,6 @@
 						"reserved": null,
 						"load_s": 10.53,
 						"first_call_s": 0.776
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 3258.016,
@@ -51831,10 +51308,6 @@
 						"load_s": 1.15,
 						"first_call_s": 0.084
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 211.461,
 						"dtype": "fp32",
@@ -51853,10 +51326,6 @@
 						"reserved": null,
 						"load_s": 0.89,
 						"first_call_s": 0.025
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 36.244,
@@ -51877,10 +51346,6 @@
 						"load_s": 0.89,
 						"first_call_s": 0.022
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 14.859,
 						"dtype": "fp32",
@@ -51899,10 +51364,6 @@
 						"reserved": null,
 						"load_s": 0.92,
 						"first_call_s": 0.033
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 59.578,
@@ -51923,10 +51384,6 @@
 						"load_s": 10.48,
 						"first_call_s": 1.006
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 3537.87,
 						"dtype": "fp32",
@@ -51945,10 +51402,6 @@
 						"reserved": null,
 						"load_s": 1.17,
 						"first_call_s": 0.079
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 216.54,
@@ -51969,10 +51422,6 @@
 						"load_s": 0.88,
 						"first_call_s": 0.024
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 28.452,
 						"dtype": "fp32",
@@ -51991,10 +51440,6 @@
 						"reserved": null,
 						"load_s": 0.86,
 						"first_call_s": 0.023
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 17.304,
@@ -52015,10 +51460,6 @@
 						"load_s": 0.97,
 						"first_call_s": 0.054
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 46.393,
 						"dtype": "fp32",
@@ -52038,10 +51479,6 @@
 						"load_s": 0.96,
 						"first_call_s": 0.045
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 51.917,
 						"dtype": "fp32",
@@ -52054,16 +51491,12 @@
 				"siglip2-g16-256": {
 					"task": "features",
 					"portable": {
-						"ms": 155.069,
+						"ms": 155.923,
 						"dtype": "fp16",
-						"alloc": 2677,
+						"alloc": 2602,
 						"reserved": null,
-						"load_s": 7.04,
-						"first_call_s": 0.335
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 3.77,
+						"first_call_s": 0.212
 					},
 					"cpu": {
 						"ms": 535.567,
@@ -52077,16 +51510,12 @@
 				"siglip2-g16-384": {
 					"task": "features",
 					"portable": {
-						"ms": 155.095,
+						"ms": 156.912,
 						"dtype": "fp16",
-						"alloc": 2687,
+						"alloc": 2603,
 						"reserved": null,
-						"load_s": 4.38,
-						"first_call_s": 0.177
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 3.83,
+						"first_call_s": 0.216
 					},
 					"cpu": {
 						"ms": 1514.331,
@@ -52107,10 +51536,6 @@
 						"load_s": 1.16,
 						"first_call_s": 0.071
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 162.069,
 						"dtype": "fp32",
@@ -52130,10 +51555,6 @@
 						"load_s": 1.15,
 						"first_call_s": 0.077
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 199.249,
 						"dtype": "fp32",
@@ -52146,16 +51567,12 @@
 				"siglip2-so400m14-224": {
 					"task": "features",
 					"portable": {
-						"ms": 63.92,
+						"ms": 64.425,
 						"dtype": "fp16",
-						"alloc": 1246,
+						"alloc": 1212,
 						"reserved": null,
-						"load_s": 1.23,
-						"first_call_s": 0.085
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 1.94,
+						"first_call_s": 0.113
 					},
 					"cpu": {
 						"ms": 238.485,
@@ -52169,16 +51586,12 @@
 				"siglip2-so400m14-378": {
 					"task": "features",
 					"portable": {
-						"ms": 64.648,
+						"ms": 66.77,
 						"dtype": "fp16",
-						"alloc": 1251,
+						"alloc": 2531,
 						"reserved": null,
-						"load_s": 1.24,
-						"first_call_s": 0.08
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 6.62,
+						"first_call_s": 0.111
 					},
 					"cpu": {
 						"ms": 237.253,
@@ -52192,16 +51605,12 @@
 				"siglip2-so400m16-256": {
 					"task": "features",
 					"portable": {
-						"ms": 64.057,
+						"ms": 65.449,
 						"dtype": "fp16",
-						"alloc": 1266,
+						"alloc": 2532,
 						"reserved": null,
-						"load_s": 1.24,
-						"first_call_s": 0.089
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 10.87,
+						"first_call_s": 0.319
 					},
 					"cpu": {
 						"ms": 224.633,
@@ -52215,16 +51624,12 @@
 				"siglip2-so400m16-512": {
 					"task": "features",
 					"portable": {
-						"ms": 63.923,
+						"ms": 64.471,
 						"dtype": "fp16",
-						"alloc": 1275,
+						"alloc": 1102,
 						"reserved": null,
-						"load_s": 1.23,
-						"first_call_s": 0.091
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 1.15,
+						"first_call_s": 0.409
 					},
 					"cpu": {
 						"ms": 226.29,
@@ -52245,10 +51650,6 @@
 						"load_s": 0.24,
 						"first_call_s": 0.043
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 72.148,
 						"dtype": "fp32",
@@ -52267,10 +51668,6 @@
 						"reserved": null,
 						"load_s": 0.37,
 						"first_call_s": 0.081
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 196.144,
@@ -52291,10 +51688,6 @@
 						"load_s": 0.21,
 						"first_call_s": 14.749
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"status": "failed",
 						"why": "over the 30 min worker budget while swapping (16 GB unified memory, CPU fp32)"
@@ -52309,10 +51702,6 @@
 						"reserved": null,
 						"load_s": 0.26,
 						"first_call_s": 14.033
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"status": "oom",
@@ -52329,10 +51718,6 @@
 						"load_s": 0.29,
 						"first_call_s": 14.055
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"status": "oom",
 						"why": "worker killed under memory pressure (16 GB unified memory, CPU fp32)"
@@ -52347,10 +51732,6 @@
 						"reserved": null,
 						"load_s": 0.5,
 						"first_call_s": 1.604
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 22356.919,
@@ -52371,10 +51752,6 @@
 						"load_s": 0.5,
 						"first_call_s": 1.301
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 19036.735,
 						"dtype": "fp32",
@@ -52393,10 +51770,6 @@
 						"reserved": null,
 						"load_s": 0.58,
 						"first_call_s": 1.304
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 18410.08,
@@ -52417,10 +51790,6 @@
 						"load_s": 0.2,
 						"first_call_s": 1.887
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 12569.002,
 						"dtype": "fp32",
@@ -52439,10 +51808,6 @@
 						"reserved": null,
 						"load_s": 0.18,
 						"first_call_s": 1.707
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 14474.283,
@@ -52463,10 +51828,6 @@
 						"load_s": 0.36,
 						"first_call_s": 3.757
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 40443.944,
 						"dtype": "fp32",
@@ -52485,10 +51846,6 @@
 						"reserved": null,
 						"load_s": 0.44,
 						"first_call_s": 4.664
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 85276.983,
@@ -52509,10 +51866,6 @@
 						"load_s": 0.36,
 						"first_call_s": 4.615
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 66805.405,
 						"dtype": "fp32",
@@ -52531,10 +51884,6 @@
 						"reserved": null,
 						"load_s": 0.36,
 						"first_call_s": 4.615
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 76048.539,
@@ -52555,10 +51904,6 @@
 						"load_s": 0.38,
 						"first_call_s": 4.601
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 77746.125,
 						"dtype": "fp32",
@@ -52578,10 +51923,6 @@
 						"load_s": 0.32,
 						"first_call_s": 3.584
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 32124.431,
 						"dtype": "fp32",
@@ -52600,10 +51941,6 @@
 						"reserved": null,
 						"load_s": 0.33,
 						"first_call_s": 3.626
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 36535.92,
@@ -52643,10 +51980,6 @@
 						"load_s": 0.22,
 						"first_call_s": 8.81
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 41803.15,
 						"dtype": "fp32",
@@ -52665,10 +51998,6 @@
 						"reserved": null,
 						"load_s": 0.21,
 						"first_call_s": 8.766
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 43816.448,
@@ -52689,10 +52018,6 @@
 						"load_s": 0.19,
 						"first_call_s": 8.758
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 42275.228,
 						"dtype": "fp32",
@@ -52711,10 +52036,6 @@
 						"reserved": null,
 						"load_s": 0.33,
 						"first_call_s": 3.191
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 12113.561,
@@ -52735,10 +52056,6 @@
 						"load_s": 0.39,
 						"first_call_s": 15.661
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 10525.327,
 						"dtype": "fp32",
@@ -52757,25 +52074,17 @@
 						"reserved": null,
 						"load_s": 0.38,
 						"first_call_s": 15.026
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					}
 				},
 				"memfof-spring": {
 					"task": "flow",
 					"portable": {
-						"ms": 2982.711,
+						"ms": 2975.24,
 						"dtype": "fp16",
-						"alloc": 1957,
+						"alloc": 1921,
 						"reserved": null,
-						"load_s": 0.36,
-						"first_call_s": 2.982
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 0.31,
+						"first_call_s": 2.983
 					}
 				},
 				"neuflow-v2": {
@@ -52787,10 +52096,6 @@
 						"reserved": null,
 						"load_s": 0.18,
 						"first_call_s": 1.666
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 5969.611,
@@ -52811,10 +52116,6 @@
 						"load_s": 0.19,
 						"first_call_s": 1.136
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 5658.362,
 						"dtype": "fp32",
@@ -52833,10 +52134,6 @@
 						"reserved": null,
 						"load_s": 0.18,
 						"first_call_s": 0.43
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 8298.894,
@@ -52857,10 +52154,6 @@
 						"load_s": 0.17,
 						"first_call_s": 0.959
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 8067.319,
 						"dtype": "fp32",
@@ -52879,10 +52172,6 @@
 						"reserved": null,
 						"load_s": 0.16,
 						"first_call_s": 0.949
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 40657.541,
@@ -52903,10 +52192,6 @@
 						"load_s": 0.27,
 						"first_call_s": 0.946
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 56782.893,
 						"dtype": "fp32",
@@ -52925,10 +52210,6 @@
 						"reserved": null,
 						"load_s": 0.15,
 						"first_call_s": 0.329
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 9508.619,
@@ -52949,10 +52230,6 @@
 						"load_s": 0.24,
 						"first_call_s": 0.764
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 17708.992,
 						"dtype": "fp32",
@@ -52971,10 +52248,6 @@
 						"reserved": null,
 						"load_s": 0.19,
 						"first_call_s": 0.595
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 2140.692,
@@ -52995,10 +52268,6 @@
 						"load_s": 0.2,
 						"first_call_s": 0.729
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 2454.238,
 						"dtype": "fp32",
@@ -53017,10 +52286,6 @@
 						"reserved": null,
 						"load_s": 0.18,
 						"first_call_s": 0.966
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 9930.081,
@@ -53041,10 +52306,6 @@
 						"load_s": 0.19,
 						"first_call_s": 0.962
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 16090.81,
 						"dtype": "fp32",
@@ -53063,10 +52324,6 @@
 						"reserved": null,
 						"load_s": 0.18,
 						"first_call_s": 0.3
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 1424.969,
@@ -53087,10 +52344,6 @@
 						"load_s": 0.18,
 						"first_call_s": 0.964
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 10636.331,
 						"dtype": "fp32",
@@ -53109,10 +52362,6 @@
 						"reserved": null,
 						"load_s": 0.16,
 						"first_call_s": 0.647
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 11792.229,
@@ -53133,10 +52382,6 @@
 						"load_s": 0.16,
 						"first_call_s": 0.643
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 11908.528,
 						"dtype": "fp32",
@@ -53155,10 +52400,6 @@
 						"reserved": null,
 						"load_s": 0.16,
 						"first_call_s": 0.198
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 1040.895,
@@ -53179,10 +52420,6 @@
 						"load_s": 0.47,
 						"first_call_s": 6.629
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 33363.806,
 						"dtype": "fp32",
@@ -53202,10 +52439,6 @@
 						"load_s": 1.25,
 						"first_call_s": 5.596
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 31859.592,
 						"dtype": "fp32",
@@ -53224,10 +52457,6 @@
 						"reserved": null,
 						"load_s": 1.23,
 						"first_call_s": 5.609
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 30432.422,
@@ -53266,10 +52495,6 @@
 						"reserved": null,
 						"load_s": 0.13,
 						"first_call_s": 0.469
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 6712.454,
@@ -53361,10 +52586,6 @@
 						"load_s": 0.72,
 						"first_call_s": 10.499
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"status": "failed"
 					}
@@ -53429,31 +52650,23 @@
 				"aliked-flexglue": {
 					"task": "matching",
 					"portable": {
-						"ms": 877.388,
+						"ms": 730.654,
 						"dtype": "fp16",
-						"alloc": 1153,
+						"alloc": 1156,
 						"reserved": null,
-						"load_s": 0.66,
-						"first_call_s": 1.029
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 0.53,
+						"first_call_s": 0.849
 					}
 				},
 				"aliked-lightglue": {
 					"task": "matching",
 					"portable": {
-						"ms": 101.444,
-						"dtype": "fp32",
-						"alloc": 1105,
+						"ms": 101.866,
+						"dtype": "fp16",
+						"alloc": 1097,
 						"reserved": null,
-						"load_s": 0.43,
-						"first_call_s": 0.133
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 0.18,
+						"first_call_s": 0.131
 					},
 					"cpu": {
 						"ms": 1450.715,
@@ -53473,10 +52686,6 @@
 						"reserved": null,
 						"load_s": 1.29,
 						"first_call_s": 1.461
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 20809.819,
@@ -53516,10 +52725,6 @@
 						"load_s": 0.23,
 						"first_call_s": 0.319
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 3898.479,
 						"dtype": "fp32",
@@ -53538,10 +52743,6 @@
 						"reserved": null,
 						"load_s": 0.24,
 						"first_call_s": 0.521
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 2434.647,
@@ -53562,10 +52763,6 @@
 						"load_s": 0.22,
 						"first_call_s": 0.521
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 2389.26,
 						"dtype": "fp32",
@@ -53584,10 +52781,6 @@
 						"reserved": null,
 						"load_s": 2.33,
 						"first_call_s": 2.376
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					}
 				},
 				"loma-b128": {
@@ -53599,10 +52792,6 @@
 						"reserved": null,
 						"load_s": 0.68,
 						"first_call_s": 1.027
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					}
 				},
 				"loma-b64": {
@@ -53614,10 +52803,6 @@
 						"reserved": null,
 						"load_s": 0.58,
 						"first_call_s": 0.853
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					}
 				},
 				"loma-g": {
@@ -53629,10 +52814,6 @@
 						"reserved": null,
 						"load_s": 3.7,
 						"first_call_s": 3.196
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					}
 				},
 				"loma-l": {
@@ -53644,10 +52825,6 @@
 						"reserved": null,
 						"load_s": 4.26,
 						"first_call_s": 2.814
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					}
 				},
 				"loma-r": {
@@ -53659,10 +52836,6 @@
 						"reserved": null,
 						"load_s": 3.49,
 						"first_call_s": 2.421
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					}
 				},
 				"romav1": {
@@ -53711,52 +52884,6 @@
 						"first_call_s": 35.109
 					}
 				},
-				"xfeat": {
-					"task": "matching",
-					"portable": {
-						"ms": 29.877,
-						"dtype": "fp32",
-						"alloc": 642,
-						"reserved": null,
-						"load_s": 0.15,
-						"first_call_s": 0.066
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
-					"cpu": {
-						"ms": 204.174,
-						"dtype": "fp32",
-						"alloc": 523,
-						"reserved": null,
-						"load_s": 0.06,
-						"first_call_s": 0.231
-					}
-				},
-				"xfeat-lighterglue": {
-					"task": "matching",
-					"portable": {
-						"ms": 134.867,
-						"dtype": "fp32",
-						"alloc": 816,
-						"reserved": null,
-						"load_s": 0.17,
-						"first_call_s": 0.163
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
-					"cpu": {
-						"ms": 568.446,
-						"dtype": "fp32",
-						"alloc": 801,
-						"reserved": null,
-						"load_s": 0.15,
-						"first_call_s": 0.592
-					}
-				},
 				"ben2": {
 					"task": "matting",
 					"portable": {
@@ -53766,10 +52893,6 @@
 						"reserved": null,
 						"load_s": 0.64,
 						"first_call_s": 0.929
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 6764.602,
@@ -53790,10 +52913,6 @@
 						"load_s": 1.17,
 						"first_call_s": 3.024
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 4535.893,
 						"dtype": "fp32",
@@ -53813,10 +52932,6 @@
 						"load_s": 0.73,
 						"first_call_s": 2.019
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 2695.862,
 						"dtype": "fp32",
@@ -53835,10 +52950,6 @@
 						"reserved": null,
 						"load_s": 0.93,
 						"first_call_s": 0.691
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 8321.817,
@@ -53932,10 +53043,6 @@
 						"load_s": 0.2,
 						"first_call_s": 3.229
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 64427.424,
 						"dtype": "fp32",
@@ -53948,16 +53055,12 @@
 				"rmbg-2.0": {
 					"task": "matting",
 					"portable": {
-						"ms": 899.369,
+						"ms": 871.475,
 						"dtype": "fp16",
-						"alloc": 1667,
+						"alloc": 1644,
 						"reserved": null,
 						"load_s": 1.18,
-						"first_call_s": 2.362
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"first_call_s": 5.979
 					}
 				},
 				"u2net": {
@@ -53969,10 +53072,6 @@
 						"reserved": null,
 						"load_s": 0.31,
 						"first_call_s": 0.387
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 324.461,
@@ -53993,10 +53092,6 @@
 						"load_s": 0.31,
 						"first_call_s": 0.395
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 320.096,
 						"dtype": "fp32",
@@ -54015,10 +53110,6 @@
 						"reserved": null,
 						"load_s": 0.18,
 						"first_call_s": 0.345
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 221.536,
@@ -54039,10 +53130,6 @@
 						"load_s": 0.45,
 						"first_call_s": 1.198
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 9016.519,
 						"dtype": "fp32",
@@ -54061,10 +53148,6 @@
 						"reserved": null,
 						"load_s": 0.26,
 						"first_call_s": 0.898
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 5978.344,
@@ -54236,12 +53319,12 @@
 				"resplat-small-dl3dv": {
 					"task": "multiview",
 					"portable": {
-						"ms": 1724.578,
+						"ms": 1602.815,
 						"dtype": "fp16",
-						"alloc": 1461,
+						"alloc": 1441,
 						"reserved": null,
-						"load_s": 0.55,
-						"first_call_s": 3.387
+						"load_s": 0.48,
+						"first_call_s": 7.16
 					}
 				},
 				"vggt-1b": {
@@ -54304,12 +53387,12 @@
 				"parseq-tiny": {
 					"task": "ocr",
 					"portable": {
-						"ms": 7.67,
+						"ms": 8.132,
 						"dtype": "fp16",
-						"alloc": 237,
+						"alloc": 245,
 						"reserved": null,
-						"load_s": 0.13,
-						"first_call_s": 0.328
+						"load_s": 0.12,
+						"first_call_s": 0.692
 					},
 					"cpu": {
 						"ms": 15.102,
@@ -54458,10 +53541,6 @@
 						"load_s": 0.28,
 						"first_call_s": 0.148
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 727.708,
 						"dtype": "fp32",
@@ -54512,12 +53591,12 @@
 				"hrnet-w48-384": {
 					"task": "pose",
 					"portable": {
-						"ms": 416.277,
+						"ms": 364.973,
 						"dtype": "fp16",
-						"alloc": 894,
+						"alloc": 1005,
 						"reserved": null,
-						"load_s": 0.36,
-						"first_call_s": 0.446
+						"load_s": 0.31,
+						"first_call_s": 0.538
 					},
 					"cpu": {
 						"ms": 2280.82,
@@ -54557,10 +53636,6 @@
 						"load_s": 0.23,
 						"first_call_s": 0.166
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 498.832,
 						"dtype": "fp32",
@@ -54579,10 +53654,6 @@
 						"reserved": null,
 						"load_s": 2.19,
 						"first_call_s": 0.107
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 298.483,
@@ -54603,10 +53674,6 @@
 						"load_s": 0.37,
 						"first_call_s": 0.073
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 214.185,
 						"dtype": "fp32",
@@ -54625,10 +53692,6 @@
 						"reserved": null,
 						"load_s": 0.3,
 						"first_call_s": 0.063
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 141.185,
@@ -54649,10 +53712,6 @@
 						"load_s": 0.25,
 						"first_call_s": 0.054
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 85.421,
 						"dtype": "fp32",
@@ -54671,10 +53730,6 @@
 						"reserved": null,
 						"load_s": 0.24,
 						"first_call_s": 0.049
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 41.535,
@@ -54961,10 +54016,6 @@
 						"load_s": 0.22,
 						"first_call_s": 0.055
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 95.785,
 						"dtype": "fp32",
@@ -54977,12 +54028,12 @@
 				"rtmpose-t-face6": {
 					"task": "pose",
 					"portable": {
-						"ms": 31.879,
+						"ms": 32.291,
 						"dtype": "fp16",
-						"alloc": 602,
+						"alloc": 603,
 						"reserved": null,
-						"load_s": 0.22,
-						"first_call_s": 0.056
+						"load_s": 0.13,
+						"first_call_s": 0.882
 					},
 					"cpu": {
 						"ms": 142.758,
@@ -55091,12 +54142,12 @@
 				"rtmw-x": {
 					"task": "pose",
 					"portable": {
-						"ms": 205.189,
+						"ms": 188.78,
 						"dtype": "fp16",
-						"alloc": 1605,
+						"alloc": 1531,
 						"reserved": null,
-						"load_s": 0.51,
-						"first_call_s": 0.217
+						"load_s": 0.96,
+						"first_call_s": 3.639
 					},
 					"cpu": {
 						"ms": 2020.483,
@@ -55110,12 +54161,12 @@
 				"rtmw-x-384": {
 					"task": "pose",
 					"portable": {
-						"ms": 417.552,
+						"ms": 354.324,
 						"dtype": "fp16",
-						"alloc": 1713,
+						"alloc": 1149,
 						"reserved": null,
-						"load_s": 0.52,
-						"first_call_s": 0.428
+						"load_s": 0.4,
+						"first_call_s": 0.58
 					},
 					"cpu": {
 						"ms": 2889.599,
@@ -55166,10 +54217,6 @@
 						"load_s": 0.36,
 						"first_call_s": 0.189
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 417.829,
 						"dtype": "fp32",
@@ -55208,10 +54255,6 @@
 						"load_s": 1.69,
 						"first_call_s": 0.928
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 2548.952,
 						"dtype": "fp32",
@@ -55231,10 +54274,6 @@
 						"load_s": 0.9,
 						"first_call_s": 0.497
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 1532.775,
 						"dtype": "fp32",
@@ -55247,12 +54286,12 @@
 				"vitpose-plus-small": {
 					"task": "pose",
 					"portable": {
-						"ms": 74.37,
+						"ms": 84.877,
 						"dtype": "fp16",
-						"alloc": 601,
+						"alloc": 624,
 						"reserved": null,
-						"load_s": 0.22,
-						"first_call_s": 0.12
+						"load_s": 0.12,
+						"first_call_s": 0.161
 					},
 					"cpu": {
 						"ms": 186.233,
@@ -55272,10 +54311,6 @@
 						"reserved": null,
 						"load_s": 0.15,
 						"first_call_s": 0.05
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 48.211,
@@ -55324,121 +54359,6 @@
 						"first_call_s": 0.125
 					}
 				},
-				"efficientvit-sam-l0": {
-					"task": "promptable_segmentation",
-					"portable": {
-						"ms": 59.838,
-						"dtype": "fp32",
-						"alloc": 893,
-						"reserved": null,
-						"load_s": 0.56,
-						"first_call_s": 0.164
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
-					"cpu": {
-						"ms": 2144.392,
-						"dtype": "fp32",
-						"alloc": 670,
-						"reserved": null,
-						"load_s": 1.86,
-						"first_call_s": 2.101
-					}
-				},
-				"efficientvit-sam-l1": {
-					"task": "promptable_segmentation",
-					"portable": {
-						"ms": 68.731,
-						"dtype": "fp32",
-						"alloc": 1090,
-						"reserved": null,
-						"load_s": 0.71,
-						"first_call_s": 0.179
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
-					"cpu": {
-						"ms": 2404.014,
-						"dtype": "fp32",
-						"alloc": 739,
-						"reserved": null,
-						"load_s": 1.88,
-						"first_call_s": 2.302
-					}
-				},
-				"efficientvit-sam-l2": {
-					"task": "promptable_segmentation",
-					"portable": {
-						"ms": 82.986,
-						"dtype": "fp32",
-						"alloc": 1247,
-						"reserved": null,
-						"load_s": 0.87,
-						"first_call_s": 0.187
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
-					"cpu": {
-						"ms": 3072.811,
-						"dtype": "fp32",
-						"alloc": 824,
-						"reserved": null,
-						"load_s": 2.27,
-						"first_call_s": 3.248
-					}
-				},
-				"efficientvit-sam-xl0": {
-					"task": "promptable_segmentation",
-					"portable": {
-						"ms": 218.607,
-						"dtype": "fp32",
-						"alloc": 2075,
-						"reserved": null,
-						"load_s": 1.33,
-						"first_call_s": 0.327
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
-					"cpu": {
-						"ms": 3536.948,
-						"dtype": "fp32",
-						"alloc": 1545,
-						"reserved": null,
-						"load_s": 2.28,
-						"first_call_s": 3.288
-					}
-				},
-				"efficientvit-sam-xl1": {
-					"task": "promptable_segmentation",
-					"portable": {
-						"ms": 380.129,
-						"dtype": "fp32",
-						"alloc": 2983,
-						"reserved": null,
-						"load_s": 2.2,
-						"first_call_s": 0.482
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
-					"cpu": {
-						"ms": 5899.503,
-						"dtype": "fp32",
-						"alloc": 2380,
-						"reserved": null,
-						"load_s": 3.17,
-						"first_call_s": 5.718
-					}
-				},
 				"insid3-vitl16": {
 					"task": "promptable_segmentation",
 					"portable": {
@@ -55467,10 +54387,6 @@
 						"reserved": null,
 						"load_s": 0.38,
 						"first_call_s": 0.086
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 1364.025,
@@ -55503,16 +54419,12 @@
 				"sam-hq-vit-h": {
 					"task": "promptable_segmentation",
 					"portable": {
-						"ms": 1623.046,
+						"ms": 1676.594,
 						"dtype": "fp16",
-						"alloc": 2153,
+						"alloc": 2186,
 						"reserved": null,
-						"load_s": 7.65,
-						"first_call_s": 1.862
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 8.37,
+						"first_call_s": 2.023
 					},
 					"cpu": {
 						"ms": 5296.687,
@@ -55571,10 +54483,6 @@
 						"load_s": 7.63,
 						"first_call_s": 1.835
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 5397.174,
 						"dtype": "fp32",
@@ -55613,10 +54521,6 @@
 						"load_s": 0.38,
 						"first_call_s": 0.26
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 800.038,
 						"dtype": "fp32",
@@ -55635,10 +54539,6 @@
 						"reserved": null,
 						"load_s": 0.77,
 						"first_call_s": 0.549
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 1768.085,
@@ -55659,10 +54559,6 @@
 						"load_s": 0.29,
 						"first_call_s": 0.169
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 465.059,
 						"dtype": "fp32",
@@ -55681,10 +54577,6 @@
 						"reserved": null,
 						"load_s": 0.26,
 						"first_call_s": 0.147
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 407.21,
@@ -55705,10 +54597,6 @@
 						"load_s": 2.23,
 						"first_call_s": 1.575
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 4991.99,
 						"dtype": "fp32",
@@ -55728,10 +54616,6 @@
 						"load_s": 0.33,
 						"first_call_s": 0.764
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 1361.224,
 						"dtype": "fp32",
@@ -55744,20 +54628,20 @@
 				"codeformer": {
 					"task": "restoration",
 					"portable": {
-						"ms": 274.714,
+						"ms": 228.577,
 						"dtype": "fp16",
-						"alloc": 1461,
+						"alloc": 1614,
 						"reserved": null,
-						"load_s": 0.41,
-						"first_call_s": 1.286
+						"load_s": 0.12,
+						"first_call_s": 0.292
 					},
 					"kernels": {
-						"ms": 223.721,
+						"ms": 180.336,
 						"dtype": "fp16",
-						"alloc": 1572,
+						"alloc": 1677,
 						"reserved": null,
-						"load_s": 0.18,
-						"first_call_s": 1.774
+						"load_s": 0.35,
+						"first_call_s": 0.72
 					},
 					"cpu": {
 						"ms": 1516.487,
@@ -55778,10 +54662,6 @@
 						"load_s": 0.92,
 						"first_call_s": 5.412
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 61946.962,
 						"dtype": "fp32",
@@ -55800,10 +54680,6 @@
 						"reserved": null,
 						"load_s": 0.76,
 						"first_call_s": 1.354
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 9253.818,
@@ -55824,10 +54700,6 @@
 						"load_s": 0.97,
 						"first_call_s": 6.111
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 92153.372,
 						"dtype": "fp32",
@@ -55846,10 +54718,6 @@
 						"reserved": null,
 						"load_s": 1.01,
 						"first_call_s": 8.488
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 112407.378,
@@ -55870,10 +54738,6 @@
 						"load_s": 0.93,
 						"first_call_s": 4.686
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 77203.929,
 						"dtype": "fp32",
@@ -55886,16 +54750,12 @@
 				"gfpgan-v1.4": {
 					"task": "restoration",
 					"portable": {
-						"ms": 115.995,
+						"ms": 113.081,
 						"dtype": "fp16",
-						"alloc": 1173,
+						"alloc": 1178,
 						"reserved": null,
 						"load_s": 0.8,
-						"first_call_s": 0.916
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"first_call_s": 3.363
 					},
 					"cpu": {
 						"ms": 1229.507,
@@ -55916,10 +54776,6 @@
 						"load_s": 0.89,
 						"first_call_s": 6.586
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 75399.37,
 						"dtype": "fp32",
@@ -55938,10 +54794,6 @@
 						"reserved": null,
 						"load_s": 0.97,
 						"first_call_s": 7.958
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 116864.51,
@@ -55962,10 +54814,6 @@
 						"load_s": 0.41,
 						"first_call_s": 0.228
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 1212.585,
 						"dtype": "fp32",
@@ -55985,10 +54833,6 @@
 						"load_s": 0.52,
 						"first_call_s": 0.206
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 1410.115,
 						"dtype": "fp32",
@@ -56007,10 +54851,6 @@
 						"reserved": null,
 						"load_s": 0.96,
 						"first_call_s": 7.657
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 108202.057,
@@ -56051,20 +54891,20 @@
 				"realesrgan-x2plus": {
 					"task": "restoration",
 					"portable": {
-						"ms": 1056.781,
+						"ms": 1015.905,
 						"dtype": "fp16",
-						"alloc": 628,
+						"alloc": 649,
 						"reserved": null,
-						"load_s": 0.31,
-						"first_call_s": 1.097
+						"load_s": 0.48,
+						"first_call_s": 1.589
 					},
 					"kernels": {
-						"ms": 567.194,
+						"ms": 485.254,
 						"dtype": "fp16",
-						"alloc": 1130,
+						"alloc": 935,
 						"reserved": null,
-						"load_s": 0.54,
-						"first_call_s": 0.687
+						"load_s": 1.35,
+						"first_call_s": 2.537
 					},
 					"cpu": {
 						"ms": 11652.125,
@@ -56078,20 +54918,20 @@
 				"realesrgan-x4plus": {
 					"task": "restoration",
 					"portable": {
-						"ms": 4194.728,
+						"ms": 4074.142,
 						"dtype": "fp16",
-						"alloc": 1248,
+						"alloc": 1292,
 						"reserved": null,
-						"load_s": 0.32,
-						"first_call_s": 4.207
+						"load_s": 0.75,
+						"first_call_s": 4.625
 					},
 					"kernels": {
-						"ms": 2046.737,
+						"ms": 1645.846,
 						"dtype": "fp16",
-						"alloc": 2337,
+						"alloc": 2427,
 						"reserved": null,
-						"load_s": 0.54,
-						"first_call_s": 2.092
+						"load_s": 1.7,
+						"first_call_s": 2.222
 					},
 					"cpu": {
 						"ms": 109642.033,
@@ -56105,20 +54945,20 @@
 				"realesrgan-x4plus-anime-6b": {
 					"task": "restoration",
 					"portable": {
-						"ms": 1304.33,
+						"ms": 1310.096,
 						"dtype": "fp16",
-						"alloc": 1187,
+						"alloc": 1196,
 						"reserved": null,
-						"load_s": 0.21,
-						"first_call_s": 1.342
+						"load_s": 0.35,
+						"first_call_s": 1.971
 					},
 					"kernels": {
-						"ms": 790.095,
+						"ms": 664.18,
 						"dtype": "fp16",
-						"alloc": 1922,
+						"alloc": 1948,
 						"reserved": null,
-						"load_s": 0.27,
-						"first_call_s": 0.906
+						"load_s": 0.59,
+						"first_call_s": 1.031
 					},
 					"cpu": {
 						"ms": 47023.476,
@@ -56132,12 +54972,12 @@
 				"realplksr-nomoswebphoto-x4": {
 					"task": "restoration",
 					"portable": {
-						"ms": 903.537,
+						"ms": 902.35,
 						"dtype": "fp16",
-						"alloc": 1850,
+						"alloc": 1855,
 						"reserved": null,
-						"load_s": 0.41,
-						"first_call_s": 1.172
+						"load_s": 0.27,
+						"first_call_s": 1.576
 					},
 					"kernels": {
 						"ms": 904.206,
@@ -56166,10 +55006,6 @@
 						"load_s": 0.29,
 						"first_call_s": 0.626
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 5648.482,
 						"dtype": "fp32",
@@ -56189,10 +55025,6 @@
 						"load_s": 0.28,
 						"first_call_s": 0.572
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 5483.799,
 						"dtype": "fp32",
@@ -56211,10 +55043,6 @@
 						"reserved": null,
 						"load_s": 0.27,
 						"first_call_s": 0.567
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 6281.467,
@@ -56242,12 +55070,12 @@
 				"seedvr2-7b": {
 					"task": "restoration",
 					"portable": {
-						"ms": 25364.867,
-						"dtype": "bf16",
-						"alloc": 6547,
+						"ms": 32425.866,
+						"dtype": "fp16",
+						"alloc": 6549,
 						"reserved": null,
-						"load_s": 6.56,
-						"first_call_s": 24.571
+						"load_s": 6.7,
+						"first_call_s": 32.744
 					},
 					"cpu": {
 						"status": "oom"
@@ -56317,10 +55145,6 @@
 						"load_s": 0.93,
 						"first_call_s": 3.93
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 13667.982,
 						"dtype": "fp32",
@@ -56340,10 +55164,6 @@
 						"load_s": 0.78,
 						"first_call_s": 4.809
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"status": "oom"
 					}
@@ -56358,10 +55178,6 @@
 						"load_s": 1.15,
 						"first_call_s": 4.605
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"status": "oom"
 					}
@@ -56375,10 +55191,6 @@
 						"reserved": null,
 						"load_s": 1.03,
 						"first_call_s": 7.311
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 61788.984,
@@ -56399,10 +55211,6 @@
 						"load_s": 0.8,
 						"first_call_s": 3.227
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 15366.761,
 						"dtype": "fp32",
@@ -56422,10 +55230,6 @@
 						"load_s": 0.78,
 						"first_call_s": 3.542
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 34648.165,
 						"dtype": "fp32",
@@ -56444,10 +55248,6 @@
 						"reserved": null,
 						"load_s": 0.85,
 						"first_call_s": 3.472
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 58515.908,
@@ -56478,10 +55278,6 @@
 						"reserved": null,
 						"load_s": 0.36,
 						"first_call_s": 0.121
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 137.615,
@@ -56535,10 +55331,6 @@
 						"load_s": 0.63,
 						"first_call_s": 0.104
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 142.695,
 						"dtype": "fp32",
@@ -56557,10 +55349,6 @@
 						"reserved": null,
 						"load_s": 0.2,
 						"first_call_s": 0.049
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 92.446,
@@ -56635,10 +55423,6 @@
 						"load_s": 0.36,
 						"first_call_s": 0.277
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 1238.923,
 						"dtype": "fp32",
@@ -56658,10 +55442,6 @@
 						"load_s": 1.47,
 						"first_call_s": 0.778
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 2934.761,
 						"dtype": "fp32",
@@ -56680,10 +55460,6 @@
 						"reserved": null,
 						"load_s": 0.23,
 						"first_call_s": 0.14
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 811.014,
@@ -56796,10 +55572,6 @@
 						"load_s": 3.21,
 						"first_call_s": 0.692
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 2202.482,
 						"dtype": "fp32",
@@ -56818,10 +55590,6 @@
 						"reserved": null,
 						"load_s": 5.97,
 						"first_call_s": 1.219
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 2716.03,
@@ -56869,10 +55637,6 @@
 						"load_s": 6.12,
 						"first_call_s": 1.655
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 4787.58,
 						"dtype": "fp32",
@@ -56891,10 +55655,6 @@
 						"reserved": null,
 						"load_s": 22.8,
 						"first_call_s": 2.77
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 12663.771,
@@ -57180,10 +55940,6 @@
 						"load_s": 1.65,
 						"first_call_s": 4.79
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 29443.396,
 						"dtype": "fp32",
@@ -57215,12 +55971,12 @@
 				"c-fast-foundationstereo": {
 					"task": "stereo",
 					"portable": {
-						"ms": 2678.461,
+						"ms": 2634.275,
 						"dtype": "fp16",
-						"alloc": 2934,
+						"alloc": 2207,
 						"reserved": null,
-						"load_s": 0.18,
-						"first_call_s": 5.367
+						"load_s": 0.24,
+						"first_call_s": 5.679
 					},
 					"cpu": {
 						"ms": 178284.641,
@@ -57268,16 +56024,12 @@
 				"cas-gwcnet-gc-sceneflow": {
 					"task": "stereo",
 					"portable": {
-						"ms": 3039.288,
+						"ms": 3018.356,
 						"dtype": "fp16",
-						"alloc": 7831,
+						"alloc": 4212,
 						"reserved": null,
-						"load_s": 0.21,
-						"first_call_s": 3.116
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 0.55,
+						"first_call_s": 3.099
 					},
 					"cpu": {
 						"ms": 127836.475,
@@ -57297,10 +56049,6 @@
 						"reserved": null,
 						"load_s": 0.15,
 						"first_call_s": 2.829
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 61263.063,
@@ -57341,12 +56089,12 @@
 				"defom-stereo-vitl-sceneflow": {
 					"task": "stereo",
 					"portable": {
-						"ms": 9588.643,
+						"ms": 7916.975,
 						"dtype": "fp16",
-						"alloc": 3274,
+						"alloc": 3644,
 						"reserved": null,
-						"load_s": 1.85,
-						"first_call_s": 9.879
+						"load_s": 1.19,
+						"first_call_s": 10.647
 					},
 					"cpu": {
 						"ms": 75468.775,
@@ -57367,10 +56115,6 @@
 						"load_s": 0.26,
 						"first_call_s": 1.744
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 68465.904,
 						"dtype": "fp32",
@@ -57389,10 +56133,6 @@
 						"reserved": null,
 						"load_s": 0.28,
 						"first_call_s": 1.745
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 78302.424,
@@ -57413,10 +56153,6 @@
 						"load_s": 0.21,
 						"first_call_s": 0.356
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 7246.456,
 						"dtype": "fp32",
@@ -57435,10 +56171,6 @@
 						"reserved": null,
 						"load_s": 0.32,
 						"first_call_s": 0.357
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 5329.98,
@@ -57459,10 +56191,6 @@
 						"load_s": 0.33,
 						"first_call_s": 0.359
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 5173.95,
 						"dtype": "fp32",
@@ -57481,10 +56209,6 @@
 						"reserved": null,
 						"load_s": 0.23,
 						"first_call_s": 0.432
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 5702.051,
@@ -57505,10 +56229,6 @@
 						"load_s": 0.37,
 						"first_call_s": 0.429
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 5190.671,
 						"dtype": "fp32",
@@ -57527,10 +56247,6 @@
 						"reserved": null,
 						"load_s": 0.22,
 						"first_call_s": 0.427
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 3116.661,
@@ -57551,10 +56267,6 @@
 						"load_s": 0.23,
 						"first_call_s": 0.426
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 3430.365,
 						"dtype": "fp32",
@@ -57574,10 +56286,6 @@
 						"load_s": 0.22,
 						"first_call_s": 0.354
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 5299.865,
 						"dtype": "fp32",
@@ -57590,16 +56298,12 @@
 				"fast-foundationstereo": {
 					"task": "stereo",
 					"portable": {
-						"ms": 2832.192,
+						"ms": 2510.259,
 						"dtype": "fp16",
-						"alloc": 3180,
+						"alloc": 2202,
 						"reserved": null,
-						"load_s": 0.22,
-						"first_call_s": 5.419
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
+						"load_s": 0.23,
+						"first_call_s": 5.55
 					},
 					"cpu": {
 						"ms": 256189.563,
@@ -57666,10 +56370,6 @@
 						"load_s": 0.69,
 						"first_call_s": 5.786
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"status": "failed",
 						"why": "over the 30 min worker budget while swapping (16 GB unified memory, CPU fp32)"
@@ -57684,10 +56384,6 @@
 						"reserved": null,
 						"load_s": 0.68,
 						"first_call_s": 5.909
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"status": "oom",
@@ -57757,10 +56453,6 @@
 						"load_s": 0.64,
 						"first_call_s": 2.137
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 233258.725,
 						"dtype": "fp32",
@@ -57768,52 +56460,6 @@
 						"reserved": null,
 						"load_s": 0.3,
 						"first_call_s": 255.798
-					}
-				},
-				"hitnet-eth3d": {
-					"task": "stereo",
-					"portable": {
-						"ms": 255.805,
-						"dtype": "fp16",
-						"alloc": 1158,
-						"reserved": null,
-						"load_s": 0.18,
-						"first_call_s": 0.371
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
-					"cpu": {
-						"ms": 1374.9,
-						"dtype": "fp32",
-						"alloc": 6413,
-						"reserved": null,
-						"load_s": 0.1,
-						"first_call_s": 1.66
-					}
-				},
-				"hitnet-middlebury-d400": {
-					"task": "stereo",
-					"portable": {
-						"ms": 624.237,
-						"dtype": "fp16",
-						"alloc": 1628,
-						"reserved": null,
-						"load_s": 0.21,
-						"first_call_s": 1.23
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
-					"cpu": {
-						"ms": 9103.754,
-						"dtype": "fp32",
-						"alloc": 10655,
-						"reserved": null,
-						"load_s": 0.13,
-						"first_call_s": 10.235
 					}
 				},
 				"igev-plusplus-eth3d": {
@@ -57961,10 +56607,6 @@
 						"load_s": 0.25,
 						"first_call_s": 3.329
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 38144.753,
 						"dtype": "fp32",
@@ -57983,10 +56625,6 @@
 						"reserved": null,
 						"load_s": 0.5,
 						"first_call_s": 3.335
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 41367.361,
@@ -58007,10 +56645,6 @@
 						"load_s": 0.23,
 						"first_call_s": 3.316
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 49352.861,
 						"dtype": "fp32",
@@ -58030,10 +56664,6 @@
 						"load_s": 0.5,
 						"first_call_s": 3.337
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 106311.554,
 						"dtype": "fp32",
@@ -58052,10 +56682,6 @@
 						"reserved": null,
 						"load_s": 0.51,
 						"first_call_s": 3.322
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 29175.437,
@@ -58133,10 +56759,6 @@
 						"load_s": 0.15,
 						"first_call_s": 1.108
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 1049.403,
 						"dtype": "fp32",
@@ -58194,10 +56816,6 @@
 						"load_s": 1.74,
 						"first_call_s": 9.392
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 119371.449,
 						"dtype": "fp32",
@@ -58216,10 +56834,6 @@
 						"reserved": null,
 						"load_s": 1.72,
 						"first_call_s": 10.028
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 73937.495,
@@ -58240,10 +56854,6 @@
 						"load_s": 1.72,
 						"first_call_s": 9.401
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 69099.939,
 						"dtype": "fp32",
@@ -58263,10 +56873,6 @@
 						"load_s": 0.56,
 						"first_call_s": 3.153
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 8513.059,
 						"dtype": "fp32",
@@ -58285,10 +56891,6 @@
 						"reserved": null,
 						"load_s": 0.18,
 						"first_call_s": 3.079
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 341681.312,
@@ -58454,10 +57056,6 @@
 						"reserved": null,
 						"load_s": 0.26,
 						"first_call_s": 2.928
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 7975.325,
@@ -58705,10 +57303,6 @@
 						"load_s": 0.6,
 						"first_call_s": 2.641
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 12200.146,
 						"dtype": "fp32",
@@ -58765,10 +57359,6 @@
 						"reserved": null,
 						"load_s": 0.14,
 						"first_call_s": 1.231
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 195486.758,
@@ -58849,10 +57439,6 @@
 						"load_s": 0.14,
 						"first_call_s": 1.013
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 187787.464,
 						"dtype": "fp32",
@@ -58902,10 +57488,6 @@
 						"load_s": 0.3,
 						"first_call_s": 2.907
 					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
-					},
 					"cpu": {
 						"ms": 23399.476,
 						"dtype": "fp32",
@@ -58924,10 +57506,6 @@
 						"reserved": null,
 						"load_s": 0.16,
 						"first_call_s": 2.984
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 23598.554,
@@ -58961,10 +57539,6 @@
 						"reserved": null,
 						"load_s": 1.56,
 						"first_call_s": 13.209
-					},
-					"kernels": {
-						"status": "unsupported",
-						"why": "the MLX port has no kernels mode (card mlx_dtypes)"
 					},
 					"cpu": {
 						"ms": 55015.437,
@@ -59003,12 +57577,12 @@
 				"totalsegmentator-total-3mm": {
 					"task": "volume",
 					"portable": {
-						"ms": 495.029,
+						"ms": 558.138,
 						"dtype": "fp16",
-						"alloc": 4254,
+						"alloc": 2661,
 						"reserved": null,
-						"load_s": 0.25,
-						"first_call_s": 2.259
+						"load_s": 0.38,
+						"first_call_s": 1.715
 					},
 					"cpu": {
 						"ms": 27015.69,
@@ -59017,6 +57591,44 @@
 						"reserved": null,
 						"load_s": 0.93,
 						"first_call_s": 26.014
+					}
+				},
+				"hitnet-eth3d": {
+					"task": "stereo",
+					"portable": {
+						"ms": 143.802,
+						"dtype": "fp16",
+						"alloc": 1216,
+						"reserved": null,
+						"load_s": 0.08,
+						"first_call_s": 0.265
+					},
+					"cpu": {
+						"ms": 1374.9,
+						"dtype": "fp32",
+						"alloc": 6413,
+						"reserved": null,
+						"load_s": 0.1,
+						"first_call_s": 1.66
+					}
+				},
+				"hitnet-middlebury-d400": {
+					"task": "stereo",
+					"portable": {
+						"ms": 407.478,
+						"dtype": "fp16",
+						"alloc": 1822,
+						"reserved": null,
+						"load_s": 0.12,
+						"first_call_s": 2.513
+					},
+					"cpu": {
+						"ms": 9103.754,
+						"dtype": "fp32",
+						"alloc": 10655,
+						"reserved": null,
+						"load_s": 0.13,
+						"first_call_s": 10.235
 					}
 				}
 			}
