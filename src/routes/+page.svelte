@@ -1,5 +1,7 @@
 <script lang="ts">
 	import { base } from '#lib/base.ts';
+	import { RELEASE } from '#lib/cards.ts';
+	import { WORKFLOWS } from '#lib/comfyui.ts';
 	import CopyCommand from '#lib/components/CopyCommand.svelte';
 	import SpeedChart from '#lib/components/SpeedChart.svelte';
 	import { data, LINKS, REFERENCE, SITE_URL, TASK_META, TASK_ORDER } from '#lib/site.ts';
@@ -30,6 +32,7 @@
 			.sort((a, b) => (b.speedup ?? 0) - (a.speedup ?? 0))
 			.slice(0, 3)
 			.map((m) => m.id);
+	import { CURRENT } from '#lib/version.ts';
 </script>
 
 <svelte:head>
@@ -44,7 +47,12 @@
 <section class="hero">
 	<div class="wrap grid">
 		<div class="copy">
-			<p class="eyebrow">Open source · Python · PyTorch</p>
+			<p class="eyebrow">
+				Open source · Python · PyTorch
+				{#if CURRENT !== 'next'}
+					· <a href="{LINKS.github}/releases/tag/v{RELEASE}">Release {RELEASE} ↗</a>
+				{/if}
+			</p>
 			<h1>Faster ports of {t.models} pretrained vision models from {t.families} model families</h1>
 			<p class="intro">
 				Load a stereo, depth, segmentation, detection or feature model by its id and get the original
@@ -55,6 +63,7 @@
 				<CopyCommand command="pip install fastforks" />
 				<div class="buttons">
 					<a class="button primary" href="{base}/models">Browse {t.models} models</a>
+					{#if WORKFLOWS.length}<a class="button" href="{base}/comfyui">ComfyUI workflows</a>{/if}
 					<a class="button" href={LINKS.github}>GitHub ↗</a>
 				</div>
 			</div>

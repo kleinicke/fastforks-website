@@ -4,6 +4,7 @@
 	import { afterNavigate, beforeNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import { LINKS, SITE_URL } from '#lib/site.ts';
+	import { WORKFLOWS } from '#lib/comfyui.ts';
 	import { CURRENT, LATEST, VERSION_OPTIONS, versionBase } from '#lib/version.ts';
 
 	let { children } = $props();
@@ -37,7 +38,9 @@
 			? 'models'
 			: ['/pipelines', '/sfm', '/stereo-geometry'].includes(path)
 				? 'pipelines'
-				: ['/', '/impressum', '/datenschutz'].includes(path)
+				: path === '/comfyui' || path === '/comfyui-nodes'
+					? 'comfyui'
+					: ['/', '/impressum', '/datenschutz'].includes(path)
 					? null
 					: 'docs'
 	);
@@ -75,6 +78,9 @@
 		<nav aria-label="Main">
 			<a href="{base}/models" aria-current={section === 'models' ? 'page' : undefined}>Models</a>
 			<a href="{base}/pipelines" aria-current={section === 'pipelines' ? 'page' : undefined}>Pipelines</a>
+			{#if WORKFLOWS.length}
+				<a href="{base}/comfyui" aria-current={section === 'comfyui' ? 'page' : undefined}>ComfyUI</a>
+			{/if}
 			<a href={LINKS.usage} aria-current={section === 'docs' ? 'page' : undefined}>Docs</a>
 			<a href={LINKS.github}>GitHub ↗</a>
 			{#if VERSION_OPTIONS.length > 1}

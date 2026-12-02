@@ -21,14 +21,22 @@ export default defineConfig({
 		})
 	],
 	fmt: {
-		ignorePatterns: ['build/**', 'dist/**', '.svelte-kit/**', 'src/lib/data/**', 'snapshots/**', 'pnpm-lock.yaml'],
+		ignorePatterns: [
+			'build/**',
+			'dist/**',
+			'.wrangler/**',
+			'.svelte-kit/**',
+			'src/lib/data/**',
+			'snapshots/**',
+			'pnpm-lock.yaml'
+		],
 		useTabs: true,
 		singleQuote: true,
 		trailingComma: 'none',
 		printWidth: 120
 	},
 	lint: {
-		ignorePatterns: ['build/**', 'dist/**', '.svelte-kit/**', 'snapshots/**'],
+		ignorePatterns: ['build/**', 'dist/**', '.wrangler/**', '.svelte-kit/**', 'snapshots/**'],
 		options: { typeAware: true, typeCheck: true }
 	}
 });

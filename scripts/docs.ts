@@ -6,7 +6,7 @@
 //                             page per `<a id="family">` section
 //   docs/devices/<slug>.md -> /devices/<slug>
 //   docs/{usage,benchmarks,export,...}.md -> /usage, /benchmarks, ... (PAGES)
-import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, normalize, resolve } from 'node:path';
 import { Marked, type Tokens } from 'marked';
 
@@ -19,7 +19,8 @@ export const PAGES: Record<string, string> = {
 	'docker.md': 'docker',
 	'stereo_geometry.md': 'stereo-geometry',
 	'sfm.md': 'sfm',
-	'OTHER_GPUS.md': 'other-gpus'
+	'OTHER_GPUS.md': 'other-gpus',
+	'comfyui.md': 'comfyui-nodes'
 };
 
 export type Doc = { kind: string; slug: string; title: string; description: string; task?: string; html: string };
@@ -206,6 +207,7 @@ export function renderDocs(repo: string, outDir: string) {
 		});
 	}
 	for (const [file, slug] of Object.entries(PAGES)) {
+		if (!existsSync(join(docs, file))) continue;
 		const md = readFileSync(join(docs, file), 'utf8');
 		const b = body(md);
 		write({ kind: 'pages', slug, title: title(md), description: describe(b), html: render(b, file) });

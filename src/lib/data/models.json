@@ -1,17 +1,17 @@
 {
 	"source": {
 		"repo": "https://github.com/kleinicke/fastforks",
-		"commit": "94d399146",
+		"commit": "80e4cefd4",
 		"reference_gpu": "RTX 5060 Ti 16 GB"
 	},
 	"totals": {
-		"models": 622,
-		"families": 217,
+		"models": 624,
+		"families": 219,
 		"tasks": 20,
-		"commercial": 549,
+		"commercial": 551,
 		"vs_original": {
-			"models": 509,
-			"median": 3.3,
+			"models": 527,
+			"median": 3.2,
 			"max": 67.2
 		}
 	},
@@ -3207,7 +3207,7 @@
 					"label": "Fastest",
 					"id": "zipdepth-base",
 					"doc": "/models/zipdepth",
-					"note": "3.0 ms"
+					"note": "2.7 ms"
 				},
 				{
 					"label": "Most accurate",
@@ -3225,7 +3225,7 @@
 					"label": "Fastest commercially usable",
 					"id": "zipdepth-base",
 					"doc": "/models/zipdepth",
-					"note": "3.0 ms"
+					"note": "2.7 ms"
 				},
 				{
 					"label": "Most accurate commercially usable",
@@ -3248,7 +3248,10 @@
 							"alloc": 98,
 							"reserved": 120
 						},
-						"kernels": null
+						"kernels": {
+							"alloc": 93,
+							"reserved": 114
+						}
 					},
 					"commercial": "yes",
 					"accuracy": "0.0765",
@@ -3257,11 +3260,11 @@
 					"original_size": "994x1482",
 					"original_note": null,
 					"portable_ms": 3,
-					"kernels_ms": null,
+					"kernels_ms": 2.7,
 					"speedup": null,
 					"speedup_vs": null,
 					"year": 2026,
-					"peak_mib": null,
+					"peak_mib": 93,
 					"compile": {
 						"ms": 1.6,
 						"fails": null,
@@ -3290,7 +3293,10 @@
 							"alloc": 98,
 							"reserved": 120
 						},
-						"kernels": null
+						"kernels": {
+							"alloc": 93,
+							"reserved": 114
+						}
 					},
 					"commercial": "yes",
 					"accuracy": "0.0761",
@@ -3299,11 +3305,11 @@
 					"original_size": "994x1482",
 					"original_note": null,
 					"portable_ms": 3,
-					"kernels_ms": null,
+					"kernels_ms": 2.7,
 					"speedup": null,
 					"speedup_vs": null,
 					"year": 2026,
-					"peak_mib": null,
+					"peak_mib": 93,
 					"compile": {
 						"ms": 1.63,
 						"fails": null,
@@ -4805,6 +4811,51 @@
 					}
 				},
 				{
+					"id": "sapiens2-normal-0.4b",
+					"doc": "/models/sapiens2_normal",
+					"family": "sapiens2_normal",
+					"mem": {
+						"original": {
+							"alloc": 3234,
+							"reserved": 4306
+						},
+						"portable": {
+							"alloc": 1432,
+							"reserved": 1900
+						},
+						"kernels": {
+							"alloc": 1422,
+							"reserved": 1560
+						}
+					},
+					"commercial": "unclear",
+					"accuracy": "35.74 / 33.20 / 14.37 / 47.99",
+					"accuracy_metric": "NYUv2 test normals, mean / median angle deg, % < 11.25 / < 30 deg",
+					"original_ms": 177.7,
+					"original_size": "2048x1536",
+					"original_note": null,
+					"portable_ms": 158.6,
+					"kernels_ms": 137,
+					"speedup": 1.3,
+					"speedup_vs": "original",
+					"year": 2026,
+					"peak_mib": 1422,
+					"compile": {
+						"ms": null,
+						"fails": "only tested for 1024x768",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": null,
+						"fails": "only tested for 1024x768",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					}
+				},
+				{
 					"id": "metric3d-vit-large",
 					"doc": "/models/metric3d",
 					"family": "metric3d",
@@ -5255,6 +5306,51 @@
 					}
 				},
 				{
+					"id": "sapiens2-normal-1b",
+					"doc": "/models/sapiens2_normal",
+					"family": "sapiens2_normal",
+					"mem": {
+						"original": {
+							"alloc": 9461,
+							"reserved": 9914
+						},
+						"portable": {
+							"alloc": 3504,
+							"reserved": 4156
+						},
+						"kernels": {
+							"alloc": 3494,
+							"reserved": 3626
+						}
+					},
+					"commercial": "unclear",
+					"accuracy": "40.73 / 39.46 / 9.94 / 37.81",
+					"accuracy_metric": "NYUv2 test normals, mean / median angle deg, % < 11.25 / < 30 deg",
+					"original_ms": 439.7,
+					"original_size": "2048x1536",
+					"original_note": null,
+					"portable_ms": 374.1,
+					"kernels_ms": 327,
+					"speedup": 1.3,
+					"speedup_vs": "original",
+					"year": 2026,
+					"peak_mib": 3494,
+					"compile": {
+						"ms": null,
+						"fails": "only tested for 1024x768",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": null,
+						"fails": "only tested for 1024x768",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					}
+				},
+				{
 					"id": "omni-dc",
 					"doc": "/models/omni_dc",
 					"family": "omni_dc",
@@ -5378,90 +5474,6 @@
 					"tensorrt": {
 						"ms": null,
 						"fails": "public API unavailable; only tested for 480x640",
-						"part": null,
-						"prep_s": null,
-						"input": null
-					}
-				},
-				{
-					"id": "sapiens2-normal-0.4b",
-					"doc": "/models/sapiens2_normal",
-					"family": "sapiens2_normal",
-					"mem": {
-						"original": {
-							"alloc": 3234,
-							"reserved": 4306
-						},
-						"portable": {
-							"alloc": 1432,
-							"reserved": 1900
-						},
-						"kernels": null
-					},
-					"commercial": "unclear",
-					"accuracy": "35.74 / 33.20 / 14.37 / 47.99",
-					"accuracy_metric": "NYUv2 test normals, mean / median angle deg, % < 11.25 / < 30 deg",
-					"original_ms": null,
-					"original_size": null,
-					"original_note": null,
-					"portable_ms": null,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
-					"year": 2026,
-					"peak_mib": null,
-					"compile": {
-						"ms": null,
-						"fails": "only tested for 1024x768",
-						"part": null,
-						"prep_s": null,
-						"input": null
-					},
-					"tensorrt": {
-						"ms": null,
-						"fails": "only tested for 1024x768",
-						"part": null,
-						"prep_s": null,
-						"input": null
-					}
-				},
-				{
-					"id": "sapiens2-normal-1b",
-					"doc": "/models/sapiens2_normal",
-					"family": "sapiens2_normal",
-					"mem": {
-						"original": {
-							"alloc": 9461,
-							"reserved": 9914
-						},
-						"portable": {
-							"alloc": 3504,
-							"reserved": 4156
-						},
-						"kernels": null
-					},
-					"commercial": "unclear",
-					"accuracy": "40.73 / 39.46 / 9.94 / 37.81",
-					"accuracy_metric": "NYUv2 test normals, mean / median angle deg, % < 11.25 / < 30 deg",
-					"original_ms": null,
-					"original_size": null,
-					"original_note": null,
-					"portable_ms": null,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
-					"year": 2026,
-					"peak_mib": null,
-					"compile": {
-						"ms": null,
-						"fails": "only tested for 1024x768",
-						"part": null,
-						"prep_s": null,
-						"input": null
-					},
-					"tensorrt": {
-						"ms": null,
-						"fails": "only tested for 1024x768",
 						"part": null,
 						"prep_s": null,
 						"input": null
@@ -11092,6 +11104,51 @@
 					}
 				},
 				{
+					"id": "sapiens2-seg-0.4b",
+					"doc": "/models/sapiens2",
+					"family": "sapiens2",
+					"mem": {
+						"original": {
+							"alloc": 2670,
+							"reserved": 3206
+						},
+						"portable": {
+							"alloc": 1082,
+							"reserved": 1264
+						},
+						"kernels": {
+							"alloc": 1045,
+							"reserved": 1200
+						}
+					},
+					"commercial": "unclear",
+					"accuracy": "60.75",
+					"accuracy_metric": "COCO val2017 persons, every 10th image, person IoU %",
+					"original_ms": 137,
+					"original_size": "2048x1536",
+					"original_note": null,
+					"portable_ms": 122.2,
+					"kernels_ms": 101.6,
+					"speedup": 1.3,
+					"speedup_vs": "original",
+					"year": 2026,
+					"peak_mib": 1045,
+					"compile": {
+						"ms": null,
+						"fails": "only tested for 1024x768",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": null,
+						"fails": "only tested for 1024x768",
+						"part": null,
+						"prep_s": null,
+						"input": null
+					}
+				},
+				{
 					"id": "oneformer-swinl-ade20k",
 					"doc": "/models/oneformer",
 					"family": "oneformer",
@@ -11182,48 +11239,6 @@
 					}
 				},
 				{
-					"id": "sapiens2-seg-0.4b",
-					"doc": "/models/sapiens2",
-					"family": "sapiens2",
-					"mem": {
-						"original": {
-							"alloc": 2670,
-							"reserved": 3206
-						},
-						"portable": {
-							"alloc": 1082,
-							"reserved": 1264
-						},
-						"kernels": null
-					},
-					"commercial": "unclear",
-					"accuracy": "60.75",
-					"accuracy_metric": "COCO val2017 persons, every 10th image, person IoU %",
-					"original_ms": null,
-					"original_size": null,
-					"original_note": null,
-					"portable_ms": null,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
-					"year": 2026,
-					"peak_mib": null,
-					"compile": {
-						"ms": null,
-						"fails": "only tested for 1024x768",
-						"part": null,
-						"prep_s": null,
-						"input": null
-					},
-					"tensorrt": {
-						"ms": null,
-						"fails": "only tested for 1024x768",
-						"part": null,
-						"prep_s": null,
-						"input": null
-					}
-				},
-				{
 					"id": "sapiens2-seg-1b",
 					"doc": "/models/sapiens2",
 					"family": "sapiens2",
@@ -11236,20 +11251,23 @@
 							"alloc": 3111,
 							"reserved": 3412
 						},
-						"kernels": null
+						"kernels": {
+							"alloc": 3075,
+							"reserved": 3206
+						}
 					},
 					"commercial": "unclear",
 					"accuracy": "64.87",
 					"accuracy_metric": "COCO val2017 persons, every 10th image, person IoU %",
-					"original_ms": null,
-					"original_size": null,
+					"original_ms": 395.8,
+					"original_size": "2048x1536",
 					"original_note": null,
-					"portable_ms": null,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
+					"portable_ms": 332.9,
+					"kernels_ms": 287,
+					"speedup": 1.4,
+					"speedup_vs": "original",
 					"year": 2026,
-					"peak_mib": null,
+					"peak_mib": 3075,
 					"compile": {
 						"ms": null,
 						"fails": "only tested for 1024x768",
@@ -15974,20 +15992,23 @@
 							"alloc": 6922,
 							"reserved": 8428
 						},
-						"kernels": null
+						"kernels": {
+							"alloc": 1425,
+							"reserved": 1558
+						}
 					},
 					"commercial": "yes",
 					"accuracy": "85.8 / 66.8 / 29.4 / 61.3",
 					"accuracy_metric": "2018 Data Science Bowl nuclei (134 stage1_train images), AP at IoU 0.5 / 0.75 / 0.9 / mean over 0.5-0.95 %",
-					"original_ms": null,
-					"original_size": null,
+					"original_ms": 5947.6,
+					"original_size": "2048x2048",
 					"original_note": null,
-					"portable_ms": null,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
+					"portable_ms": 3533.6,
+					"kernels_ms": 2127.4,
+					"speedup": 2.8,
+					"speedup_vs": "original",
 					"year": 2025,
-					"peak_mib": null,
+					"peak_mib": 1425,
 					"compile": {
 						"ms": null,
 						"fails": "only tested for 383x512",
@@ -18550,32 +18571,35 @@
 							"alloc": 1093,
 							"reserved": 1324
 						},
-						"kernels": null
+						"kernels": {
+							"alloc": 1029,
+							"reserved": 1160
+						}
 					},
 					"commercial": "unclear",
 					"accuracy": "80.3",
 					"accuracy_metric": "COCO val2017, every 10th image, GT person boxes, keypoint AP",
-					"original_ms": null,
-					"original_size": null,
+					"original_ms": 294.3,
+					"original_size": "335x500",
 					"original_note": null,
-					"portable_ms": null,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
+					"portable_ms": 127,
+					"kernels_ms": 106.5,
+					"speedup": 2.8,
+					"speedup_vs": "original",
 					"year": 2026,
-					"peak_mib": null,
+					"peak_mib": 1029,
 					"compile": {
-						"ms": null,
-						"fails": "only tested for 335x500",
+						"ms": 314,
+						"fails": null,
 						"part": null,
-						"prep_s": null,
+						"prep_s": 34.1,
 						"input": null
 					},
 					"tensorrt": {
-						"ms": null,
-						"fails": "only tested for 335x500",
-						"part": null,
-						"prep_s": null,
+						"ms": 197,
+						"fails": null,
+						"part": "network on person crops",
+						"prep_s": 65.3,
 						"input": null
 					}
 				},
@@ -18592,11 +18616,74 @@
 							"alloc": 3228,
 							"reserved": 3508
 						},
-						"kernels": null
+						"kernels": {
+							"alloc": 3123,
+							"reserved": 3206
+						}
 					},
 					"commercial": "unclear",
 					"accuracy": "81.0",
 					"accuracy_metric": "COCO val2017, every 10th image, GT person boxes, keypoint AP",
+					"original_ms": 556.2,
+					"original_size": "335x500",
+					"original_note": null,
+					"portable_ms": 349.8,
+					"kernels_ms": 301.9,
+					"speedup": 1.8,
+					"speedup_vs": "original",
+					"year": 2026,
+					"peak_mib": 3123,
+					"compile": {
+						"ms": 915,
+						"fails": null,
+						"part": null,
+						"prep_s": 50.2,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 565,
+						"fails": null,
+						"part": "network on person crops",
+						"prep_s": 128,
+						"input": null
+					}
+				},
+				{
+					"id": "gem-x-body",
+					"doc": "/models/gemx",
+					"family": "gemx",
+					"mem": {
+						"original": null,
+						"portable": null,
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": null,
+					"original_size": null,
+					"original_note": null,
+					"portable_ms": null,
+					"kernels_ms": null,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2025,
+					"peak_mib": null,
+					"compile": null,
+					"tensorrt": null
+				},
+				{
+					"id": "sam-3d-body-dinov3-h",
+					"doc": "/models/sam3dbody",
+					"family": "sam3dbody",
+					"mem": {
+						"original": null,
+						"portable": null,
+						"kernels": null
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
 					"original_ms": null,
 					"original_size": null,
 					"original_note": null,
@@ -18606,20 +18693,8 @@
 					"speedup_vs": null,
 					"year": 2026,
 					"peak_mib": null,
-					"compile": {
-						"ms": null,
-						"fails": "only tested for 335x500",
-						"part": null,
-						"prep_s": null,
-						"input": null
-					},
-					"tensorrt": {
-						"ms": null,
-						"fails": "only tested for 335x500",
-						"part": null,
-						"prep_s": null,
-						"input": null
-					}
+					"compile": null,
+					"tensorrt": null
 				}
 			]
 		},
@@ -20669,6 +20744,51 @@
 					}
 				},
 				{
+					"id": "vjepa2-vitl-fpc64-256",
+					"doc": "/models/vjepa2",
+					"family": "vjepa2",
+					"mem": {
+						"original": {
+							"alloc": 1410,
+							"reserved": 1428
+						},
+						"portable": {
+							"alloc": 717,
+							"reserved": 746
+						},
+						"kernels": {
+							"alloc": 617,
+							"reserved": 626
+						}
+					},
+					"commercial": "yes",
+					"accuracy": "33.34",
+					"accuracy_metric": "ImageNet-1k val, kNN top-1 % (k = 20, 10000 labelled / 5000 test images)",
+					"original_ms": 64.6,
+					"original_size": "224x224",
+					"original_note": null,
+					"portable_ms": 9.6,
+					"kernels_ms": 5.1,
+					"speedup": 12.6,
+					"speedup_vs": "original",
+					"year": 2025,
+					"peak_mib": 617,
+					"compile": {
+						"ms": 4.83,
+						"fails": null,
+						"part": null,
+						"prep_s": 12.1,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 2.98,
+						"fails": null,
+						"part": null,
+						"prep_s": 37.1,
+						"input": null
+					}
+				},
+				{
 					"id": "c-radio-v4-h",
 					"doc": "/models/c_radio",
 					"family": "c_radio",
@@ -20939,48 +21059,6 @@
 					}
 				},
 				{
-					"id": "vjepa2-vitl-fpc64-256",
-					"doc": "/models/vjepa2",
-					"family": "vjepa2",
-					"mem": {
-						"original": {
-							"alloc": 1410,
-							"reserved": 1428
-						},
-						"portable": {
-							"alloc": 717,
-							"reserved": 746
-						},
-						"kernels": null
-					},
-					"commercial": "yes",
-					"accuracy": "33.34",
-					"accuracy_metric": "ImageNet-1k val, kNN top-1 % (k = 20, 10000 labelled / 5000 test images)",
-					"original_ms": 64.6,
-					"original_size": "224x224",
-					"original_note": null,
-					"portable_ms": 9.6,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
-					"year": 2025,
-					"peak_mib": null,
-					"compile": {
-						"ms": 4.83,
-						"fails": null,
-						"part": null,
-						"prep_s": 12.1,
-						"input": null
-					},
-					"tensorrt": {
-						"ms": 2.98,
-						"fails": null,
-						"part": null,
-						"prep_s": 37.1,
-						"input": null
-					}
-				},
-				{
 					"id": "c-radio-v3-g",
 					"doc": "/models/c_radio",
 					"family": "c_radio",
@@ -21218,7 +21296,10 @@
 							"alloc": 2081,
 							"reserved": 2228
 						},
-						"kernels": null
+						"kernels": {
+							"alloc": 1969,
+							"reserved": 1988
+						}
 					},
 					"commercial": "yes",
 					"accuracy": "45.40",
@@ -21227,11 +21308,11 @@
 					"original_size": "224x224",
 					"original_note": null,
 					"portable_ms": 15.2,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
+					"kernels_ms": 14.2,
+					"speedup": 7.3,
+					"speedup_vs": "original",
 					"year": 2025,
-					"peak_mib": null,
+					"peak_mib": 1969,
 					"compile": {
 						"ms": 13.7,
 						"fails": null,
@@ -21417,7 +21498,10 @@
 							"alloc": 73,
 							"reserved": 100
 						},
-						"kernels": null
+						"kernels": {
+							"alloc": 73,
+							"reserved": 102
+						}
 					},
 					"commercial": "no",
 					"accuracy": "64.58 / 69.64",
@@ -21426,11 +21510,11 @@
 					"original_size": "480x640",
 					"original_note": null,
 					"portable_ms": 3.9,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
+					"kernels_ms": 3.4,
+					"speedup": 2.6,
+					"speedup_vs": "original",
 					"year": 2025,
-					"peak_mib": null,
+					"peak_mib": 73,
 					"compile": {
 						"ms": 2.05,
 						"fails": null,
@@ -21459,7 +21543,10 @@
 							"alloc": 182,
 							"reserved": 210
 						},
-						"kernels": null
+						"kernels": {
+							"alloc": 183,
+							"reserved": 232
+						}
 					},
 					"commercial": "no",
 					"accuracy": "69.28 / 75.78",
@@ -21468,11 +21555,11 @@
 					"original_size": "480x640",
 					"original_note": null,
 					"portable_ms": 4.1,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
+					"kernels_ms": 3.4,
+					"speedup": 2.6,
+					"speedup_vs": "original",
 					"year": 2025,
-					"peak_mib": null,
+					"peak_mib": 183,
 					"compile": {
 						"ms": 2.22,
 						"fails": null,
@@ -21485,6 +21572,141 @@
 						"fails": null,
 						"part": null,
 						"prep_s": 15.1,
+						"input": null
+					}
+				},
+				{
+					"id": "clip-b32-openai-text",
+					"doc": "/models/image_text",
+					"family": "image_text",
+					"mem": {
+						"original": {
+							"alloc": 329,
+							"reserved": 398
+						},
+						"portable": {
+							"alloc": 340,
+							"reserved": 352
+						},
+						"kernels": {
+							"alloc": 331,
+							"reserved": 350
+						}
+					},
+					"commercial": "yes",
+					"accuracy": "68.70 / 89.90 / 48.18 / 76.36",
+					"accuracy_metric": "COCO val2017 captions, every 5th image (1000 images, 5 captions each), recall@1 / @5 % image to text / text to image",
+					"original_ms": 6.3,
+					"original_size": "480x640",
+					"original_note": null,
+					"portable_ms": 5.7,
+					"kernels_ms": 3.5,
+					"speedup": 1.8,
+					"speedup_vs": "original",
+					"year": 2021,
+					"peak_mib": 331,
+					"compile": {
+						"ms": 3.27,
+						"fails": null,
+						"part": null,
+						"prep_s": 8.64,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 0.814,
+						"fails": null,
+						"part": null,
+						"prep_s": 19.4,
+						"input": null
+					}
+				},
+				{
+					"id": "clip-b16-openai-text",
+					"doc": "/models/image_text",
+					"family": "image_text",
+					"mem": {
+						"original": {
+							"alloc": 330,
+							"reserved": 380
+						},
+						"portable": {
+							"alloc": 336,
+							"reserved": 354
+						},
+						"kernels": {
+							"alloc": 328,
+							"reserved": 350
+						}
+					},
+					"commercial": "yes",
+					"accuracy": "70.30 / 90.00 / 49.74 / 78.70",
+					"accuracy_metric": "COCO val2017 captions, every 5th image (1000 images, 5 captions each), recall@1 / @5 % image to text / text to image",
+					"original_ms": 5.1,
+					"original_size": "480x640",
+					"original_note": null,
+					"portable_ms": 4.3,
+					"kernels_ms": 3.5,
+					"speedup": 1.4,
+					"speedup_vs": "original",
+					"year": 2021,
+					"peak_mib": 328,
+					"compile": {
+						"ms": 3.07,
+						"fails": null,
+						"part": null,
+						"prep_s": 8.72,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 1.1,
+						"fails": null,
+						"part": null,
+						"prep_s": 19.8,
+						"input": null
+					}
+				},
+				{
+					"id": "siglip2-b16-256-text",
+					"doc": "/models/image_text",
+					"family": "image_text",
+					"mem": {
+						"original": {
+							"alloc": 767,
+							"reserved": 1164
+						},
+						"portable": {
+							"alloc": 774,
+							"reserved": 794
+						},
+						"kernels": {
+							"alloc": 758,
+							"reserved": 786
+						}
+					},
+					"commercial": "yes",
+					"accuracy": "83.80 / 96.20 / 70.10 / 89.78",
+					"accuracy_metric": "COCO val2017 captions, every 5th image (1000 images, 5 captions each), recall@1 / @5 % image to text / text to image",
+					"original_ms": 5.5,
+					"original_size": "480x640",
+					"original_note": null,
+					"portable_ms": 5,
+					"kernels_ms": 4.2,
+					"speedup": 1.3,
+					"speedup_vs": "original",
+					"year": 2025,
+					"peak_mib": 758,
+					"compile": {
+						"ms": 3.23,
+						"fails": null,
+						"part": null,
+						"prep_s": 8.6,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 1.15,
+						"fails": null,
+						"part": null,
+						"prep_s": 41.8,
 						"input": null
 					}
 				},
@@ -21534,132 +21756,6 @@
 					}
 				},
 				{
-					"id": "clip-b16-openai-text",
-					"doc": "/models/image_text",
-					"family": "image_text",
-					"mem": {
-						"original": {
-							"alloc": 330,
-							"reserved": 380
-						},
-						"portable": {
-							"alloc": 336,
-							"reserved": 354
-						},
-						"kernels": null
-					},
-					"commercial": "yes",
-					"accuracy": "70.30 / 90.00 / 49.74 / 78.70",
-					"accuracy_metric": "COCO val2017 captions, every 5th image (1000 images, 5 captions each), recall@1 / @5 % image to text / text to image",
-					"original_ms": 5.1,
-					"original_size": "480x640",
-					"original_note": null,
-					"portable_ms": 4.3,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
-					"year": 2021,
-					"peak_mib": null,
-					"compile": {
-						"ms": 3.07,
-						"fails": null,
-						"part": null,
-						"prep_s": 8.72,
-						"input": null
-					},
-					"tensorrt": {
-						"ms": 1.1,
-						"fails": null,
-						"part": null,
-						"prep_s": 19.8,
-						"input": null
-					}
-				},
-				{
-					"id": "siglip2-b16-256-text",
-					"doc": "/models/image_text",
-					"family": "image_text",
-					"mem": {
-						"original": {
-							"alloc": 767,
-							"reserved": 1164
-						},
-						"portable": {
-							"alloc": 774,
-							"reserved": 794
-						},
-						"kernels": null
-					},
-					"commercial": "yes",
-					"accuracy": "83.80 / 96.20 / 70.10 / 89.78",
-					"accuracy_metric": "COCO val2017 captions, every 5th image (1000 images, 5 captions each), recall@1 / @5 % image to text / text to image",
-					"original_ms": 5.5,
-					"original_size": "480x640",
-					"original_note": null,
-					"portable_ms": 5,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
-					"year": 2025,
-					"peak_mib": null,
-					"compile": {
-						"ms": 3.23,
-						"fails": null,
-						"part": null,
-						"prep_s": 8.6,
-						"input": null
-					},
-					"tensorrt": {
-						"ms": 1.15,
-						"fails": null,
-						"part": null,
-						"prep_s": 41.8,
-						"input": null
-					}
-				},
-				{
-					"id": "clip-b32-openai-text",
-					"doc": "/models/image_text",
-					"family": "image_text",
-					"mem": {
-						"original": {
-							"alloc": 329,
-							"reserved": 398
-						},
-						"portable": {
-							"alloc": 340,
-							"reserved": 352
-						},
-						"kernels": null
-					},
-					"commercial": "yes",
-					"accuracy": "68.70 / 89.90 / 48.18 / 76.36",
-					"accuracy_metric": "COCO val2017 captions, every 5th image (1000 images, 5 captions each), recall@1 / @5 % image to text / text to image",
-					"original_ms": 6.3,
-					"original_size": "480x640",
-					"original_note": null,
-					"portable_ms": 5.7,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
-					"year": 2021,
-					"peak_mib": null,
-					"compile": {
-						"ms": 3.27,
-						"fails": null,
-						"part": null,
-						"prep_s": 8.64,
-						"input": null
-					},
-					"tensorrt": {
-						"ms": 0.814,
-						"fails": null,
-						"part": null,
-						"prep_s": 19.4,
-						"input": null
-					}
-				},
-				{
 					"id": "lvface-b",
 					"doc": "/models/lvface",
 					"family": "lvface",
@@ -21672,7 +21768,10 @@
 							"alloc": 254,
 							"reserved": 276
 						},
-						"kernels": null
+						"kernels": {
+							"alloc": 255,
+							"reserved": 278
+						}
 					},
 					"commercial": "no",
 					"accuracy": "78.20 / 84.92",
@@ -21681,11 +21780,11 @@
 					"original_size": "480x640",
 					"original_note": null,
 					"portable_ms": 6.5,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
+					"kernels_ms": 5.9,
+					"speedup": 2.9,
+					"speedup_vs": "original",
 					"year": 2025,
-					"peak_mib": null,
+					"peak_mib": 255,
 					"compile": {
 						"ms": 3.79,
 						"fails": null,
@@ -21714,7 +21813,10 @@
 							"alloc": 526,
 							"reserved": 546
 						},
-						"kernels": null
+						"kernels": {
+							"alloc": 527,
+							"reserved": 546
+						}
 					},
 					"commercial": "no",
 					"accuracy": "78.58 / 84.82",
@@ -21723,11 +21825,11 @@
 					"original_size": "480x640",
 					"original_note": null,
 					"portable_ms": 6.9,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
+					"kernels_ms": 6.5,
+					"speedup": 2.7,
+					"speedup_vs": "original",
 					"year": 2025,
-					"peak_mib": null,
+					"peak_mib": 527,
 					"compile": {
 						"ms": 4.28,
 						"fails": null,
@@ -21756,7 +21858,10 @@
 							"alloc": 869,
 							"reserved": 894
 						},
-						"kernels": null
+						"kernels": {
+							"alloc": 858,
+							"reserved": 886
+						}
 					},
 					"commercial": "yes",
 					"accuracy": "73.20 / 91.60 / 53.10 / 79.52",
@@ -21765,11 +21870,11 @@
 					"original_size": "480x640",
 					"original_note": null,
 					"portable_ms": 7.9,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
+					"kernels_ms": 6.8,
+					"speedup": 1.3,
+					"speedup_vs": "original",
 					"year": 2021,
-					"peak_mib": null,
+					"peak_mib": 858,
 					"compile": {
 						"ms": 6.42,
 						"fails": null,
@@ -21798,7 +21903,10 @@
 							"alloc": 1725,
 							"reserved": 1740
 						},
-						"kernels": null
+						"kernels": {
+							"alloc": 1724,
+							"reserved": 1748
+						}
 					},
 					"commercial": "yes",
 					"accuracy": "83.70 / 96.20 / 70.28 / 89.90",
@@ -21807,11 +21915,11 @@
 					"original_size": "480x640",
 					"original_note": null,
 					"portable_ms": 8.3,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
+					"kernels_ms": 7.1,
+					"speedup": 1.3,
+					"speedup_vs": "original",
 					"year": 2025,
-					"peak_mib": null,
+					"peak_mib": 1724,
 					"compile": {
 						"ms": 5.31,
 						"fails": null,
@@ -22097,6 +22205,51 @@
 					}
 				},
 				{
+					"id": "triposr",
+					"doc": "/models/triposr",
+					"family": "triposr",
+					"mem": {
+						"original": {
+							"alloc": 2557,
+							"reserved": 3230
+						},
+						"portable": {
+							"alloc": 1656,
+							"reserved": 1906
+						},
+						"kernels": {
+							"alloc": 1025,
+							"reserved": 1046
+						}
+					},
+					"commercial": "yes",
+					"accuracy": null,
+					"accuracy_metric": null,
+					"original_ms": 1628.1,
+					"original_size": "512x512",
+					"original_note": null,
+					"portable_ms": 358.1,
+					"kernels_ms": 112,
+					"speedup": null,
+					"speedup_vs": null,
+					"year": 2024,
+					"peak_mib": 1025,
+					"compile": {
+						"ms": 279,
+						"fails": null,
+						"part": null,
+						"prep_s": 46.9,
+						"input": null
+					},
+					"tensorrt": {
+						"ms": 43.1,
+						"fails": null,
+						"part": null,
+						"prep_s": 74.5,
+						"input": null
+					}
+				},
+				{
 					"id": "mvsplat-re10k",
 					"doc": "/models/mvsplat",
 					"family": "mvsplat",
@@ -22177,48 +22330,6 @@
 						"fails": "public API unavailable; only tested for 256x448",
 						"part": null,
 						"prep_s": null,
-						"input": null
-					}
-				},
-				{
-					"id": "triposr",
-					"doc": "/models/triposr",
-					"family": "triposr",
-					"mem": {
-						"original": {
-							"alloc": 2557,
-							"reserved": 3230
-						},
-						"portable": {
-							"alloc": 1656,
-							"reserved": 1906
-						},
-						"kernels": null
-					},
-					"commercial": "yes",
-					"accuracy": null,
-					"accuracy_metric": null,
-					"original_ms": 1628.1,
-					"original_size": "512x512",
-					"original_note": null,
-					"portable_ms": 358.1,
-					"kernels_ms": null,
-					"speedup": null,
-					"speedup_vs": null,
-					"year": 2024,
-					"peak_mib": null,
-					"compile": {
-						"ms": 279,
-						"fails": null,
-						"part": null,
-						"prep_s": 46.9,
-						"input": null
-					},
-					"tensorrt": {
-						"ms": 43.1,
-						"fails": null,
-						"part": null,
-						"prep_s": 74.5,
 						"input": null
 					}
 				},
@@ -28417,8 +28528,8 @@
 			"page": "/devices/apple-m1-pro-16gb",
 			"measured": {
 				"from": "2026-11-06",
-				"to": "2026-11-28",
-				"rows": 2280
+				"to": "2026-12-02",
+				"rows": 2287
 			},
 			"memory_kind": "process-footprint",
 			"tasks": [
@@ -39451,6 +39562,29 @@
 						"first_call_s": 0.126
 					}
 				},
+				"gem-x-body": {
+					"task": "pose",
+					"portable": {
+						"ms": 1988.869,
+						"dtype": "fp16",
+						"alloc": 4546,
+						"reserved": null,
+						"load_s": 8.63,
+						"first_call_s": 3.488
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the card has no kernels mode"
+					},
+					"original": {
+						"ms": 2228.79,
+						"dtype": "fp32",
+						"alloc": 7256,
+						"reserved": null,
+						"load_s": 11.34,
+						"first_call_s": 5.693
+					}
+				},
 				"hrnet-w32": {
 					"task": "pose",
 					"original": {
@@ -40595,6 +40729,21 @@
 						"reserved": null,
 						"load_s": 0.7,
 						"first_call_s": 3.835
+					}
+				},
+				"sam-3d-body-dinov3-h": {
+					"task": "pose",
+					"portable": {
+						"ms": 23717.882,
+						"dtype": "fp16",
+						"alloc": 6078,
+						"reserved": null,
+						"load_s": 6.01,
+						"first_call_s": 24.391
+					},
+					"kernels": {
+						"status": "unsupported",
+						"why": "the card has no kernels mode"
 					}
 				},
 				"vitpose-base": {
@@ -45810,8 +45959,8 @@
 			"page": "/devices/apple-m1-pro-mlx-16gb",
 			"measured": {
 				"from": "2026-11-19",
-				"to": "2026-12-01",
-				"rows": 723
+				"to": "2026-12-02",
+				"rows": 725
 			},
 			"memory_kind": "process-footprint",
 			"tasks": [
@@ -45844,12 +45993,12 @@
 				"anycalib-pinhole": {
 					"task": "calibration",
 					"portable": {
-						"ms": 291.294,
+						"ms": 206.841,
 						"dtype": "fp16",
-						"alloc": 1084,
+						"alloc": 1132,
 						"reserved": null,
-						"load_s": 0.9,
-						"first_call_s": 0.351
+						"load_s": 0.86,
+						"first_call_s": 0.295
 					},
 					"cpu": {
 						"ms": 660.007,
@@ -45863,12 +46012,12 @@
 				"geocalib-pinhole": {
 					"task": "calibration",
 					"portable": {
-						"ms": 286.054,
+						"ms": 199.781,
 						"dtype": "fp16",
-						"alloc": 770,
+						"alloc": 670,
 						"reserved": null,
-						"load_s": 0.17,
-						"first_call_s": 0.32
+						"load_s": 0.2,
+						"first_call_s": 0.254
 					},
 					"cpu": {
 						"ms": 2935.738,
@@ -53531,6 +53680,17 @@
 						"first_call_s": 0.126
 					}
 				},
+				"gem-x-body": {
+					"task": "pose",
+					"portable": {
+						"ms": 1915.423,
+						"dtype": "fp16",
+						"alloc": 3185,
+						"reserved": null,
+						"load_s": 3.57,
+						"first_call_s": 1.966
+					}
+				},
 				"hrnet-w32": {
 					"task": "pose",
 					"portable": {
@@ -54175,6 +54335,17 @@
 						"reserved": null,
 						"load_s": 0.7,
 						"first_call_s": 3.835
+					}
+				},
+				"sam-3d-body-dinov3-h": {
+					"task": "pose",
+					"portable": {
+						"ms": 21890.723,
+						"dtype": "fp16",
+						"alloc": 5898,
+						"reserved": null,
+						"load_s": 13.49,
+						"first_call_s": 22.049
 					}
 				},
 				"sapiens2-pose-0.4b": {
@@ -55971,12 +56142,12 @@
 				"c-fast-foundationstereo": {
 					"task": "stereo",
 					"portable": {
-						"ms": 2634.275,
+						"ms": 2503.129,
 						"dtype": "fp16",
-						"alloc": 2207,
+						"alloc": 2190,
 						"reserved": null,
-						"load_s": 0.24,
-						"first_call_s": 5.679
+						"load_s": 0.14,
+						"first_call_s": 5.299
 					},
 					"cpu": {
 						"ms": 178284.641,
@@ -56024,12 +56195,12 @@
 				"cas-gwcnet-gc-sceneflow": {
 					"task": "stereo",
 					"portable": {
-						"ms": 3018.356,
+						"ms": 2611.432,
 						"dtype": "fp16",
-						"alloc": 4212,
+						"alloc": 5401,
 						"reserved": null,
-						"load_s": 0.55,
-						"first_call_s": 3.099
+						"load_s": 0.14,
+						"first_call_s": 2.835
 					},
 					"cpu": {
 						"ms": 127836.475,
@@ -56462,6 +56633,44 @@
 						"first_call_s": 255.798
 					}
 				},
+				"hitnet-eth3d": {
+					"task": "stereo",
+					"portable": {
+						"ms": 143.802,
+						"dtype": "fp16",
+						"alloc": 1216,
+						"reserved": null,
+						"load_s": 0.08,
+						"first_call_s": 0.265
+					},
+					"cpu": {
+						"ms": 1374.9,
+						"dtype": "fp32",
+						"alloc": 6413,
+						"reserved": null,
+						"load_s": 0.1,
+						"first_call_s": 1.66
+					}
+				},
+				"hitnet-middlebury-d400": {
+					"task": "stereo",
+					"portable": {
+						"ms": 407.478,
+						"dtype": "fp16",
+						"alloc": 1822,
+						"reserved": null,
+						"load_s": 0.12,
+						"first_call_s": 2.513
+					},
+					"cpu": {
+						"ms": 9103.754,
+						"dtype": "fp32",
+						"alloc": 10655,
+						"reserved": null,
+						"load_s": 0.13,
+						"first_call_s": 10.235
+					}
+				},
 				"igev-plusplus-eth3d": {
 					"task": "stereo",
 					"portable": {
@@ -56885,12 +57094,12 @@
 				"psmnet-sceneflow": {
 					"task": "stereo",
 					"portable": {
-						"ms": 2110.714,
+						"ms": 1889.362,
 						"dtype": "fp16",
-						"alloc": 2602,
+						"alloc": 3735,
 						"reserved": null,
-						"load_s": 0.18,
-						"first_call_s": 3.079
+						"load_s": 0.11,
+						"first_call_s": 1.987
 					},
 					"cpu": {
 						"ms": 341681.312,
@@ -57591,44 +57800,6 @@
 						"reserved": null,
 						"load_s": 0.93,
 						"first_call_s": 26.014
-					}
-				},
-				"hitnet-eth3d": {
-					"task": "stereo",
-					"portable": {
-						"ms": 143.802,
-						"dtype": "fp16",
-						"alloc": 1216,
-						"reserved": null,
-						"load_s": 0.08,
-						"first_call_s": 0.265
-					},
-					"cpu": {
-						"ms": 1374.9,
-						"dtype": "fp32",
-						"alloc": 6413,
-						"reserved": null,
-						"load_s": 0.1,
-						"first_call_s": 1.66
-					}
-				},
-				"hitnet-middlebury-d400": {
-					"task": "stereo",
-					"portable": {
-						"ms": 407.478,
-						"dtype": "fp16",
-						"alloc": 1822,
-						"reserved": null,
-						"load_s": 0.12,
-						"first_call_s": 2.513
-					},
-					"cpu": {
-						"ms": 9103.754,
-						"dtype": "fp32",
-						"alloc": 10655,
-						"reserved": null,
-						"load_s": 0.13,
-						"first_call_s": 10.235
 					}
 				},
 				"marigold-v2-depth": {
@@ -99052,6 +99223,15 @@
 				"imagenet-1k"
 			]
 		},
+		"gem-x-body@1": {
+			"task": "pose",
+			"tier": "experimental",
+			"code": "Apache-2.0",
+			"weights": "LicenseRef-NVIDIA-Open-Model-License AND LicenseRef-DINOv3-License AND Apache-2.0",
+			"training": [
+				"unstated"
+			]
+		},
 		"hrnet-w32@1": {
 			"task": "pose",
 			"tier": "stable",
@@ -99552,6 +99732,15 @@
 				"posetrack18",
 				"coco",
 				"imagenet-1k"
+			]
+		},
+		"sam-3d-body-dinov3-h@1": {
+			"task": "pose",
+			"tier": "experimental",
+			"code": "LicenseRef-SAM-License",
+			"weights": "LicenseRef-SAM-License",
+			"training": [
+				"unstated"
 			]
 		},
 		"sapiens2-pose-0.4b@1": {

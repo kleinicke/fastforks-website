@@ -9,6 +9,7 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { syncComfyui } from './comfyui.ts';
 import { renderDocs, type ModeRow } from './docs.ts';
 
 const repo = resolve(process.env.FASTFORKS_REPO ?? '../fastforks');
@@ -25,6 +26,7 @@ mkdirSync(dataDir, { recursive: true });
 const out = resolve(dataDir, 'models.json');
 // Docs pages rendered for the site (src/lib/data/docs/), plus each variant's per-backend time and memory.
 const docs = renderDocs(repo, resolve(dataDir, 'docs'));
+syncComfyui(repo, dataDir);
 // Model cards (/models/<family>): structured per-family data from tools/site_data.py (card, licences, weights files,
 // every measured speed / quality / device row). The site renders it; nothing is computed here.
 const cardsDir = resolve(dataDir, 'cards');
