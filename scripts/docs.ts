@@ -78,6 +78,36 @@ function variantModes(md: string): Record<string, ModeRow[]> {
 	return out;
 }
 
+/** The site offers only the `fastforks` ComfyUI pack: docs/comfyui.md without its commercial-only variant. */
+function onePack(md: string): string {
+	const out = md
+		.replace(
+			/^(?:Two )?ComfyUI node packs over ([\s\S]*?)They add no models of their\s+own/m,
+			'A ComfyUI node pack over $1It adds no models of its own'
+		)
+		.replace(', the default)', ')')
+		.replace(/^- \*\*fastforks-commercial\*\*.*\n(?: {2}.*\n)*/m, '')
+		.replace(
+			/Each pack's README \(([^,]+),[^)]*\) lists its nodes and\s+models/,
+			"The pack's README ($1) lists its nodes and models"
+		)
+		.replace(' (or `fastforks-commercial`)', '')
+		.replace(/\s+For the commercial-only pack link[\s\S]*?`fastforks-core\[[^\]]*\][^`]*`\./, '')
+		.replace(/both packs'\s+requirements/, "the pack's requirements")
+		.replaceAll('not in fastforks-commercial; ', '')
+		.replace(
+			/^Both packs name a node[\s\S]*?(?=\n\n)/m,
+			'Node classes are named `Fastforks<Name>` (shown as "Depth (fastforks)"). Warp, Volume post-processing, Register point clouds, Hand-eye calibration and Bundle adjustment take no model.'
+		)
+		.replace(/^\*\*fastforks-commercial\*\* lists only[\s\S]*?\n\n/m, '')
+		.replace('Installing a pack does not', 'Installing the pack does not')
+		.replace(/(not cleared for commercial use), in both packs\./, '$1.')
+		.replace(/\s+and a model both\s+packs\s+have,/, ',');
+	const left = out.match(/.*(fastforks-commercial|comfyui-commercial|commercial-only pack|both\s+packs).*/i);
+	if (left) throw new Error(`docs/comfyui.md still mentions the commercial pack: ${left[0]}`);
+	return out;
+}
+
 export function renderDocs(repo: string, outDir: string) {
 	const docs = resolve(repo, 'docs');
 	const taskFiles = readdirSync(join(docs, 'models')).filter((f) => f.endsWith('.md'));
@@ -208,7 +238,8 @@ export function renderDocs(repo: string, outDir: string) {
 	}
 	for (const [file, slug] of Object.entries(PAGES)) {
 		if (!existsSync(join(docs, file))) continue;
-		const md = readFileSync(join(docs, file), 'utf8');
+		const source = readFileSync(join(docs, file), 'utf8');
+		const md = file === 'comfyui.md' ? onePack(source) : source;
 		const b = body(md);
 		write({ kind: 'pages', slug, title: title(md), description: describe(b), html: render(b, file) });
 	}

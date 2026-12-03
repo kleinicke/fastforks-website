@@ -335,7 +335,12 @@ for (const line of md) {
 					input: string;
 					modes: Record<
 						string,
-						{ ms?: number | null; peak_alloc_mb?: number | null; peak_reserved_mb?: number | null }
+						{
+							ms?: number | null;
+							peak_alloc_mb?: number | null;
+							peak_reserved_mb?: number | null;
+							comparison_scope?: string;
+						}
 					>;
 				}[];
 			} | null;
@@ -367,6 +372,25 @@ for (const line of md) {
 			filled.push(m.id);
 		}
 	if (filled.length) console.log(`${filled.length} original times taken from the cards: ${filled.join(', ')}`);
+
+	// The docs give no ratio against the original where the two were timed on different input images of the same size.
+	// The site shows it anyway, but not where the timings start or end at different points (comparison_scope).
+	let shown = 0;
+	for (const t of tasks)
+		for (const m of t.models) {
+			if (m.speedup_vs === 'original' || m.original_ms === null || m.kernels_ms === null) continue;
+			const v = variants.get(m.id) ?? [...variants.values()].find((x) => x.id.split('.')[0] === m.id);
+			const row = v?.speed?.inputs.find((i) => i.input === (m.original_size ?? t.input));
+			const scopes = Object.entries(row?.modes ?? {})
+				.filter(([k]) => k === 'kernels' || k.startsWith('original'))
+				.map(([, r]) => r.comparison_scope)
+				.filter(Boolean);
+			if (new Set(scopes).size > 1) continue;
+			m.speedup = Math.round((m.original_ms / m.kernels_ms) * 10) / 10;
+			m.speedup_vs = 'original';
+			shown++;
+		}
+	console.log(`${shown} speed-ups against an original timed on another input image`);
 }
 
 // Accuracy of the other tasks: the overview has a column only for depth and stereo, the model pages have every

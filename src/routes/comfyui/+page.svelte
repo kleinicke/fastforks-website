@@ -61,8 +61,7 @@
 			<a href={pack}>The pack on GitHub ↗</a>
 		</p>
 		<p class="note">
-			Some models are for non-commercial use only; their dropdown entries are tagged <code>[non-commercial]</code>. The
-			<code>fastforks-commercial</code> pack has only models cleared for commercial use.
+			Some models are for non-commercial use only; their dropdown entries are tagged <code>[non-commercial]</code>.
 		</p>
 
 		<nav class="jump" aria-label="Categories">
