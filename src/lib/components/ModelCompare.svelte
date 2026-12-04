@@ -4,11 +4,12 @@
 	import benchmarks from '#data/benchmarks.json';
 	import { fmt, METRIC_LABEL, UPCOMING } from '#lib/cards.ts';
 	import EmptyRows from '#lib/components/EmptyRows.svelte';
+	import { stickyHead } from '#lib/sticky-head.ts';
 	import { data, fmtMs, modelHref, licenceOf, REFERENCE, shortName, timings } from '#lib/site.ts';
 
 	type Metric = { key: string; format: string; optional: boolean; lower: boolean };
 	type Dataset = { id: string; title: string; noun: string; overlap: string | null; metrics: Metric[]; count: number };
-	type Result = { mode: 'kernels' | 'portable'; metrics: Record<string, number> };
+	type Result = { mode: 'kernels' | 'portable' | 'portable32'; metrics: Record<string, number> };
 	type Bench = { datasets: Dataset[]; results: Record<string, Record<string, Result>> };
 
 	let {
@@ -138,7 +139,7 @@
 	const columns = $derived(3 + datasets.reduce((n, d) => n + d.metrics.length, 0));
 </script>
 
-<div class="table">
+<div class="table" use:stickyHead>
 	<table>
 		<thead>
 			<tr class="groups">
@@ -193,7 +194,7 @@
 								>{fmt(m.format, v)}{#if v !== undefined && i === 0 && tunedOn.get(d.id)?.has(r.id)}<sup
 										class="tuned"
 										title="Trained on this benchmark's dataset (its training split or the same images): not zero-shot">*</sup
-									>{/if}{#if v !== undefined && res.mode === 'portable' && i === 0}<small>portable</small>{/if}</td
+									>{/if}{#if v !== undefined && res.mode !== 'kernels' && i === 0}<small>{res.mode === 'portable32' ? 'portable fp32' : 'portable'}</small>{/if}</td
 							>
 						{/each}
 					{/each}
@@ -205,8 +206,8 @@
 	</table>
 </div>
 <p class="note">
-	Each model's own benchmark results, as the golden checks measured them with the kernels (<small>portable</small> where
-	the model has no kernels), next to its kernels time and peak memory allocated by PyTorch on the {REFERENCE.name}. Time and memory are at the
+	Each model's own benchmark results, as the golden checks measured them with the kernels (<small>portable</small> or
+	<small>portable fp32</small> where there is no kernels result), next to its kernels time and peak memory allocated by PyTorch on the {REFERENCE.name}. Time and memory are at the
 	task's standard input ({input || 'see the task'}), one image at a time; the benchmarks run at their own image sizes, so
 	memory there can be higher or lower. Rows start sorted best first by the first benchmark, and a click on a metric sorts best first (hover it for whether lower or higher is better); the best of the shown rows is bold; – means not evaluated on that
 	benchmark. * this model was trained on that benchmark's dataset (its training split or the same images), so its

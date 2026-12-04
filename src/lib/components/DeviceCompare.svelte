@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { UPCOMING } from '#lib/cards.ts';
 	import EmptyRows from '#lib/components/EmptyRows.svelte';
+	import { stickyHead } from '#lib/sticky-head.ts';
 	import { data, DEVICES, fmtMs, modelHref, licenceOf, REFERENCE, shortName, TASK_META, timings, type Device, type Timing } from '#lib/site.ts';
 
 	type Key = 'rank' | 'id' | 'task' | 'mem' | `dev:${string}`;
@@ -115,7 +116,7 @@ let relative = $state(false);
 		d.backend === 'mlx'
 			? `${d.name.replace(/^Apple /, '').replace(/ \d+ GB.*$/, '')} MLX`
 			: d.name.replace(/^(Apple |NVIDIA )/, '').replace(/ \d+ GB.*$/, '').replace(/-SXM4.*$/, '');
-	const cols = 4 + DEVICES.length;
+	const cols = 3 + DEVICES.length;
 
 	/** Bars of one model on every device: portable and kernels, on one scale. */
 	function bars(cells: { slug: string; t: Timing | undefined }[]) {
@@ -164,11 +165,12 @@ let relative = $state(false);
 <span class="count" aria-live="polite">{rows.length} models measured on at least {MIN_DEVICES} of {DEVICES.length} devices</span>
 </div>
 
-<div class="table">
+<div class="table" use:stickyHead>
 	<table>
 <thead>
 			<tr class="groups">
-				<th scope="colgroup" colspan="4"></th>
+				<th scope="colgroup"></th>
+				<th scope="colgroup" colspan="2"></th>
 				<th scope="colgroup" colspan={DEVICES.length} class="grp">
 					{relative ? `Time as a multiple of the ${shortName(REFERENCE)} (below 1× = faster)` : 'Time per call (ms), kernels (portable where none)'}
 				</th>
@@ -181,7 +183,6 @@ let relative = $state(false);
 						</button>
 					</th>
 				{/snippet}
-				<th scope="col" class="exp"><span class="sr-only">Details</span></th>
 				{@render sortable('id', 'Model', false)}
 {@render sortable('task', 'Task', false)}
 				{@render sortable('mem', 'Memory (MiB)', true)}
@@ -192,15 +193,20 @@ let relative = $state(false);
 			{#each rows as r (r.key)}
 				{@const isOpen = open.has(r.key)}
 				<tr class:open={isOpen} class:upcoming={UPCOMING.has(r.id)}>
-					<td class="exp">
-						<button
-							type="button"
-							aria-expanded={isOpen}
-							aria-label={`${isOpen ? 'Hide' : 'Show'} ${r.id} on every device`}
-							onclick={() => toggle(r.key)}>{isOpen ? '−' : '+'}</button
-						>
-					</td>
-					<th scope="row"><a href={modelHref(r.doc, r.id)}><code>{r.id}</code></a>{#if UPCOMING.has(r.id)}<span class="soon">upcoming</span>{/if}</th>
+					<th scope="row">
+						<div class="cell">
+							<button
+								type="button"
+								aria-expanded={isOpen}
+								aria-label={`${isOpen ? 'Hide' : 'Show'} ${r.id} on every device`}
+								onclick={() => toggle(r.key)}>{isOpen ? '−' : '+'}</button
+							>
+							<span
+								><a href={modelHref(r.doc, r.id)}><code>{r.id}</code></a>{#if UPCOMING.has(r.id)}<span class="soon">upcoming</span
+									>{/if}</span
+							>
+						</div>
+					</th>
 <td class="task">{TASK_META[r.task].name}</td>
 					<td class="num">{r.mem ?? '–'}</td>
 					{#each r.cells as c, i (c.slug)}
@@ -270,19 +276,23 @@ let relative = $state(false);
 		background: color-mix(in srgb, var(--accent) 28%, var(--surface));
 		font-weight: 700;
 	}
-	td.exp,
-	td.exp,
-	th.exp {
-		width: 1.8rem;
-		max-width: 1.8rem;
-		padding: 0.35rem 0 0.35rem 0.4rem;
+	/* The + sits in the name cell, so the one sticky first column holds both. */
+	.cell {
+		display: flex;
+		align-items: flex-start;
+		gap: 0.6rem;
+	}
+	.cell a {
+		overflow-wrap: anywhere;
 	}
 	/* The model name: wide enough for the full id, which wraps at its hyphens. */
 	tbody th[scope='row'] {
-		width: 13rem;
-		min-width: 13rem;
+		width: 15rem;
+		min-width: 15rem;
 	}
-	td.exp button {
+	.cell button {
+		flex: none;
+		margin-top: -0.2rem;
 		width: 1.6rem;
 		height: 1.6rem;
 		border: 1px solid var(--line);
@@ -292,7 +302,7 @@ let relative = $state(false);
 		font: 600 0.9rem/1 var(--mono);
 		cursor: pointer;
 	}
-	td.exp button:hover {
+	.cell button:hover {
 		border-color: var(--strong-line);
 	}
 	tr.detail td {

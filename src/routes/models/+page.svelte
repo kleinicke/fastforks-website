@@ -799,9 +799,11 @@
 		top: var(--grp-h);
 	}
 	/* The sticky name and task columns stay on top of the scrolled columns, as in the table. */
-	.head :global(.hclone thead th:first-child),
 	.head :global(.hclone thead th:nth-child(2)) {
 		z-index: 3;
+	}
+	.head :global(.hclone thead th:first-child) {
+		z-index: 4;
 	}
 	.head :global(table) {
 		width: 100%;
