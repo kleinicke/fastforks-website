@@ -5,7 +5,7 @@ generated from the fastforks tag `v0.2.0`. Every number comes from that tag's ow
 
 `v0.3.0/` was generated from the fastforks tag `v0.3.0` (commit 16fc3ecd) the same way, with no patch needed.
 
-`src/lib/data/` (the site's `/next`) is synced from the fastforks development branch, since 0.4.0 `dev/v0.4.1`.
+`src/lib/data/` (the site's `/next`) is synced from the fastforks development branch, `dev/v0.4.2` since `dev/v0.4.1` was frozen.
 
 `v0.4.0/` was generated from the fastforks tag `v0.4.0` (commit 6b6dff63) the same way. It is the first one with
 `comfyui/` (the example workflows).
