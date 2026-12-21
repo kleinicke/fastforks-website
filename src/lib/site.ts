@@ -199,7 +199,7 @@ export const TASK_ORDER = [
 	'edges',
 	'vision_language',
 	'volume'
-];
+].filter((id) => data.tasks.some((t) => t.id === id)); // an older release's data lacks the newer tasks
 
 export { data };
 
