@@ -122,7 +122,8 @@ const TASK_IDS: Record<string, string> = {
 	Interpolation: 'interpolation',
 	Edges: 'edges',
 	Volume: 'volume',
-	Restoration: 'restoration'
+	Restoration: 'restoration',
+	'Vision language': 'vision_language'
 };
 
 type Row = {
@@ -582,13 +583,22 @@ function timesOf(slug: string, rows: SurveyRow[]): Times {
 	}
 }
 
-// `hidden = true`: measured and kept in the repo, but not published (the docs give it no page either).
+// `hidden = true`: measured and kept in the repo, but not published (the docs give it no page either). The site still
+// shows these hidden ones: the reference card under Windows is what most ComfyUI users run (its page is generated
+// from the rows, the repo's docs have none).
+const SHOW_HIDDEN = new Set(['rtx-5060-ti-windows-16gb']);
+// Apple silicon is one chip with several backends: `chip` groups them (the name without its "(MLX, fp16)").
+const chipOf = (name: string) => name.replace(/\s*\(.*\)\s*$/, '');
 const devices = Object.entries(toml)
-	.filter(([, d]) => d.hidden !== true)
+	.filter(
+		([slug, d]) =>
+			d.hidden !== true || (SHOW_HIDDEN.has(slug) && existsSync(resolve(repo, `docs/data/speed/${slug}.jsonl`)))
+	)
 	.map(([slug, d]) => {
 		const base = {
 			slug,
 			name: String(d.name),
+			chip: chipOf(String(d.name)),
 			backend: String(d.backend),
 			memory: String(d.memory),
 			details: String(d.details ?? ''),

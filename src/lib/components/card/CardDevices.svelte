@@ -7,7 +7,7 @@
 
 	// NVIDIA first (it has the reference device), then Apple silicon; each vendor with the systems it runs on.
 	const groups = $derived(
-		VENDORS.map((v) => ({ v, devices: devices.filter((d) => (v.backends as readonly string[]).includes(d.backend)) })).filter(
+		VENDORS.map((v) => ({ v, devices: devices.filter((d) => v.has(d)) })).filter(
 			(g) => g.devices.length
 		)
 	);
@@ -42,7 +42,7 @@
 							{#if i === 0}
 								<th scope="rowgroup" rowspan={d.rows.length}>
 									<a href="{base}/devices/{d.slug}">{d.name}</a>
-									<small>{d.backend.toUpperCase()}, torch {d.torch}, {d.date}</small>
+									<small>{d.backend.toUpperCase()}{d.backend === 'mlx' ? '' : `, torch ${d.torch}`}, {d.date}</small>
 								</th>
 							{/if}
 							<td>{MODE[r.mode] ?? r.mode}</td>

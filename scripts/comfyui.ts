@@ -16,8 +16,22 @@ export type Workflow = {
 	needs: string;
 	/** Carries a branch of another node pack for comparison. */
 	compares: boolean;
+	/** The fastforks node types it uses, without the "Fastforks" prefix, in graph order. */
+	nodes: string[];
+	/** The model each fastforks node is set to (its first widget), as written; the page links the ones it knows. */
+	models: string[];
 };
 
+type RawNode = {
+	id: number;
+	type: string;
+	pos?: number[] | Record<string, number>;
+	widgets_values?: unknown[];
+};
+type Raw = { nodes: RawNode[] };
+
+const xy = (v: RawNode['pos'], dx: number, dy: number): [number, number] =>
+	Array.isArray(v) ? [v[0] ?? dx, v[1] ?? dy] : v ? [v['0'] ?? dx, v['1'] ?? dy] : [dx, dy];
 const plain = (s: string) => s.replace(/\*\*|`/g, '').trim();
 const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
@@ -48,9 +62,10 @@ export function syncComfyui(repo: string, dataDir: string) {
 		if (!m || !existsSync(join(src, image))) throw new Error(`unexpected example workflow ${f}`);
 		const title = titles[`${m[1]}-${m[2]}`];
 		if (!title) throw new Error(`${f} is missing in the table of docs/comfyui.md`);
-		const graph = JSON.parse(readFileSync(join(src, f), 'utf8')) as {
-			nodes: { type: string; widgets_values?: unknown[] }[];
-		};
+		const graph = JSON.parse(readFileSync(join(src, f), 'utf8')) as Raw;
+		const ff = [...graph.nodes]
+			.filter((n) => n.type.startsWith('Fastforks'))
+			.sort((a, b) => xy(a.pos, 0, 0)[1] - xy(b.pos, 0, 0)[1] || xy(a.pos, 0, 0)[0] - xy(b.pos, 0, 0)[0]);
 		const paragraphs = graph.nodes
 			.filter((n) => n.type === 'Note' || n.type === 'MarkdownNote')
 			.flatMap((n) => ((n.widgets_values?.[0] ?? '') as string).split(/\n\s*\n/))
@@ -68,7 +83,16 @@ export function syncComfyui(repo: string, dataDir: string) {
 					.replace(/\s+/g, ' ')
 			),
 			needs: needs ? plain(needs.replace(/^\*\*Needs[^*]*\*\*/, '')) : '',
-			compares: paragraphs.some((p) => p.startsWith('**Orange group'))
+			compares: paragraphs.some((p) => p.startsWith('**Orange group')),
+			nodes: [...new Set(ff.map((n) => n.type.slice('Fastforks'.length)))],
+			models: [
+				...new Set(
+					ff
+						.map((n) => n.widgets_values?.[0])
+						.filter((v): v is string => typeof v === 'string' && /^[\w.+-]+( \[non-commercial\])?$/.test(v))
+						.map((v) => v.replace(/ \[non-commercial\]$/, ''))
+				)
+			]
 		});
 		for (const name of [f, image]) copyFileSync(join(src, name), join(out, 'files', name));
 	}

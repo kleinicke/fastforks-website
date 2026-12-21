@@ -20,6 +20,9 @@
 		timings,
 		VENDORS,
 		vendorOf,
+		chipName,
+		coverage,
+		deviceSub,
 		type Extra,
 		type Timing
 	} from '#lib/site.ts';
@@ -329,14 +332,14 @@
 				<div class="filter">
 					<span class="lab" id="lab-device">Device</span>
 					<div class="vendors" role="group" aria-labelledby="lab-device">
-						{#each VENDORS as v (v.id)}
+						{#each VENDORS.filter((v) => DEVICES.some((d) => v.has(d))) as v (v.id)}
 							<div class="vendor">
 								<p class="vname">{v.name} <span>runs on {v.os}</span></p>
 								<div class="devices">
 									{#each DEVICES.filter((d) => vendorOf(d) === v) as d (d.slug)}
 										<button type="button" aria-pressed={deviceSlug === d.slug} onclick={() => setDevice(d.slug)}>
-											<b>{shortName(d)}</b>
-											<span>{d.memory}{d.reference ? ' · reference' : ''}</span>
+											<b>{chipName(d)}</b>
+											<span>{deviceSub(d)}{d.reference ? ' · reference' : ''}{coverage(d) !== null ? ` · ${coverage(d)} models` : ''}</span>
 										</button>
 									{/each}
 								</div>

@@ -5,3 +5,4 @@ build
 .netlify
 dist
 .wrangler
+.release-site

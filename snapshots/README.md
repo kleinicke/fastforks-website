@@ -5,12 +5,16 @@ generated from the fastforks tag `v0.2.0`. Every number comes from that tag's ow
 
 `v0.3.0/` was generated from the fastforks tag `v0.3.0` (commit 16fc3ecd) the same way, with no patch needed.
 
-`src/lib/data/` (the site's `/next`) is synced from the fastforks development branch, `dev/v0.4.2` since `dev/v0.4.1` was frozen.
+`src/lib/data/` (the site's `/next`) is synced from the fastforks development branch, `dev/v0.5.1` since 0.5.0 was released.
 
 `v0.4.0/` was generated from the fastforks tag `v0.4.0` (commit 6b6dff63) the same way. It is the first one with
 `comfyui/` (the example workflows).
 
 `v0.4.1/` was generated from the fastforks tag `v0.4.1` (commit 6ba6b8e5) the same way.
+
+`v0.5.0/` was generated from the fastforks tag `v0.5.0` (commit 6fc6a3153) the same way, with no patch needed.
+
+`site-ref` names the site commit the releases are built from (see `scripts/build-versions.ts`).
 
 `v0.2.1/` was generated from the branch `origin/dev/v0.2.1` (commit a9816f40) before the tag existed: regenerate it
 against the tag once `v0.2.1` is released (same command with `/tmp/ff-v0.2.1` checked out at the tag; the branch's own

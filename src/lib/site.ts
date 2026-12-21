@@ -153,6 +153,13 @@ export const TASK_META: Record<string, { name: string; pkg: string; call: string
 		result: 'restored / upscaled image',
 		about: 'Repairs or upscales an image: super-resolution, face restoration, inpainting.'
 	},
+	vision_language: {
+		name: 'Vision language',
+		pkg: 'vision_language',
+		call: "model(image, prompt='<CAPTION>')",
+		result: 'generated text and a task-keyed answer (caption, OCR text, boxes)',
+		about: 'Answers a task prompt about an image: describes it, reads its text or locates objects named in the prompt.'
+	},
 	edges: {
 		name: 'Edges and lines',
 		pkg: 'edges',
@@ -190,6 +197,7 @@ export const TASK_ORDER = [
 	'interpolation',
 	'restoration',
 	'edges',
+	'vision_language',
 	'volume'
 ];
 
@@ -221,6 +229,8 @@ type Cell =
 export type Device = {
 	slug: string;
 	name: string;
+	/** The chip without the backend (Apple: the MPS and MLX entries share it). Missing in snapshots before 0.4.2. */
+	chip?: string;
 	backend: string;
 	memory: string;
 	details: string;
@@ -238,11 +248,35 @@ export type Device = {
 export const DEVICES = data.devices as Device[];
 
 /** Who makes the device and where fastforks runs on it (a new vendor, e.g. AMD, is one more entry). */
+const isJetson = (d: { slug: string }) => d.slug.startsWith('jetson-');
 export const VENDORS = [
-	{ id: 'nvidia', name: 'NVIDIA', os: 'Linux and Windows', backends: ['cuda'] },
-	{ id: 'apple', name: 'Apple silicon', os: 'macOS', backends: ['mps', 'mlx'] }
+	{
+		id: 'nvidia',
+		name: 'NVIDIA GPUs',
+		os: 'Linux and Windows',
+		has: (d: DeviceLike) => d.backend === 'cuda' && !isJetson(d)
+	},
+	{ id: 'jetson', name: 'NVIDIA Jetson', os: 'JetPack (Linux on Arm)', has: (d: DeviceLike) => isJetson(d) },
+	{
+		id: 'apple',
+		name: 'Apple silicon',
+		os: 'macOS',
+		has: (d: DeviceLike) => d.backend === 'mps' || d.backend === 'mlx'
+	}
 ] as const;
-export const vendorOf = (d: Device) => VENDORS.find((v) => (v.backends as readonly string[]).includes(d.backend));
+type DeviceLike = { slug: string; backend: string };
+export const vendorOf = (d: DeviceLike) => VENDORS.find((v) => v.has(d));
+/** How a device's button reads under its vendor: Apple names the backend (one chip, two backends), NVIDIA the OS where it is not Linux. */
+export const deviceSub = (d: Device) => {
+	const extra =
+		d.backend === 'mlx' ? 'MLX, fp16' : d.backend === 'mps' ? 'MPS' : /windows/.test(d.slug) ? 'Windows' : '';
+	return [d.memory, extra].filter(Boolean).join(' · ');
+};
+/** How many models a device has times for (the reference: every timed model of the overview). */
+export const coverage = (d: Device) =>
+	d.times
+		? Object.values(d.times).filter((t) => [t.kernels, t.portable].some((c) => c && !('status' in c))).length
+		: null;
 export const REFERENCE = DEVICES.find((d) => d.reference)!;
 
 /** Peak MiB of one run; reserved is null where only a process footprint exists (Apple). */
@@ -356,6 +390,8 @@ export function timings(device: Device, task: Task): Timing[] {
 
 /** A device's name without the vendor prefix, for narrow column headers. */
 export const shortName = (d: Device) => d.name.replace(/^NVIDIA /, '');
+/** The picker's label: the chip alone, its backend or OS goes in `deviceSub`. */
+export const chipName = (d: Device) => (d.chip ?? d.name).replace(/^NVIDIA /, '').replace(/, Windows$/, '');
 
 // What each CUDA / Metal kernel library is, in plain words (shown on the model page; the names are internal).
 export const KERNEL_LIBS: Record<string, string> = {
