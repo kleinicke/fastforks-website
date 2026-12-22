@@ -1,17 +1,18 @@
 <script lang="ts">
 	import { base } from '#lib/base.ts';
 	import { RELEASE } from '#lib/cards.ts';
-	import { COMMIT, GROUPS, WORKFLOWS } from '#lib/comfyui.ts';
+	import { GROUPS, WORKFLOWS } from '#lib/comfyui.ts';
 	import CopyCommand from '#lib/components/CopyCommand.svelte';
 	import { data, DEVICES, LINKS, modelHref, REFERENCE, shortName, type Model } from '#lib/site.ts';
-	import { CURRENT } from '#lib/version.ts';
+	import { CURRENT, LATEST } from '#lib/version.ts';
 
 	const title = 'ComfyUI workflows · fastforks';
 	const description = `Fast vision nodes for ComfyUI and ${WORKFLOWS.length} example workflows: depth, segmentation, background removal, upscaling, video, stereo, 3D and more.`;
-	// /next shows the development branch: not in the registry, so pin the commit its data was read from
+	// Install instructions name releases only: /next (the development state) points at the latest release.
 	const dev = CURRENT === 'next';
-	const pack = `${LINKS.github}/tree/${dev ? COMMIT : `v${RELEASE}`}/integrations/comfyui`;
-	const clone = dev ? `git clone ${LINKS.github} && git -C fastforks checkout ${COMMIT}` : `git clone ${LINKS.github}`;
+	const tag = dev ? (LATEST ?? `v${RELEASE}`) : `v${RELEASE}`;
+	const pack = `${LINKS.github}/tree/${tag}/integrations/comfyui`;
+	const clone = `git clone --branch ${tag} ${LINKS.github}`;
 
 	// The models a workflow is set to, as the model table has them (other widget values, e.g. file names, drop out).
 	const MODELS = new Map<string, Model>(data.tasks.flatMap((t) => t.models.map((m) => [m.id, m] as const)));
@@ -68,36 +69,23 @@
 		<div class="setup">
 			<div>
 				<h2 id="install">Install</h2>
-				{#if !dev}
-					<p>
-						In ComfyUI Manager, search for <code>fastforks</code> and install it (<a href="https://registry.comfy.org/nodes/fastforks">the pack on the Comfy
-						registry ↗</a>). Or with the Comfy CLI:
-					</p>
-					<div class="commands">
-						<CopyCommand command="comfy node install fastforks" />
-					</div>
-				{:else}
-					<p>
-						The <a href="https://registry.comfy.org/nodes/fastforks">Comfy registry ↗</a> has releases only. For this development state, clone outside <code>custom_nodes</code>, link
-						the pack in and use ComfyUI's Python:
-					</p>
-				{/if}
-				{#snippet git()}
+				<p>
+					In ComfyUI Manager, search for <code>fastforks</code> and install it (<a
+						href="https://registry.comfy.org/nodes/fastforks">the pack on the Comfy registry ↗</a
+					>). Or with the Comfy CLI:
+				</p>
+				<div class="commands">
+					<CopyCommand command="comfy node install fastforks" />
+				</div>
+				<details class="git">
+					<summary>Install from git instead</summary>
+					<p>Clone the {tag} release outside <code>custom_nodes</code>, link the pack in and use ComfyUI's Python:</p>
 					<div class="commands">
 						<CopyCommand command={clone} />
 						<CopyCommand command={'ln -s "$PWD/fastforks/integrations/comfyui" ComfyUI/custom_nodes/comfyui-fastforks'} />
 						<CopyCommand command="pip install -r ComfyUI/custom_nodes/comfyui-fastforks/requirements.txt" />
 					</div>
-				{/snippet}
-				{#if dev}
-					{@render git()}
-				{:else}
-					<details class="git">
-						<summary>Install from git instead</summary>
-						<p>Clone outside <code>custom_nodes</code>, link the pack in and use ComfyUI's Python:</p>
-						{@render git()}
-					</details>
-				{/if}
+				</details>
 				<p>
 					Restart ComfyUI: the workflows show up in its template browser, or drag a downloaded one into the window. They
 					load their images from ComfyUI's <code>input</code> folder, which ships only <code>example.png</code>; put your own
