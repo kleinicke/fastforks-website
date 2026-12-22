@@ -284,7 +284,8 @@ for (const line of md) {
 		if (cell === '–') return null;
 		if (cell.startsWith('fails: ')) return { ms: null, fails: cell.slice(7), part: null, prep_s: null, input };
 		// "planned for 0.2.1": the mode is gated in this release, there is no time (the version number is not one).
-		if (cell.startsWith('planned')) return { ms: null, fails: cell, part: null, prep_s: null, input };
+		if (cell.startsWith('planned') || cell.startsWith('public API unavailable'))
+			return { ms: null, fails: cell, part: null, prep_s: null, input };
 		// Text without a time ("public API unavailable", "OOM"): shown as the status it is, not as a missing number.
 		if (num(cell) === null) return { ms: null, fails: cell, part: null, prep_s: null, input };
 		return { ms: num(cell), fails: null, part: cell.match(/\(([^)]+) only\)/)?.[1] ?? null, prep_s: num(prep), input };
@@ -298,11 +299,23 @@ for (const line of md) {
 	// time was measured instead: "only tested for <input>", after the failure if there is one. The other size is not shown
 	// as a number, since it is not comparable.
 	const noted = new Set<string>();
+	// A card restriction shows as "public API unavailable"; the model pages give its reason ("- Public TensorRT export
+	// is unavailable for `a`, `b` (reason)."). The cell gets the reason's first sentence.
+	const why = new Map<string, string>();
+	for (const f of readdirSync(resolve(repo, 'docs/models')).filter((f) => f.endsWith('.md')))
+		for (const line of readFileSync(resolve(repo, 'docs/models', f), 'utf8').split('\n')) {
+			const r = line.match(/^- Public (?:ONNX \/ )?TensorRT export is unavailable for (.+?) \((.+)\)\.$/);
+			if (!r) continue;
+			const first = r[2].split(/(?<=[a-zA-Z0-9)"])\. /)[0];
+			for (const id of r[1].matchAll(/`([^`]+)`/g)) why.set(id[1], first);
+		}
+	const reasoned = (cell: string, id: string) =>
+		cell === 'public API unavailable' && why.has(id) ? `${cell}: ${why.get(id)}` : cell;
 	for (const c of rowsOf) {
 		const m = modelOf(c);
 		if (m && c[iIn] === (m.original_size ?? taskInput.get(m.id))) {
 			m.compile = extra(c[iC], c[iCs], null);
-			m.tensorrt = extra(c[iT], c[iTs], null);
+			m.tensorrt = extra(reasoned(c[iT], m.id), c[iTs], null);
 		}
 	}
 	for (const c of rowsOf) {

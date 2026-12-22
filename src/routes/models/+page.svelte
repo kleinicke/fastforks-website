@@ -439,7 +439,7 @@
 					</thead>
 					<tbody>
 						{#snippet ext(x: Extra, what: string)}
-							{#if !x}–{:else if x.ms === null}{#if x.fails?.startsWith('planned')}planned<span class="sub why">{x.fails.slice(8)}</span>{:else if x.fails?.startsWith('only tested')}only tested<span class="sub why">{x.fails.slice(12)}</span>{:else}{failLabel(x.fails)}<span class="sub why">{x.fails}</span>{/if}{:else}{fmtMs(
+							{#if !x}–{:else if x.ms === null}{#if x.fails?.startsWith('planned')}planned<span class="sub why" title={x.fails}>{x.fails.slice(8)}</span>{:else if x.fails?.startsWith('only tested')}only tested<span class="sub why" title={x.fails}>{x.fails.slice(12)}</span>{:else}{failLabel(x.fails)}<span class="sub why" title={x.fails}>{x.fails?.replace(/^public API unavailable: /, '')}</span>{/if}{:else}{fmtMs(
 									x.ms
 								)}{#if x.input}<span class="sub">({x.input})</span>{/if}<span class="sub">+ {prep(x.prep_s)} {what}</span>{#if x.part}<span class="sub">{x.part} only</span>{/if}{/if}
 						{/snippet}
@@ -639,6 +639,14 @@
 	}
 	.head :global(.ext .sub:not(.why)) {
 		white-space: nowrap;
+	}
+	/* A failure reason can be a sentence: three lines in the cell, the whole of it on hover. */
+	.head :global(.ext .why) {
+		display: -webkit-box;
+		-webkit-box-orient: vertical;
+		-webkit-line-clamp: 3;
+		line-clamp: 3;
+		overflow: hidden;
 	}
 	@media (max-width: 640px) {
 		.head :global(.filter) {
