@@ -65,10 +65,84 @@
 				>
 			</p>
 		{/if}
-		<p class="actions">
-			<a class="button primary" href="#install">Install</a>
-			<a class="button" href="{base}/comfyui-nodes">Node reference</a>
-		</p>
+		<div class="setup">
+			<div>
+				<h2 id="install">Install</h2>
+				{#if !dev}
+					<p>
+						In ComfyUI Manager, search for <code>fastforks</code> and install it (<a href="https://registry.comfy.org/nodes/fastforks">the pack on the Comfy
+						registry ↗</a>). Or with the Comfy CLI:
+					</p>
+					<div class="commands">
+						<CopyCommand command="comfy node install fastforks" />
+					</div>
+				{:else}
+					<p>
+						The <a href="https://registry.comfy.org/nodes/fastforks">Comfy registry ↗</a> has releases only. For this development state, clone outside <code>custom_nodes</code>, link
+						the pack in and use ComfyUI's Python:
+					</p>
+				{/if}
+				{#snippet git()}
+					<div class="commands">
+						<CopyCommand command={clone} />
+						<CopyCommand command={'ln -s "$PWD/fastforks/integrations/comfyui" ComfyUI/custom_nodes/comfyui-fastforks'} />
+						<CopyCommand command="pip install -r ComfyUI/custom_nodes/comfyui-fastforks/requirements.txt" />
+					</div>
+				{/snippet}
+				{#if dev}
+					{@render git()}
+				{:else}
+					<details class="git">
+						<summary>Install from git instead</summary>
+						<p>Clone outside <code>custom_nodes</code>, link the pack in and use ComfyUI's Python:</p>
+						{@render git()}
+					</details>
+				{/if}
+				<p>
+					Restart ComfyUI: the workflows show up in its template browser, or drag a downloaded one into the window. They
+					load their images from ComfyUI's <code>input</code> folder, which ships only <code>example.png</code>; put your own
+					files there under the other names.
+				</p>
+				<p>
+					<a href="{base}/comfyui-nodes">Node reference, Windows install and licences →</a> ·
+					<a href={pack}>The pack on GitHub ↗</a> ·
+					<a href="https://registry.comfy.org/nodes/fastforks">On the Comfy registry ↗</a>
+				</p>
+				<p class="note">
+					Some models are for non-commercial use only; their dropdown entries are tagged <code>[non-commercial]</code>.
+				</p>
+			</div>
+			{#if WORKFLOWS[0]?.models}
+				<div>
+					<h2 id="platforms">Where it runs</h2>
+					<ul class="platforms">
+						<li>
+							<b>NVIDIA on Windows and Linux</b>
+							<span
+								>CUDA, with our kernels where they are faster than plain PyTorch. Times are measured on Linux and on
+								{#if windows}<a href="{base}/devices/{windows.slug}">Windows 11</a>{:else}Windows 11{/if} with an RTX 5060 Ti
+								16 GB.</span
+							>
+						</li>
+						<li>
+							<b>Apple silicon on macOS</b>
+							<span
+								>PyTorch MPS, our Metal kernels, or the model's MLX port, whichever measured fastest
+								{#if mac}(<a href="{base}/devices/{mac.slug}">M1 Pro times</a>){/if}. Memory is shared with the system.</span
+							>
+						</li>
+						<li>
+							<b>Any machine</b>
+							<span>The <code>portable</code> backend is plain PyTorch and runs on the CPU too, only slower.</span>
+						</li>
+					</ul>
+					<p class="note">
+						Every node has a <code>backend</code> dropdown: <code>auto</code> picks what measured fastest on the machine; set
+						<code>portable</code>, <code>kernels</code> or (on a Mac) <code>mlx</code> to choose.
+					</p>
+				</div>
+			{/if}
+		</div>
 
 		<nav class="jump" aria-label="Categories">
 			{#each GROUPS as g (g.id)}<a href="#{g.id}">{g.name} <small>{g.workflows.length}</small></a>{/each}
@@ -122,76 +196,6 @@
 				</ul>
 			</section>
 		{/each}
-
-		<h2 id="install">Install</h2>
-		{#if !dev}
-			<p>In ComfyUI Manager, search for <code>fastforks</code> and install it. Or with the Comfy CLI:</p>
-			<div class="commands">
-				<CopyCommand command="comfy node install fastforks" />
-			</div>
-		{:else}
-			<p>
-				The Comfy registry has releases only. For this development state, clone outside <code>custom_nodes</code>, link
-				the pack in and use ComfyUI's Python:
-			</p>
-		{/if}
-		{#snippet git()}
-			<div class="commands">
-				<CopyCommand command={clone} />
-				<CopyCommand command={'ln -s "$PWD/fastforks/integrations/comfyui" ComfyUI/custom_nodes/comfyui-fastforks'} />
-				<CopyCommand command="pip install -r ComfyUI/custom_nodes/comfyui-fastforks/requirements.txt" />
-			</div>
-		{/snippet}
-		{#if dev}
-			{@render git()}
-		{:else}
-			<details class="git">
-				<summary>Install from git instead</summary>
-				<p>Clone outside <code>custom_nodes</code>, link the pack in and use ComfyUI's Python:</p>
-				{@render git()}
-			</details>
-		{/if}
-		<p>
-			Restart ComfyUI. The workflows then show up in its template browser; you can also download one above and drag it
-			into the window. Most load images such as <code>example.png</code> from ComfyUI's <code>input</code> folder; only
-			that one ships with ComfyUI, so put your own files there under the other names.
-		</p>
-		<p>
-			<a href="{base}/comfyui-nodes">Node reference, Windows install and licences →</a> ·
-			<a href={pack}>The pack on GitHub ↗</a>
-		</p>
-		<p class="note">
-			Some models are for non-commercial use only; their dropdown entries are tagged <code>[non-commercial]</code>.
-		</p>
-
-		{#if WORKFLOWS[0]?.models}
-			<h2 id="platforms">Where it runs</h2>
-			<ul class="platforms">
-				<li>
-					<b>NVIDIA on Windows and Linux</b>
-					<span
-						>CUDA, with our kernels where they are faster than plain PyTorch. Times are measured on Linux and on
-						{#if windows}<a href="{base}/devices/{windows.slug}">Windows 11</a>{:else}Windows 11{/if} with an RTX 5060 Ti
-						16 GB.</span
-					>
-				</li>
-				<li>
-					<b>Apple silicon on macOS</b>
-					<span
-						>PyTorch MPS, our Metal kernels, or the model's MLX port, whichever measured fastest
-						{#if mac}(<a href="{base}/devices/{mac.slug}">M1 Pro times</a>){/if}. Memory is shared with the system.</span
-					>
-				</li>
-				<li>
-					<b>Any machine</b>
-					<span>The <code>portable</code> backend is plain PyTorch and runs on the CPU too, only slower.</span>
-				</li>
-			</ul>
-			<p class="note">
-				Every node has a <code>backend</code> dropdown: <code>auto</code> picks what measured fastest on the machine; set
-				<code>portable</code>, <code>kernels</code> or (on a Mac) <code>mlx</code> to choose.
-			</p>
-		{/if}
 	{/if}
 </div>
 
@@ -215,11 +219,6 @@
 	.stats b {
 		color: var(--ink);
 		font-size: 1.15rem;
-	}
-	.actions {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 0.6rem;
 	}
 	.commands {
 		display: grid;
@@ -348,12 +347,25 @@
 	.download {
 		font-weight: 600;
 	}
+	.setup {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+		gap: 0 2.5rem;
+		align-items: start;
+	}
+	.setup h2 {
+		margin-top: 1.75rem;
+	}
 	.platforms {
 		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
-		gap: 0.75rem;
+		gap: 0.5rem;
+		margin: 0;
 		padding: 0;
 		list-style: none;
+	}
+	.platforms li {
+		gap: 0.2rem;
+		padding: 0.55rem 0.75rem;
 	}
 	.platforms span {
 		font-size: 0.9rem;
