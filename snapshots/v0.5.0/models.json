@@ -717,7 +717,7 @@
 					},
 					"tensorrt": {
 						"ms": null,
-						"fails": "public API unavailable; only tested for 375x1242",
+						"fails": "public API unavailable: TensorRT 11.4 fails the Myelin tactic check (Error 9, \"Must have costs\") in a node range that starts at the motion encoder cat and 1x1 conv for input heights of 768 and above; only tested for 375x1242",
 						"part": null,
 						"prep_s": null,
 						"input": null
@@ -1167,7 +1167,7 @@
 					},
 					"tensorrt": {
 						"ms": null,
-						"fails": "public API unavailable",
+						"fails": "public API unavailable: TensorRT 11.4 engines diverge from portable on rectified KITTI pairs",
 						"part": null,
 						"prep_s": null,
 						"input": null
@@ -1257,7 +1257,7 @@
 					},
 					"tensorrt": {
 						"ms": null,
-						"fails": "public API unavailable",
+						"fails": "public API unavailable: TensorRT 11.4 engines diverge from portable on rectified KITTI pairs",
 						"part": null,
 						"prep_s": null,
 						"input": null
@@ -1527,7 +1527,7 @@
 					},
 					"tensorrt": {
 						"ms": null,
-						"fails": "public API unavailable; only tested for 384x1248",
+						"fails": "public API unavailable: the fp16 engine outputs all NaN; only tested for 384x1248",
 						"part": null,
 						"prep_s": null,
 						"input": null
@@ -2247,7 +2247,7 @@
 					},
 					"tensorrt": {
 						"ms": null,
-						"fails": "public API unavailable; only tested for 375x1242",
+						"fails": "public API unavailable: TensorRT 11.4 still fails the Myelin tactic check at 994 x 1482; only tested for 375x1242",
 						"part": null,
 						"prep_s": null,
 						"input": null
@@ -2292,7 +2292,7 @@
 					},
 					"tensorrt": {
 						"ms": null,
-						"fails": "public API unavailable; only tested for 375x1242",
+						"fails": "public API unavailable: TensorRT 11.4 still fails the Myelin tactic check at 994 x 1482 and 375 x 1242; only tested for 375x1242",
 						"part": null,
 						"prep_s": null,
 						"input": null
@@ -2874,7 +2874,7 @@
 					},
 					"tensorrt": {
 						"ms": null,
-						"fails": "public API unavailable; only tested for 375x1242",
+						"fails": "public API unavailable: TensorRT 11.4 still fails the Myelin tactic check at 994 x 1482; only tested for 375x1242",
 						"part": null,
 						"prep_s": null,
 						"input": null
@@ -5473,7 +5473,7 @@
 					},
 					"tensorrt": {
 						"ms": null,
-						"fails": "public API unavailable; only tested for 480x640",
+						"fails": "public API unavailable: the NF4 transformer expands its weights per call; no ONNX path yet; only tested for 480x640",
 						"part": null,
 						"prep_s": null,
 						"input": null
@@ -25405,7 +25405,7 @@
 					},
 					"tensorrt": {
 						"ms": null,
-						"fails": "public API unavailable",
+						"fails": "public API unavailable: torch.export stops at the data-dependent torch.nonzero keypoint selection (net/xfeat.py lines 90 and 214, model.py line 209); a fixed-k masked selection would change the output semantics",
 						"part": null,
 						"prep_s": null,
 						"input": null
@@ -25495,7 +25495,7 @@
 					},
 					"tensorrt": {
 						"ms": null,
-						"fails": "public API unavailable",
+						"fails": "public API unavailable: torch.export fails on the variable keypoint counts",
 						"part": null,
 						"prep_s": null,
 						"input": null
@@ -25945,7 +25945,7 @@
 					},
 					"tensorrt": {
 						"ms": null,
-						"fails": "public API unavailable",
+						"fails": "public API unavailable: the ONNX converter fails on the exported program (ConversionError, step 3/3)",
 						"part": null,
 						"prep_s": null,
 						"input": null
@@ -27066,7 +27066,7 @@
 					},
 					"tensorrt": {
 						"ms": null,
-						"fails": "public API unavailable",
+						"fails": "public API unavailable: the full FP32 engine diverges on pixels; the fixed RAFT encoder stage also loses 0.094 dB PSNR on one of 172 DAVIS triplets",
 						"part": null,
 						"prep_s": null,
 						"input": null
