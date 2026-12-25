@@ -21,19 +21,20 @@
 		VENDORS,
 		vendorOf,
 		chipName,
+		deviceBySlug,
 		coverage,
 		deviceSub,
 		type Extra,
 		type Timing
 	} from '#lib/site.ts';
 
-	type Mode = 'original' | 'portable' | 'compile' | 'tensorrt' | 'kernels' | 'cpu';
-	type MemMode = 'original' | 'portable' | 'kernels';
+	type Mode = 'original' | 'portable' | 'compile' | 'tensorrt' | 'kernels' | 'mlx' | 'cpu';
+	type MemMode = 'original' | 'portable' | 'kernels' | 'mlx';
 	type MemKey = `mem_${MemMode}`;
 	type Gain = 'original' | 'portable' | 'cpu';
 	type GainKey = `gain_${Gain}`;
 	type Row = Timing & { task: string; code: string; weights: string; rank: number } & Record<
-			MemKey | GainKey | 'compile_ms' | 'tensorrt_ms',
+			MemKey | GainKey | 'compile_ms' | 'tensorrt_ms' | 'mlx_ms',
 			number | null
 		>;
 	type Key = 'rank' | 'id' | 'task' | `${Mode}_ms` | GainKey | MemKey;
@@ -62,12 +63,16 @@
 					weights: lic?.weights ?? '–',
 					// Kernels against the authors' code (only where it was timed) and against portable, the same weights in fastforks.
 					// A survey device has no kernels for most models (Apple: Metal kernels only where they won), so there
-					// it is fastforks' fastest mode, kernels or portable, against the authors' code.
+					// it is fastforks' fastest mode, kernels or portable, against the authors' code. A Mac's is its MLX port.
 					gain_original: device.reference
 						? m.speedup_vs === 'original'
 							? m.speedup
 							: null
-						: m.original_ms !== null && (m.kernels_ms ?? m.portable_ms) !== null
+						: m.mlx
+							? m.original_ms !== null && m.mlx.ms !== null
+								? Math.round((m.original_ms / m.mlx.ms) * 10) / 10
+								: null
+							: m.original_ms !== null && (m.kernels_ms ?? m.portable_ms) !== null
 							? Math.round((m.original_ms / Math.min(m.kernels_ms ?? Infinity, m.portable_ms ?? Infinity)) * 10) / 10
 							: null,
 					// The same chip's CPU (portable, fp32) against fastforks' fastest GPU mode.
@@ -80,6 +85,8 @@
 					mem_original: m.mem?.original?.alloc ?? null,
 					mem_portable: m.mem?.portable?.alloc ?? null,
 					mem_kernels: m.mem?.kernels?.alloc ?? null,
+					mem_mlx: m.mlx?.mem?.alloc ?? null,
+					mlx_ms: m.mlx?.ms ?? null,
 					compile_ms: m.compile?.ms ?? null,
 					tensorrt_ms: m.tensorrt?.ms ?? null
 				};
@@ -107,8 +114,8 @@
 
 	onMount(() => {
 		const q = new URLSearchParams(location.search);
-		const d = q.get('device');
-		if (d && DEVICES.some((x) => x.slug === d)) deviceSlug = d;
+		const d = deviceBySlug(q.get('device'));
+		if (d) deviceSlug = d.slug;
 		const t = q.get('task');
 		if (t && TASK_ORDER.includes(t)) task = t;
 		const v = q.get('view');
@@ -132,11 +139,23 @@
 		deviceSlug = slug;
 		setParam('device', slug === REFERENCE.slug ? null : slug);
 		if (task !== 'all' && !DEVICES.find((d) => d.slug === slug)!.tasks.includes(task)) setTask('all');
-		if (!DEVICES.find((d) => d.slug === slug)!.reference && !COMMON.has(sortKey) && !ORIGINAL.has(sortKey)) sortKey = 'rank';
+		keepSort();
 	}
-	const COMMON = new Set<Key>(['rank', 'id', 'task', 'portable_ms', 'kernels_ms', 'gain_portable', 'mem_portable', 'mem_kernels']);
-	// Columns of a survey device that also ran the authors' code.
-	const ORIGINAL = new Set<Key>(['original_ms', 'gain_original', 'mem_original', 'cpu_ms', 'gain_cpu']);
+	/** Back to the default order when the table no longer has the column it was sorted by. */
+	function keepSort() {
+		const shown: Key[] = [
+			'rank',
+			'id',
+			'task',
+			...modes.map((m) => `${m}_ms` as const),
+			...gains.map((g) => `gain_${g}` as const),
+			...memModes.map((m) => `mem_${m}` as const)
+		];
+		if (!shown.includes(sortKey)) {
+			sortKey = 'rank';
+			ascending = true;
+		}
+	}
 	function setView(v: View) {
 		view = v;
 		setParam('view', v === 'device' ? null : v);
@@ -152,7 +171,7 @@
 	function setExtra(on: boolean) {
 		extra = on;
 		setParam('more', on ? null : '0');
-		if (!on && !COMMON.has(sortKey)) sortKey = 'rank';
+		keepSort();
 	}
 
 	function setUpcoming(on: boolean) {
@@ -224,21 +243,33 @@
 	const current = $derived(task === 'all' ? null : data.tasks.find((t) => t.id === task)!);
 	const arrow = (key: Key) => (sortKey === key ? (ascending ? ' ↑' : ' ↓') : '');
 	const ariaSort = (key: Key) => (sortKey === key ? (ascending ? 'ascending' : 'descending') : 'none');
+	const cpu = $derived(device.cpu ? (['cpu'] as const) : []);
+	// A Mac runs fastforks through MLX: that is its fastforks column, next to plain PyTorch on MPS. The Metal kernels
+	// that run through PyTorch MPS are on the device page.
+	const mac = $derived(!!device.mlx);
 	const modes: Mode[] = $derived(
 		more
 			? ['original', 'portable', 'compile', 'tensorrt', 'kernels']
+			: mac
+				? [...(surveyOriginal ? (['original'] as const) : []), 'portable', 'mlx', ...cpu]
 			: surveyOriginal
-				? ['original', 'portable', 'kernels', ...(device.cpu ? (['cpu'] as const) : [])]
-				: ['portable', 'kernels', ...(device.cpu ? (['cpu'] as const) : [])]
+				? ['original', 'portable', 'kernels', ...cpu]
+				: ['portable', 'kernels', ...cpu]
 	);
-	const memModes: MemMode[] = $derived(more || surveyOriginal ? ['original', 'portable', 'kernels'] : ['portable', 'kernels']);
+	const memModes: MemMode[] = $derived([
+		...(more || surveyOriginal ? (['original'] as const) : []),
+		'portable',
+		mac ? 'mlx' : 'kernels'
+	]);
 	/** The speed-up columns. */
 	const gains: Gain[] = $derived(
 		more
 			? ['original', 'portable']
-			: surveyOriginal
-				? ['original', 'portable', ...(device.cpu ? (['cpu'] as const) : [])]
-				: ['portable', ...(device.cpu ? (['cpu'] as const) : [])]
+			: mac
+				? ['original']
+				: surveyOriginal
+					? ['original', 'portable', ...cpu]
+					: ['portable', ...cpu]
 	);
 	const LABEL: Record<Mode, string> = {
 		original: 'Original',
@@ -246,28 +277,16 @@
 		compile: 'Compile',
 		tensorrt: 'TensorRT',
 		kernels: 'Kernels',
+		mlx: 'fastforks (MLX)',
 		cpu: 'CPU'
 	};
-	const label = (m: Mode) => LABEL[m];
+	const label = (m: Mode) => (m === 'portable' && mac ? 'PyTorch MPS' : LABEL[m]);
 	/** One-time cost of torch.compile or a TensorRT engine build, in s or min. */
 	const prep = (s: number | null) => (s === null ? '?' : s >= 90 ? `${(s / 60).toFixed(1)} min` : `${Math.round(s)} s`);
 	const footprint = $derived(device.memory_kind === 'process-footprint');
 	const memTitle = $derived(footprint ? 'Peak memory (MiB, whole process)' : 'Peak memory (MiB)');
 	/** A survey cell: the time, or why there is none. */
 	const cell = (v: number | null, note: string | null) => (v === null ? (note ?? '–') : fmtMs(v));
-	// A Mac's MLX port (fp16, its own device entry named after the Mac) next to its MPS rows: kernels where the port has them, else portable.
-	const mlxDevice = $derived(
-		device.backend === 'mps' ? DEVICES.find((d) => d.backend === 'mlx' && d.name.startsWith(device.name)) : undefined
-	);
-	const mlx = $derived(
-		new Map(mlxDevice ? data.tasks.flatMap((t) => timings(mlxDevice, t).map((m) => [m.id, m] as const)) : [])
-	);
-	const mlxTime = (id: string) => {
-		const m = mlx.get(id);
-		if (!m) return null;
-		if (m.kernels_ms !== null) return { ms: m.kernels_ms, kind: 'kernels', note: m.kernels_note };
-		return m.portable_ms !== null ? { ms: m.portable_ms, kind: 'portable', note: m.portable_note } : null;
-	};
 </script>
 
 <svelte:head>
@@ -303,10 +322,16 @@
 				from fastforks <code>{data.source.commit}</code>.
 			{:else}
 				A survey on the {device.name} ({device.memory}, {device.details}; {device.software}), measured
-				{device.measured?.to}: {all.length} models. Each time is the fastest passing dtype of that mode{surveyOriginal
-					? ", and the authors' original code ran here too"
-					: ''}. Details on
-				the <a href="{base}{device.page}">device page</a>.
+				{device.measured?.to}: {all.length} models.
+				{#if mac}
+					On a Mac fastforks runs through MLX, Apple's own framework, with our Metal kernels where they are faster.
+					Next to it: the same model in plain PyTorch on MPS{surveyOriginal ? ", and the authors' original code" : ''}. How to
+					run it is on the <a href="{base}{device.page}">device page</a>.
+				{:else}
+					Each time is the fastest passing dtype of that mode{surveyOriginal
+						? ", and the authors' original code ran here too"
+						: ''}. Details on the <a href="{base}{device.page}">device page</a>.
+				{/if}
 			{/if}
 		</p>
 
@@ -417,9 +442,9 @@
 					<thead>
 						<tr class="groups">
 							<th scope="colgroup" colspan={task === 'all' ? 2 : 1}></th>
-							<th scope="colgroup" colspan={modes.length + (mlxDevice ? 1 : 0)} class="grp">Time (ms)</th>
-							<th scope="colgroup" colspan={gains.length} class="grp">{surveyOriginal ? 'Speed-up vs' : 'Kernels speed-up vs'}</th>
-							<th scope="colgroup" colspan={memModes.length + (mlxDevice ? 1 : 0)} class="grp">{memTitle}</th>
+							<th scope="colgroup" colspan={modes.length} class="grp">Time (ms)</th>
+							<th scope="colgroup" colspan={gains.length} class="grp">{mac ? 'MLX speed-up vs' : surveyOriginal ? 'Speed-up vs' : 'Kernels speed-up vs'}</th>
+							<th scope="colgroup" colspan={memModes.length} class="grp">{memTitle}</th>
 							<th scope="col" rowspan="2">Licence (code / weights)</th>
 						</tr>
 						<tr>
@@ -432,9 +457,9 @@
 							{/snippet}
 							{@render sortable('id', 'Model', false)}
 							{#if task === 'all'}{@render sortable('task', 'Task', false)}{/if}
-							{#each modes as m, i (m)}{@render sortable(`${m}_ms`, label(m), true, i === 0)}{#if m === 'kernels' && mlxDevice}<th scope="col" class="num">MLX fp16</th>{/if}{/each}
+							{#each modes as m, i (m)}{@render sortable(`${m}_ms`, label(m), true, i === 0)}{/each}
 							{#each gains as m, i (m)}{@render sortable(`gain_${m}`, label(m), true, i === 0)}{/each}
-							{#each memModes as m, i (m)}{@render sortable(`mem_${m}`, label(m), true, i === 0)}{#if m === 'kernels' && mlxDevice}<th scope="col" class="num">MLX fp16</th>{/if}{/each}
+							{#each memModes as m, i (m)}{@render sortable(`mem_${m}`, label(m), true, i === 0)}{/each}
 						</tr>
 					</thead>
 					<tbody>
@@ -467,15 +492,17 @@
 									<td class="num" class:first={!surveyOriginal} class:muted={r.portable_ms === null}>
 										{cell(r.portable_ms, r.portable_note)}{#if r.portable_ms !== null}<small>{r.portable_note}</small>{/if}
 									</td>
-									<td class="num strong" class:muted={r.kernels_ms === null}>
-										{cell(r.kernels_ms, r.kernels_note)}{#if r.kernels_ms !== null}<small>{r.kernels_note}</small>{/if}
-									</td>
-										{#if mlxDevice}
-											{@const x = mlxTime(r.id)}
-											<td class="num" class:muted={!x}>
-												{#if x}{fmtMs(x.ms)}<small>{x.kind}{x.note && x.note !== 'fp16' ? ` ${x.note}` : ''}</small>{:else}not run{/if}
-											</td>
-										{/if}
+									{#if r.mlx}
+										<td class="num strong" class:muted={r.mlx.ms === null}>
+											{cell(r.mlx.ms, r.mlx.note)}{#if r.mlx.ms !== null && (r.mlx.kernels || r.mlx.note !== 'fp16')}<small
+													>{[r.mlx.kernels && 'kernels', r.mlx.note !== 'fp16' && r.mlx.note].filter(Boolean).join(' ')}</small
+												>{/if}
+										</td>
+									{:else}
+										<td class="num strong" class:muted={r.kernels_ms === null}>
+											{cell(r.kernels_ms, r.kernels_note)}{#if r.kernels_ms !== null}<small>{r.kernels_note}</small>{/if}
+										</td>
+									{/if}
 									{#if device.cpu}
 										<td class="num" class:muted={r.cpu_ms === null}>{cell(r.cpu_ms, r.cpu_note)}</td>
 									{/if}
@@ -487,13 +514,9 @@
 									>
 								{/each}
 								{#each memModes as m, i (m)}
-									<td class="num" class:first={i === 0} class:strong={m === 'kernels'}>
+									<td class="num" class:first={i === 0} class:strong={m === 'kernels' || m === 'mlx'}>
 										{r[`mem_${m}`] ?? '–'}
 									</td>
-									{#if m === 'kernels' && mlxDevice}
-										{@const x = mlxTime(r.id)}
-										<td class="num">{x ? (x.kind === 'kernels' ? mlx.get(r.id)?.mem?.kernels?.alloc : mlx.get(r.id)?.mem?.portable?.alloc) ?? '–' : '–'}</td>
-									{/if}
 								{/each}
 								<td class="lic">
 									<span class="badge" class:yes={r.commercial === 'yes'}
@@ -503,7 +526,7 @@
 								</td>
 							</tr>
 						{:else}
-							<tr><td colspan={(task === 'all' ? 3 : 2) + modes.length + (mlxDevice ? 1 : 0) + gains.length + memModes.length} class="empty"
+							<tr><td colspan={(task === 'all' ? 3 : 2) + modes.length + gains.length + memModes.length} class="empty"
 								><EmptyRows hidden={hiddenUpcoming} onshow={() => setUpcoming(true)} /></td
 							></tr>
 						{/each}
@@ -516,6 +539,8 @@
 					? ". Original is the faster of the authors' code in fp32 and in its own half precision. The speed-up against it is shown even where the two ran on different input images of the same size, and left out where their timings start or end at different points. Compile is portable with model.compile() and TensorRT the fp16 engine of portable, both run for one variant per family; under each time is its one-time cost (compile or engine build), and where it fails, why. Memory is the peak allocated by PyTorch"
 					: device.reference
 						? '. Memory is the peak allocated by PyTorch'
+						: mac
+							? `. fastforks (MLX) is the faster of the model's plain MLX port and the same port with our Metal kernels (marked kernels), in fp16 unless marked; PyTorch MPS is our plain PyTorch port, in the dtype below the time.${surveyOriginal ? " Original is the authors' own code run on this Mac; not run = not measured here yet; incompatible = it cannot run here (hover for why). The speed-up is MLX against it." : ''}${device.cpu ? ` CPU is plain PyTorch in fp32 on the same chip's CPU (${device.cpu.details || device.cpu.name}).` : ''} Memory is the peak footprint of the whole process, so it includes the framework itself; compare it within a device, not across devices`
 						: `; the small text is the dtype; portable only = no kernels implemented for this model on this backend yet, failed = it raised, OOM = out of memory.${surveyOriginal ? " Original is the authors' own code run on this device; not run = not measured here yet; incompatible = it cannot run here (hover for why: CUDA-only extensions, compiled ops not built for macOS, MPS limits); speed-up vs original is fastforks' faster mode (kernels, else portable) against it, vs portable is that of kernels." : ''}${device.cpu ? ` CPU is portable in fp32 on the same chip's CPU (${device.cpu.details || device.cpu.name}); not run = not measured yet; speed-up vs CPU is fastforks' fastest GPU mode against it.` : ''} Memory is that of the fastest dtype's run, ${footprint ? 'the peak footprint of the whole process (Apple has no PyTorch allocator peak), so it includes PyTorch itself' : 'the peak allocated by PyTorch'}; compare it within a device, not across devices`}. Licence data comes from the model registry and is not legal advice.
 			</p>
 		{/if}

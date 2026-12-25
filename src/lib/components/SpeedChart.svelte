@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { base } from '#lib/base.ts';
-	import { data, DEVICES, modelHref, REFERENCE, TASK_META, TASK_ORDER, fmtMs, timings, type Timing } from '#lib/site.ts';
+	import { data, DEVICES, fastest as best, modelHref, REFERENCE, TASK_META, TASK_ORDER, fmtMs, timings, type Timing } from '#lib/site.ts';
 
 	const LIMIT = 8;
 	let deviceSlug = $state(REFERENCE.slug);
@@ -12,28 +12,40 @@
 	const selected = $derived(taskIds.includes(picked) ? picked : taskIds[0]);
 	const task = $derived(data.tasks.find((t) => t.id === selected)!);
 	const all = $derived(timings(device, task));
-	const best = (m: Timing) => m.kernels_ms ?? m.portable_ms;
 	// Checkpoints of one network time the same: show the network once, with the number of further checkpoints.
 	const rows = $derived.by(() => {
 		const seen = new Map<string, { m: Timing; more: number }>();
 		for (const m of all.filter((m) => best(m) !== null).sort((a, b) => (best(a) ?? 0) - (best(b) ?? 0))) {
-			const key = `${m.doc}|${m.original_ms}|${m.portable_ms}|${m.kernels_ms}`;
+			const key = `${m.doc}|${m.original_ms}|${m.portable_ms}|${m.kernels_ms}|${m.mlx?.ms}`;
 			const hit = seen.get(key);
 			if (hit) hit.more++;
 			else seen.set(key, { m, more: 0 });
 		}
 		return [...seen.values()].slice(0, LIMIT);
 	});
-	const kinds = $derived(device.reference ? (['original', 'portable', 'kernels'] as const) : (['portable', 'kernels'] as const));
+	// A Mac shows its MLX times as the fastforks bar, next to plain PyTorch on MPS.
+	const mac = $derived(!!device.mlx);
+	const kinds = $derived(
+		device.reference || mac ? (['original', 'portable', 'kernels'] as const) : (['portable', 'kernels'] as const)
+	);
+	const kindName = (k: 'original' | 'portable' | 'kernels') =>
+		mac && k !== 'original' ? (k === 'portable' ? 'PyTorch MPS' : 'fastforks (MLX)') : k;
+	const gain = (m: Timing): { x: number; vs: string } | null => {
+		if (!m.mlx) return m.speedup === null ? null : { x: m.speedup, vs: m.speedup_vs ?? 'portable' };
+		if (m.mlx.ms === null) return null;
+		if (m.original_ms !== null) return { x: m.original_ms / m.mlx.ms, vs: 'original' };
+		return m.portable_ms === null ? null : { x: m.portable_ms / m.mlx.ms, vs: 'PyTorch MPS' };
+	};
 	const bars = (m: Timing) => {
-		const max = Math.max(m.original_ms ?? 0, m.portable_ms ?? 0, m.kernels_ms ?? 0);
+		const fast = m.mlx ? { ms: m.mlx.ms, note: m.mlx.note } : { ms: m.kernels_ms, note: m.kernels_note };
+		const max = Math.max(m.original_ms ?? 0, m.portable_ms ?? 0, fast.ms ?? 0);
 		const w = (v: number | null) => (v === null ? 0 : Math.max(1.5, (v / max) * 100));
 		const label = (v: number | null, why: string | null) =>
 			v === null ? (why && why !== 'not tested' ? why : 'not timed') : `${fmtMs(v)} ms`;
 		const cell = {
 			original: { ms: m.original_ms, text: label(m.original_ms, m.original_note) },
 			portable: { ms: m.portable_ms, text: label(m.portable_ms, m.portable_note) },
-			kernels: { ms: m.kernels_ms, text: label(m.kernels_ms, m.kernels_note) }
+			kernels: { ms: fast.ms, text: label(fast.ms, fast.note) }
 		};
 		return kinds.map((kind) => ({ kind, text: cell[kind].text, w: w(cell[kind].ms) }));
 	};
@@ -42,9 +54,11 @@
 	const dtypes = (m: Timing) => {
 		if (device.reference) return '';
 		const p = isDtype(m.portable_note) ? m.portable_note : null;
-		const k = isDtype(m.kernels_note) ? m.kernels_note : null;
-		if (p && k) return p === k ? p : `portable ${p} · kernels ${k}`;
-		return p ? `portable ${p}` : k ? `kernels ${k}` : '';
+		const fast = m.mlx ? m.mlx.note : m.kernels_note;
+		const k = isDtype(fast) ? fast : null;
+		const [plain, quick] = m.mlx ? ['PyTorch', m.mlx.kernels ? 'MLX with kernels' : 'MLX'] : ['portable', 'kernels'];
+		if (p && k) return p === k ? p : `${plain} ${p} · ${quick} ${k}`;
+		return p ? `${plain} ${p}` : k ? `${quick} ${k}` : '';
 	};
 	const tabId = (id: string) => `speed-tab-${id}`;
 </script>
@@ -86,7 +100,7 @@
 				>{all.length} models{device.reference ? '' : ' measured'} · input {task.input} · fastest {rows.length}</span
 			>
 			<span class="legend" aria-hidden="true">
-				{#each kinds as k (k)}<i class={k}></i>{k} {/each}
+				{#each kinds as k (k)}<i class={k}></i>{kindName(k)} {/each}
 			</span>
 		</div>
 		<ol class="rows">
@@ -94,9 +108,12 @@
 				<li>
 					<div class="name">
 						<a href={modelHref(m.doc, m.id)}><code>{m.id}</code></a>
-						{#if m.speedup !== null}
-							<span class="gain" title="kernels against {m.speedup_vs === 'original' ? 'the original code' : 'portable'}"
-								>{m.speedup.toFixed(1)}× <small>vs {m.speedup_vs}</small></span
+						{#if gain(m)}
+							{@const g = gain(m)!}
+							<span
+								class="gain"
+								title="{mac ? 'MLX' : 'kernels'} against {g.vs === 'original' ? 'the original code' : g.vs}"
+								>{g.x.toFixed(1)}× <small>vs {g.vs}</small></span
 							>
 						{/if}
 						{#if more}<small class="dt">+{more} checkpoint{more > 1 ? 's' : ''}, same time</small>{/if}
@@ -104,7 +121,7 @@
 					</div>
 					<dl class="bars">
 						{#each bars(m) as b (b.kind)}
-							<dt class="sr-only">{b.kind}</dt>
+							<dt class="sr-only">{kindName(b.kind)}</dt>
 							<dd class={b.kind}>
 								<span class="bar" style:width="{b.w}%"></span>
 								<span class="v">{b.text}</span>
@@ -119,7 +136,7 @@
 			{#if device.reference}
 				· every release is checked against these times
 			{:else}
-				· a survey on {device.measured?.to}, fastest passing dtype per mode, no original timed here ·
+				· a survey on {device.measured?.to}, fastest passing dtype per mode{mac ? '' : ', no original timed here'} ·
 				<a href="{base}{device.page}">device page</a>
 			{/if}
 		</p>

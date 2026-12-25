@@ -33,15 +33,16 @@ let relative = $state(false);
 			new Map<string, Timing>(data.tasks.flatMap((t) => timings(d, t).map((m) => [`${t.id}/${m.id}`, m] as const)))
 		])
 	);
-	/** The kernels time of a model on a device, or its portable time where it has no kernels (the table header says so). */
-	function shown(m: Timing | undefined): { ms: number; mode: 'portable' | 'kernels' } | null {
+	/** fastforks' time of a model on a device: MLX on a Mac, else the kernels, else portable (the table header says so). */
+	function shown(m: Timing | undefined): { ms: number; mode: 'portable' | 'kernels' | 'mlx' } | null {
 		if (!m) return null;
+		if (m.mlx && m.mlx.ms !== null) return { ms: m.mlx.ms, mode: 'mlx' };
 		if (m.kernels_ms !== null) return { ms: m.kernels_ms, mode: 'kernels' };
 		return m.portable_ms !== null ? { ms: m.portable_ms, mode: 'portable' } : null;
 	}
 	/** Why a cell is empty: kernels or portable failed (OOM, golden fail, ...), or not measured. */
 	function why(m: Timing | undefined): string {
-		const notes = [m?.kernels_note, m?.portable_note].filter(
+		const notes = [m?.mlx?.note, m?.kernels_note, m?.portable_note].filter(
 			(n): n is string => !!n && !['fp16', 'fp32', 'bf16', 'not tested', 'portable only'].includes(n)
 		);
 		return notes[0] ?? '–';
@@ -51,7 +52,7 @@ let relative = $state(false);
 	const MODELS = data.tasks
 		.flatMap((t) => t.models.map((m) => ({ ...m, task: t.id, key: `${t.id}/${m.id}` })))
 		.filter((m) => {
-			const measured = (t: Timing | undefined) => !!t && (t.portable_ms !== null || t.kernels_ms !== null);
+			const measured = (t: Timing | undefined) => !!t && shown(t) !== null;
 			return DEVICES.filter((d) => measured(BY_DEVICE.get(d.slug)!.get(m.key))).length >= MIN_DEVICES;
 		});
 
@@ -111,21 +112,20 @@ let relative = $state(false);
 	const ariaSort = (key: Key) => (sortKey === key ? (ascending ? 'ascending' : 'descending') : 'none');
 	/** Relative cells: how many times the reference GPU's time (below 1 = faster than it). */
 	const fmtRel = (ms: number, ref: number | null) => (ref ? `${(ms / ref).toFixed(ms / ref >= 10 ? 0 : 2)}×` : fmtMs(ms));
-	// Short column titles: the chip name without vendor, memory and fp16 detail (the MLX entry is marked MLX).
+	// Short column titles: the chip name without vendor and memory; a Mac's times are MLX.
 	const colName = (d: Device) =>
-		d.backend === 'mlx'
-			? `${d.name.replace(/^Apple /, '').replace(/ \d+ GB.*$/, '')} MLX`
-			: d.name.replace(/^(Apple |NVIDIA )/, '').replace(/ \d+ GB.*$/, '').replace(/-SXM4.*$/, '');
+		d.name.replace(/^(Apple |NVIDIA )/, '').replace(/ \d+ GB.*$/, '').replace(/-SXM4.*$/, '') + (d.mlx ? ' (MLX)' : '');
 	const cols = 3 + DEVICES.length;
+	const HAS_MAC = DEVICES.some((d) => d.mlx);
 
-	/** Bars of one model on every device: portable and kernels, on one scale. */
+	/** Bars of one model on every device: portable and kernels (a Mac: PyTorch MPS and MLX), on one scale. */
 	function bars(cells: { slug: string; t: Timing | undefined }[]) {
-		// The M1 (portable and kernels alike) would squash the GPU bars: the scale ends 10 % past the longest GPU bar,
+		// The M1 (both bars) would squash the GPU bars: the scale ends 10 % past the longest GPU bar,
 		// and every M1 bar beyond that is cut.
 		const times = (apple: boolean) =>
 			cells
 				.filter((c) => (DEVICES.find((x) => x.slug === c.slug)!.backend !== 'cuda') === apple)
-				.flatMap((c) => [c.t?.portable_ms ?? 0, c.t?.kernels_ms ?? 0]);
+				.flatMap((c) => [c.t?.portable_ms ?? 0, c.t?.mlx?.ms ?? c.t?.kernels_ms ?? 0]);
 		const gpu = Math.max(0, ...times(false));
 		const all = Math.max(gpu, ...times(true));
 		const max = gpu > 0 && all > gpu * 1.1 ? gpu * 1.1 : all;
@@ -135,7 +135,8 @@ let relative = $state(false);
 		return cells.map((c) => {
 			const d = DEVICES.find((x) => x.slug === c.slug)!;
 			const p = c.t?.portable_ms ?? null;
-			const k = c.t?.kernels_ms ?? null;
+			const mlx = c.t?.mlx;
+			const k = mlx ? mlx.ms : (c.t?.kernels_ms ?? null);
 			// Apple without kernels for the model: only the portable bar (no empty "kernels" bar beside it).
 			if (d.backend !== 'cuda' && k === null) {
 				return {
@@ -149,8 +150,8 @@ let relative = $state(false);
 			return {
 				name: shortName(d),
 				one: null,
-				p: { w: w(p), cut: cut(p), text: ms(p) ?? (c.t ? (c.t.portable_note ?? '–') : 'not measured') },
-				k: { w: w(k), cut: cut(k), text: ms(k) ?? (c.t ? (c.t.kernels_note ?? '–') : 'not measured') },
+				p: { w: w(p), cut: cut(p), text: p !== null && mlx ? `${ms(p)}, PyTorch MPS` : (ms(p) ?? (c.t ? (c.t.portable_note ?? '–') : 'not measured')) },
+				k: { w: w(k), cut: cut(k), text: k !== null && mlx ? `${ms(k)}, MLX${mlx.kernels ? ' with kernels' : ''}` : (ms(k) ?? (c.t ? (c.t.kernels_note ?? '–') : 'not measured')) },
 				gain: p !== null && k !== null ? `${(p / k).toFixed(1)}×` : null
 			};
 		});
@@ -172,7 +173,7 @@ let relative = $state(false);
 				<th scope="colgroup"></th>
 				<th scope="colgroup" colspan="2"></th>
 				<th scope="colgroup" colspan={DEVICES.length} class="grp">
-					{relative ? `Time as a multiple of the ${shortName(REFERENCE)} (below 1× = faster)` : 'Time per call (ms), kernels (portable where none)'}
+					{relative ? `Time as a multiple of the ${shortName(REFERENCE)} (below 1× = faster)` : `Time per call (ms), kernels (portable where none${HAS_MAC ? '; the Mac: MLX' : ''})`}
 				</th>
 			</tr>
 			<tr>
@@ -212,7 +213,7 @@ let relative = $state(false);
 					{#each r.cells as c, i (c.slug)}
 						<td class="num" class:first={i === 0} class:best={c.v !== null && c.v.ms === r.best} class:muted={!c.v}>
 							{#if c.v}
-{relative ? fmtRel(c.v.ms, r.ref) : fmtMs(c.v.ms)}{#if c.v.mode === 'portable' && c.t?.portable_note && c.t.portable_note !== 'fp16' && DEVICES.find((x) => x.slug === c.slug)?.backend === 'mlx'}<small> {c.t.portable_note}</small>{/if}
+{relative ? fmtRel(c.v.ms, r.ref) : fmtMs(c.v.ms)}{#if c.v.mode === 'mlx' && c.t?.mlx?.note !== 'fp16'}<small> {c.t?.mlx?.note}</small>{/if}
 							{:else}
 								{why(c.t)}
 							{/if}
@@ -257,9 +258,12 @@ let relative = $state(false);
 	</table>
 </div>
 <p class="note">
-	One row per model, one column per device: kernels, or portable where a device has no kernels for the model (only the M1; where kernels failed the cell says so), in milliseconds per call at the task's
-	standard input, with the fastest passing dtype. The fastest device of each row is highlighted; + opens the model's
-	portable and kernels bars on every device, with the kernels speed-up (on the M1 only portable where it has no kernels for the model). Memory is
+	One row per model, one column per device: kernels, or portable where a device has no kernels for the model (where
+	kernels failed the cell says so), in milliseconds per call at the task's standard input, with the fastest passing
+	dtype.{#if HAS_MAC}{' '}The Mac's times are its MLX port, with our Metal kernels where they are faster.{/if} The fastest device of
+	each row is highlighted; + opens the model's portable and kernels bars on every device{HAS_MAC
+		? ' (the Mac: PyTorch MPS and MLX)'
+		: ''}, with the speed-up between the two. Memory is
 	the kernels peak allocated by PyTorch on the {shortName(REFERENCE)}; it is close on the other CUDA GPUs. The extra
 	columns (authors' code, torch.compile, TensorRT, accuracy) are in the one-device view of the {shortName(REFERENCE)}.
 </p>

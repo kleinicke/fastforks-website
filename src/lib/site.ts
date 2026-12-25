@@ -226,6 +226,7 @@ type Cell =
 			first_call_s: number | null;
 	  }
 	| { status: string; why?: string };
+type Times = Record<string, { task: string; original?: Cell; portable?: Cell; kernels?: Cell; cpu?: Cell }>;
 export type Device = {
 	slug: string;
 	name: string;
@@ -243,9 +244,43 @@ export type Device = {
 	tasks: string[];
 	/** The same chip's CPU cores, where they were surveyed too (Apple silicon): their portable time is `times[id].cpu`. */
 	cpu: { name: string; details: string } | null;
-	times: Record<string, { task: string; original?: Cell; portable?: Cell; kernels?: Cell; cpu?: Cell }> | null;
+	times: Times | null;
+	/** A Mac's MLX survey, merged into its MPS entry (`mergeMlx`): the times fastforks is shown with there. */
+	mlx?: { slug: string; times: Times };
 };
-export const DEVICES = data.devices as Device[];
+
+/**
+ * The data has two entries per Mac, one surveyed through PyTorch MPS and one through MLX. The site shows one device:
+ * the MPS entry (it also has the authors' code and the CPU) with the MLX times on it. A release without MLX data keeps
+ * its MPS entry as it is.
+ */
+function mergeMlx(all: Device[]): Device[] {
+	const partner = (d: Device) =>
+		d.backend === 'mps'
+			? all.find((m) => m.backend === 'mlx' && (m.chip ? m.chip === (d.chip ?? d.name) : m.name.startsWith(d.name)))
+			: undefined;
+	const merged = new Set(all.map(partner));
+	return all
+		.filter((d) => !merged.has(d))
+		.map((d) => {
+			const m = partner(d);
+			if (!m?.times) return d;
+			const [a, b] = [d.measured, m.measured];
+			return {
+				...d,
+				software: m.software,
+				tasks: [...new Set([...d.tasks, ...m.tasks])],
+				measured:
+					a && b
+						? { from: a.from < b.from ? a.from : b.from, to: a.to > b.to ? a.to : b.to, rows: a.rows + b.rows }
+						: (a ?? b),
+				mlx: { slug: m.slug, times: m.times }
+			};
+		});
+}
+export const DEVICES = mergeMlx(data.devices as Device[]);
+/** A device by its slug; the slug of a merged MLX entry finds its Mac (old links). */
+export const deviceBySlug = (slug: string | null) => DEVICES.find((d) => d.slug === slug || d.mlx?.slug === slug);
 
 /** Who makes the device and where fastforks runs on it (a new vendor, e.g. AMD, is one more entry). */
 const isJetson = (d: { slug: string }) => d.slug.startsWith('jetson-');
@@ -266,17 +301,15 @@ export const VENDORS = [
 ] as const;
 type DeviceLike = { slug: string; backend: string };
 export const vendorOf = (d: DeviceLike) => VENDORS.find((v) => v.has(d));
-/** How a device's button reads under its vendor: Apple names the backend (one chip, two backends), NVIDIA the OS where it is not Linux. */
+/** How a device's button reads under its vendor: a Mac without MLX times names its backend, NVIDIA the OS where it is not Linux. */
 export const deviceSub = (d: Device) => {
 	const extra =
-		d.backend === 'mlx' ? 'MLX, fp16' : d.backend === 'mps' ? 'MPS' : /windows/.test(d.slug) ? 'Windows' : '';
+		d.backend === 'mlx' ? 'MLX' : d.backend === 'mps' && !d.mlx ? 'MPS' : /windows/.test(d.slug) ? 'Windows' : '';
 	return [d.memory, extra].filter(Boolean).join(' · ');
 };
 /** How many models a device has times for (the reference: every timed model of the overview). */
 export const coverage = (d: Device) =>
-	d.times
-		? Object.values(d.times).filter((t) => [t.kernels, t.portable].some((c) => c && !('status' in c))).length
-		: null;
+	d.times ? data.tasks.flatMap((t) => timings(d, t)).filter((m) => fastest(m) !== null).length : null;
 export const REFERENCE = DEVICES.find((d) => d.reference)!;
 
 /** Peak MiB of one run; reserved is null where only a process footprint exists (Apple). */
@@ -293,6 +326,8 @@ export type Timing = Pick<Model, 'id' | 'doc' | 'commercial'> & {
 	cpu_ms: number | null;
 	cpu_note: string | null;
 	kernels_ms: number | null;
+	/** The model's MLX port on a Mac, the faster of plain MLX and MLX with our Metal kernels (`kernels`); null elsewhere. */
+	mlx: { ms: number | null; note: string | null; kernels: boolean; mem: Mem | null } | null;
 	/** One-time cost of the same row as the time: loading the weights and the first call (survey devices only). */
 	start: Record<
 		'original' | 'portable' | 'kernels',
@@ -337,6 +372,18 @@ const originalNote = (c: Cell) => {
 	return /adapter|not run/i.test(why) ? 'not run' : 'incompatible';
 };
 
+/** The faster of a model's two MLX modes (its kernels do not win everywhere), or why it has no MLX time. */
+function mlxTiming(t: Times[string] | undefined): NonNullable<Timing['mlx']> {
+	const p = ms(t?.portable);
+	const k = ms(t?.kernels);
+	const kernels = k !== null && (p === null || k < p);
+	const c = kernels ? t?.kernels : t?.portable;
+	return { ms: ms(c), note: note(c), kernels, mem: mem(c) };
+}
+
+/** fastforks' time for a model on a device: MLX on a Mac, else the kernels, else portable. */
+export const fastest = (m: Timing) => m.mlx?.ms ?? m.kernels_ms ?? m.portable_ms;
+
 /** The models of a task on a device: the reference device has the overview's numbers, a survey device its own. */
 export function timings(device: Device, task: Task): Timing[] {
 	if (!device.times)
@@ -346,6 +393,7 @@ export function timings(device: Device, task: Task): Timing[] {
 					...m,
 					original_why: null,
 					start: null,
+					mlx: null,
 					cpu_ms: null,
 					cpu_note: null,
 					portable_note: null,
@@ -353,11 +401,12 @@ export function timings(device: Device, task: Task): Timing[] {
 				}) as Timing
 		);
 	const times = device.times;
+	const mlxTimes = device.mlx?.times;
 	const ranOriginal = Object.values(times).some((t) => t.original);
 	return task.models
-		.filter((m) => times[m.id])
+		.filter((m) => times[m.id] || mlxTimes?.[m.id])
 		.map((m) => {
-			const t = times[m.id];
+			const t = times[m.id] ?? { task: task.id };
 			const p = ms(t.portable);
 			const k = ms(t.kernels);
 			return {
@@ -372,6 +421,7 @@ export function timings(device: Device, task: Task): Timing[] {
 				cpu_ms: ms(t.cpu),
 				cpu_note: device.cpu ? (t.cpu ? note(t.cpu) : 'not run') : null,
 				kernels_ms: k,
+				mlx: mlxTimes ? mlxTiming(mlxTimes[m.id]) : null,
 				portable_note: note(t.portable),
 				kernels_note: note(t.kernels),
 				speedup: p !== null && k !== null ? Math.round((p / k) * 10) / 10 : null,

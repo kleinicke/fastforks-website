@@ -115,7 +115,8 @@
 						<li>
 							<b>Apple silicon on macOS</b>
 							<span
-								>PyTorch MPS, our Metal kernels, or the model's MLX port, whichever measured fastest
+								>MLX, Apple's own framework, with our Metal kernels where they are faster; PyTorch MPS for the models
+								where that is the better choice
 								{#if mac}(<a href="{base}/devices/{mac.slug}">M1 Pro times</a>){/if}. Memory is shared with the system.</span
 							>
 						</li>
