@@ -244,7 +244,7 @@
 	const arrow = (key: Key) => (sortKey === key ? (ascending ? ' ↑' : ' ↓') : '');
 	const ariaSort = (key: Key) => (sortKey === key ? (ascending ? 'ascending' : 'descending') : 'none');
 	const cpu = $derived(device.cpu ? (['cpu'] as const) : []);
-	// A Mac runs fastforks through MLX: that is its fastforks column, next to plain PyTorch on MPS. The Metal kernels
+	// A Mac runs fastforks through MLX: that is its main column, next to plain PyTorch on MPS. The Metal kernels
 	// that run through PyTorch MPS are on the device page.
 	const mac = $derived(!!device.mlx);
 	const modes: Mode[] = $derived(
@@ -277,7 +277,7 @@
 		compile: 'Compile',
 		tensorrt: 'TensorRT',
 		kernels: 'Kernels',
-		mlx: 'fastforks (MLX)',
+		mlx: 'MLX',
 		cpu: 'CPU'
 	};
 	const label = (m: Mode) => (m === 'portable' && mac ? 'PyTorch MPS' : LABEL[m]);
@@ -540,7 +540,7 @@
 					: device.reference
 						? '. Memory is the peak allocated by PyTorch'
 						: mac
-							? `. fastforks (MLX) is the faster of the model's plain MLX port and the same port with our Metal kernels (marked kernels), in fp16 unless marked; PyTorch MPS is our plain PyTorch port, in the dtype below the time.${surveyOriginal ? " Original is the authors' own code run on this Mac; not run = not measured here yet; incompatible = it cannot run here (hover for why). The speed-up is MLX against it." : ''}${device.cpu ? ` CPU is plain PyTorch in fp32 on the same chip's CPU (${device.cpu.details || device.cpu.name}).` : ''} Memory is the peak footprint of the whole process, so it includes the framework itself; compare it within a device, not across devices`
+							? `. PyTorch MPS and MLX are both fastforks: MLX is the faster of the model's plain MLX port and the same port with our Metal kernels (marked kernels), in fp16 unless marked; PyTorch MPS is our plain PyTorch port, in the dtype below the time.${surveyOriginal ? " Original is the authors' own code run on this Mac; not run = not measured here yet; incompatible = it cannot run here (hover for why). The speed-up is MLX against it." : ''}${device.cpu ? ` CPU is plain PyTorch in fp32 on the same chip's CPU (${device.cpu.details || device.cpu.name}).` : ''} Memory is the peak footprint of the whole process, so it includes the framework itself; compare it within a device, not across devices`
 						: `; the small text is the dtype; portable only = no kernels implemented for this model on this backend yet, failed = it raised, OOM = out of memory.${surveyOriginal ? " Original is the authors' own code run on this device; not run = not measured here yet; incompatible = it cannot run here (hover for why: CUDA-only extensions, compiled ops not built for macOS, MPS limits); speed-up vs original is fastforks' faster mode (kernels, else portable) against it, vs portable is that of kernels." : ''}${device.cpu ? ` CPU is portable in fp32 on the same chip's CPU (${device.cpu.details || device.cpu.name}); not run = not measured yet; speed-up vs CPU is fastforks' fastest GPU mode against it.` : ''} Memory is that of the fastest dtype's run, ${footprint ? 'the peak footprint of the whole process (Apple has no PyTorch allocator peak), so it includes PyTorch itself' : 'the peak allocated by PyTorch'}; compare it within a device, not across devices`}. Licence data comes from the model registry and is not legal advice.
 			</p>
 		{/if}

@@ -23,13 +23,13 @@
 		}
 		return [...seen.values()].slice(0, LIMIT);
 	});
-	// A Mac shows its MLX times as the fastforks bar, next to plain PyTorch on MPS.
+	// A Mac shows its MLX times as the main bar, next to plain PyTorch on MPS.
 	const mac = $derived(!!device.mlx);
 	const kinds = $derived(
 		device.reference || mac ? (['original', 'portable', 'kernels'] as const) : (['portable', 'kernels'] as const)
 	);
 	const kindName = (k: 'original' | 'portable' | 'kernels') =>
-		mac && k !== 'original' ? (k === 'portable' ? 'PyTorch MPS' : 'fastforks (MLX)') : k;
+		mac && k !== 'original' ? (k === 'portable' ? 'PyTorch MPS' : 'MLX') : k;
 	const gain = (m: Timing): { x: number; vs: string } | null => {
 		if (!m.mlx) return m.speedup === null ? null : { x: m.speedup, vs: m.speedup_vs ?? 'portable' };
 		if (m.mlx.ms === null) return null;
